@@ -10,3 +10,4 @@ mcp==1.30.0
 yourdfpy==0.0.60
 viser==1.1.1
 warp-lang==1.11.0
+robokit==1.0.0
