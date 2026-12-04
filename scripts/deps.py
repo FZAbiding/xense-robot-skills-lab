@@ -25,6 +25,7 @@ def checkout(name, path, sparse=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--robot", action="store_true")
+    parser.add_argument("--checks", action="store_true", help="fetch the marker-sorting arm description")
     args = parser.parse_args()
     checkout("unitree_robotskills", ROOT / ".deps/unitree_robotskills")
     if args.robot:
@@ -33,3 +34,5 @@ if __name__ == "__main__":
         target = assets / "g1d-dex1-preview.xml"
         if not target.exists():
             shutil.copy2(ROOT / "experiments/v1/g1d-dex1-preview.xml", target)
+    if args.checks:
+        checkout("r1-7a_sdk", ROOT / ".deps/r1-7a_sdk", "urdf")

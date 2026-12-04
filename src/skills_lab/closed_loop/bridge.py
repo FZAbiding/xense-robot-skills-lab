@@ -15,8 +15,8 @@ import writing as pen
 
 mj = pen.mj
 HERE = Path(__file__).resolve().parent
-RUBRIC = HERE / "bridge-assets/rubric.json"
-from paths import SKILLS_ROOT
+from paths import ROOT, SKILLS_ROOT
+RUBRIC = ROOT / "demo/closed-loop/bridge-assets/rubric.json"
 PHOTO = SKILLS_ROOT / "skills/g1d_draw/assets/golden_gate_bridge/reference_gold_bridge.jpg"
 COLORS = {"vermilion": [0.86, 0.19, 0.035, 1], "blue": [0.025, 0.16, 0.78, 1]}
 WELLS = {"vermilion": (-0.034, -0.011), "blue": (0.034, -0.011), "water": (0.034, 0.011)}

@@ -33,7 +33,7 @@ python scripts/lab.py smoke
 python scripts/lab.py run v1.2 runs/my-xense-01 --seed 42 --max-decisions 18 --max-seconds 600
 ```
 
-UNITREE_SKILLS_ROOT 可指向同一提交的干净检出；UNITREE_ASSETS_ROOT 可指向已有的 unitree-official 资产目录。完整上游测试可用 `python scripts/lab.py check-skills` 在临时副本运行，结果写入 artifacts/upstream-check。
+UNITREE_SKILLS_ROOT 可指向同一提交的干净检出；UNITREE_ASSETS_ROOT 可指向已有的 unitree-official 资产目录。原仓库技能检查还需 Cyclone DDS 0.10.2 的本地库（构建步骤见原始学习笔记）、requirements-upstream.txt 中的 Python 依赖和 `python scripts/deps.py --checks` 下载的机械臂描述。可用 `python scripts/lab.py check-skills` 在临时副本运行，结果写入 artifacts/upstream-check。
 
 ## 目录与证据
 

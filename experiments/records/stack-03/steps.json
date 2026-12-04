@@ -1,0 +1,347 @@
+[
+  {
+    "index": 0,
+    "obs": "obs-00.png",
+    "proprioception": {
+      "sim_time_s": 0.2,
+      "grip_overhead_pixel": [
+        151.5,
+        279.5
+      ],
+      "grip_height_mm": 140.0,
+      "finger_slide_mm": [
+        41.0,
+        41.0
+      ],
+      "arm_joint_radians": [
+        0.3139,
+        -0.9338,
+        0.0493,
+        -0.1655,
+        0.9632,
+        0.5423,
+        -0.0892
+      ]
+    },
+    "action_video": "action-00.webm",
+    "action_seconds": 5.4,
+    "answer": "{\"op\":\"pick\",\"u\":202,\"v\":245,\"height_mm\":27,\"lift_mm\":155}",
+    "usage": {
+      "input_tokens": 8449,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 27,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 8.965385158,
+    "request_utc": "2026-12-03T17:23:25.399650+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "pick",
+      "u": 202,
+      "v": 245,
+      "height_mm": 27,
+      "lift_mm": 155
+    }
+  },
+  {
+    "index": 1,
+    "obs": "obs-01.png",
+    "proprioception": {
+      "sim_time_s": 5.6,
+      "grip_overhead_pixel": [
+        200.8,
+        244.9
+      ],
+      "grip_height_mm": 153.3,
+      "finger_slide_mm": [
+        24.62,
+        24.62
+      ],
+      "arm_joint_radians": [
+        0.0085,
+        -0.8506,
+        0.1429,
+        -0.1392,
+        1.0294,
+        0.7494,
+        -0.2705
+      ]
+    },
+    "action_video": "action-01.webm",
+    "action_seconds": 1.7,
+    "answer": "{\"op\":\"align\",\"u\":199,\"v\":156,\"height_mm\":78}",
+    "usage": {
+      "input_tokens": 8486,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 12.437771737,
+    "request_utc": "2026-12-03T17:23:35.236747+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "align",
+      "u": 199,
+      "v": 156,
+      "height_mm": 78
+    }
+  },
+  {
+    "index": 2,
+    "obs": "obs-02.png",
+    "proprioception": {
+      "sim_time_s": 7.3,
+      "grip_overhead_pixel": [
+        203.0,
+        155.6
+      ],
+      "grip_height_mm": 82.6,
+      "finger_slide_mm": [
+        25.15,
+        24.11
+      ],
+      "arm_joint_radians": [
+        -0.0621,
+        -0.4715,
+        0.45,
+        0.0963,
+        0.7565,
+        0.4836,
+        -0.4147
+      ]
+    },
+    "action_video": "action-02.webm",
+    "action_seconds": 3.0,
+    "answer": "{\"op\":\"release\",\"withdraw_mm\":175}",
+    "usage": {
+      "input_tokens": 8516,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.945347663,
+    "request_utc": "2026-12-03T17:23:48.019300+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "release",
+      "withdraw_mm": 175
+    }
+  },
+  {
+    "index": 3,
+    "obs": "obs-03.png",
+    "proprioception": {
+      "sim_time_s": 10.3,
+      "grip_overhead_pixel": [
+        151.0,
+        285.9
+      ],
+      "grip_height_mm": 175.0,
+      "finger_slide_mm": [
+        41.0,
+        40.99
+      ],
+      "arm_joint_radians": [
+        0.3654,
+        -0.994,
+        -0.1275,
+        -0.2959,
+        1.0651,
+        0.6985,
+        -0.104
+      ]
+    },
+    "action_video": "action-03.webm",
+    "action_seconds": 6.7,
+    "answer": "{\"op\":\"pick\",\"u\":206,\"v\":75,\"height_mm\":27,\"lift_mm\":155}",
+    "usage": {
+      "input_tokens": 8543,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 27,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.77421437,
+    "request_utc": "2026-12-03T17:23:58.512814+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "pick",
+      "u": 206,
+      "v": 75,
+      "height_mm": 27,
+      "lift_mm": 155
+    }
+  },
+  {
+    "index": 4,
+    "obs": "obs-04.png",
+    "proprioception": {
+      "sim_time_s": 17.0,
+      "grip_overhead_pixel": [
+        205.1,
+        75.3
+      ],
+      "grip_height_mm": 153.5,
+      "finger_slide_mm": [
+        24.62,
+        24.62
+      ],
+      "arm_joint_radians": [
+        -0.1814,
+        -0.239,
+        0.4187,
+        -0.2644,
+        0.9535,
+        0.9256,
+        -0.9398
+      ]
+    },
+    "action_video": "action-04.webm",
+    "action_seconds": 1.5,
+    "answer": "{\"op\":\"align\",\"u\":201,\"v\":156,\"height_mm\":128}",
+    "usage": {
+      "input_tokens": 8585,
+      "cached_input_tokens": 5120,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.20753398,
+    "request_utc": "2026-12-03T17:24:09.336658+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "align",
+      "u": 201,
+      "v": 156,
+      "height_mm": 128
+    }
+  },
+  {
+    "index": 5,
+    "obs": "obs-05.png",
+    "proprioception": {
+      "sim_time_s": 18.5,
+      "grip_overhead_pixel": [
+        203.7,
+        155.7
+      ],
+      "grip_height_mm": 131.6,
+      "finger_slide_mm": [
+        24.86,
+        24.39
+      ],
+      "arm_joint_radians": [
+        -0.0534,
+        -0.5241,
+        0.3193,
+        -0.21,
+        0.8987,
+        0.7687,
+        -0.5631
+      ]
+    },
+    "action_video": "action-05.webm",
+    "action_seconds": 2.8,
+    "answer": "{\"op\":\"release\",\"withdraw_mm\":175}",
+    "usage": {
+      "input_tokens": 8616,
+      "cached_input_tokens": 5120,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 11.071222342,
+    "request_utc": "2026-12-03T17:24:18.879135+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "release",
+      "withdraw_mm": 175
+    }
+  },
+  {
+    "index": 6,
+    "obs": "obs-06.png",
+    "proprioception": {
+      "sim_time_s": 21.3,
+      "grip_overhead_pixel": [
+        151.0,
+        285.9
+      ],
+      "grip_height_mm": 175.0,
+      "finger_slide_mm": [
+        41.0,
+        40.99
+      ],
+      "arm_joint_radians": [
+        0.3597,
+        -0.9631,
+        -0.1529,
+        -0.3025,
+        1.0328,
+        0.7338,
+        -0.0872
+      ]
+    },
+    "action_video": "action-06.webm",
+    "action_seconds": 2.5,
+    "answer": "{\"op\":\"wait\",\"seconds\":2.5}",
+    "usage": {
+      "input_tokens": 8639,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.185783912,
+    "request_utc": "2026-12-03T17:24:30.442154+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "wait",
+      "seconds": 2.5
+    }
+  },
+  {
+    "index": 7,
+    "obs": "obs-07.png",
+    "proprioception": {
+      "sim_time_s": 23.8,
+      "grip_overhead_pixel": [
+        151.0,
+        286.0
+      ],
+      "grip_height_mm": 175.0,
+      "finger_slide_mm": [
+        41.0,
+        41.0
+      ],
+      "arm_joint_radians": [
+        0.3599,
+        -0.9633,
+        -0.153,
+        -0.3023,
+        1.0327,
+        0.7335,
+        -0.0866
+      ]
+    },
+    "action_video": "action-07.webm",
+    "action_seconds": 0.1,
+    "answer": "{\"op\":\"finish\"}",
+    "usage": {
+      "input_tokens": 8658,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 11.078172827,
+    "request_utc": "2026-12-03T17:24:40.030707+00:00",
+    "tool_calls": 0,
+    "action": {
+      "op": "finish"
+    }
+  }
+]

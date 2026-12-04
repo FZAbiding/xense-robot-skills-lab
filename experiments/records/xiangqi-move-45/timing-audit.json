@@ -1,0 +1,85 @@
+{
+  "fps": 25,
+  "size": [
+    768,
+    544
+  ],
+  "decision_clock": "Recorded monotonic end-to-end decision latency, from submitting the observation until the action was available, including any service or transport waits.",
+  "wait_display": "Freeze the associated observation; elapsed label updates each second. Cumulative waits are rounded to the nearest 40 ms frame.",
+  "action_clock": "Original clip playback speed, sampled at 25 Hz. Logged action_seconds is retained separately.",
+  "initial_hold_seconds": 0.4,
+  "terminal_hold_seconds": 1.0,
+  "steps": [
+    {
+      "index": 0,
+      "obs": "obs-00.png",
+      "decision_seconds": 12.298735321,
+      "encoded_wait_seconds": 12.28,
+      "timed_wait_start": 0.4,
+      "action_video": "action-00.webm",
+      "action_seconds": 0.1,
+      "fast_action_start": 0.4,
+      "timed_action_start": 12.68,
+      "encoded_action_seconds": 0.12,
+      "action_frames": 3
+    },
+    {
+      "index": 1,
+      "obs": "obs-01.png",
+      "decision_seconds": 8.737425304,
+      "encoded_wait_seconds": 8.76,
+      "timed_wait_start": 12.8,
+      "action_video": "action-01.webm",
+      "action_seconds": 2.9,
+      "fast_action_start": 0.52,
+      "timed_action_start": 21.56,
+      "encoded_action_seconds": 2.92,
+      "action_frames": 73
+    },
+    {
+      "index": 2,
+      "obs": "obs-02.png",
+      "decision_seconds": 9.571615354,
+      "encoded_wait_seconds": 9.56,
+      "timed_wait_start": 24.48,
+      "action_video": "action-02.webm",
+      "action_seconds": 1.1,
+      "fast_action_start": 3.44,
+      "timed_action_start": 34.04,
+      "encoded_action_seconds": 1.12,
+      "action_frames": 28
+    },
+    {
+      "index": 3,
+      "obs": "obs-03.png",
+      "decision_seconds": 8.349037559,
+      "encoded_wait_seconds": 8.36,
+      "timed_wait_start": 35.16,
+      "action_video": "action-03.webm",
+      "action_seconds": 3.6,
+      "fast_action_start": 4.56,
+      "timed_action_start": 43.52,
+      "encoded_action_seconds": 3.6,
+      "action_frames": 90
+    },
+    {
+      "index": 4,
+      "obs": "obs-04.png",
+      "decision_seconds": 9.151016961,
+      "encoded_wait_seconds": 9.16,
+      "timed_wait_start": 47.12,
+      "action_video": "action-04.webm",
+      "action_seconds": 0.1,
+      "fast_action_start": 8.16,
+      "timed_action_start": 56.28,
+      "encoded_action_seconds": 0.12,
+      "action_frames": 3
+    }
+  ],
+  "fast_seconds": 9.28,
+  "timed_seconds": 57.4,
+  "measured_wait_seconds": 48.107830499,
+  "encoded_wait_seconds": 48.12,
+  "action_packet_hashes_match": true,
+  "duration_error_seconds": 0.012169500999995364
+}

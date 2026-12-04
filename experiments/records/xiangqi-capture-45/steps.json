@@ -1,0 +1,468 @@
+[
+  {
+    "index": 0,
+    "obs": "obs-00.png",
+    "proprioception": {
+      "simulation_s": 0.3,
+      "left": {
+        "joint_rad": [
+          0.618,
+          1.092,
+          0.829,
+          -0.518,
+          -1.377,
+          1.171,
+          0.03
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-00.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:34.882594+00:00",
+    "answer": "{\"op\":\"declare\",\"board\":{\"d9\":\"k\",\"c6\":\"p\",\"c4\":\"R\",\"f0\":\"K\"},\"turn\":\"red\",\"orientation\":\"red_near\",\"from\":\"c4\",\"to\":\"c6\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8640,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 10.483842635,
+    "tool_calls": 0,
+    "action": {
+      "op": "declare",
+      "board": {
+        "d9": "k",
+        "c6": "p",
+        "c4": "R",
+        "f0": "K"
+      },
+      "turn": "red",
+      "orientation": "red_near",
+      "from": "c4",
+      "to": "c6",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 1,
+    "obs": "obs-01.png",
+    "proprioception": {
+      "simulation_s": 0.3,
+      "left": {
+        "joint_rad": [
+          0.618,
+          1.092,
+          0.829,
+          -0.518,
+          -1.377,
+          1.171,
+          0.03
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-01.webm",
+    "action_seconds": 2.9,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:45.469469+00:00",
+    "answer": "{\"op\":\"pick\",\"cell\":\"c6\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8716,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.038723017,
+    "tool_calls": 0,
+    "action": {
+      "op": "pick",
+      "cell": "c6",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 2,
+    "obs": "obs-02.png",
+    "proprioception": {
+      "simulation_s": 3.25,
+      "left": {
+        "joint_rad": [
+          -0.398,
+          0.733,
+          -0.164,
+          -0.075,
+          -1.294,
+          1.086,
+          0.635
+        ],
+        "finger_slide_mm": [
+          8.56,
+          8.56
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-02.webm",
+    "action_seconds": 1.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:55.306455+00:00",
+    "answer": "{\"op\":\"align\",\"cell\":\"discard\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8747,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 10.12197718,
+    "tool_calls": 0,
+    "action": {
+      "op": "align",
+      "cell": "discard",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 3,
+    "obs": "obs-03.png",
+    "proprioception": {
+      "simulation_s": 4.3,
+      "left": {
+        "joint_rad": [
+          -0.102,
+          1.092,
+          -0.036,
+          -0.011,
+          -1.162,
+          0.908,
+          0.089
+        ],
+        "finger_slide_mm": [
+          8.53,
+          8.6
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-03.webm",
+    "action_seconds": 3.6,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:52:05.759000+00:00",
+    "answer": "{\"op\":\"release\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8771,
+      "cached_input_tokens": 5120,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.10638282,
+    "tool_calls": 0,
+    "action": {
+      "op": "release",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 4,
+    "obs": "obs-04.png",
+    "proprioception": {
+      "simulation_s": 7.9,
+      "left": {
+        "joint_rad": [
+          0.681,
+          1.132,
+          0.823,
+          -0.509,
+          -1.411,
+          1.095,
+          0.039
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-04.webm",
+    "action_seconds": 2.9,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:52:15.672863+00:00",
+    "answer": "{\"op\":\"pick\",\"cell\":\"c4\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8786,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.069594176,
+    "tool_calls": 0,
+    "action": {
+      "op": "pick",
+      "cell": "c4",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 5,
+    "obs": "obs-05.png",
+    "proprioception": {
+      "simulation_s": 10.85,
+      "left": {
+        "joint_rad": [
+          -0.153,
+          0.839,
+          -0.118,
+          -0.359,
+          -1.477,
+          1.011,
+          0.78
+        ],
+        "finger_slide_mm": [
+          8.56,
+          8.56
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-05.webm",
+    "action_seconds": 1.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:52:25.392846+00:00",
+    "answer": "{\"op\":\"align\",\"cell\":\"c6\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8817,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 8.744405813,
+    "tool_calls": 0,
+    "action": {
+      "op": "align",
+      "cell": "c6",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 6,
+    "obs": "obs-06.png",
+    "proprioception": {
+      "simulation_s": 11.9,
+      "left": {
+        "joint_rad": [
+          -0.408,
+          0.784,
+          -0.23,
+          -0.068,
+          -1.356,
+          1.022,
+          0.652
+        ],
+        "finger_slide_mm": [
+          8.56,
+          8.56
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-06.webm",
+    "action_seconds": 3.6,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:52:34.456266+00:00",
+    "answer": "{\"op\":\"release\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8848,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.992284866,
+    "tool_calls": 0,
+    "action": {
+      "op": "release",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 7,
+    "obs": "obs-07.png",
+    "proprioception": {
+      "simulation_s": 15.5,
+      "left": {
+        "joint_rad": [
+          0.649,
+          1.112,
+          0.826,
+          -0.514,
+          -1.393,
+          1.133,
+          0.032
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-07.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:52:45.256966+00:00",
+    "answer": "{\"op\":\"finish\",\"board\":{\"d9\":\"k\",\"c6\":\"R\",\"f0\":\"K\"}}",
+    "usage": {
+      "input_tokens": 8869,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.24410001,
+    "tool_calls": 0,
+    "action": {
+      "op": "finish",
+      "board": {
+        "d9": "k",
+        "c6": "R",
+        "f0": "K"
+      }
+    }
+  }
+]

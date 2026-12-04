@@ -22,9 +22,9 @@ def marker_example():
     sys.path.insert(0, str(skill / "src"))
     from ik.kinematics import load_model
 
-    sdk = skill / "r1-7a_sdk"
+    sdk = LAB_ROOT / ".deps/r1-7a_sdk"
     if not (sdk / "urdf/URDF_R1-7A.tar.gz").is_file():
-        raise SystemExit("缺少官方模型。请按 LEARNING.zh.md 下载 R1-7a SDK。")
+        raise SystemExit("缺少官方模型。请运行 python scripts/deps.py --checks。")
     model = load_model(sdk, "right")
     target_q = (model.lower + model.upper) / 2
     position, rotation, _ = model.forward(target_q)

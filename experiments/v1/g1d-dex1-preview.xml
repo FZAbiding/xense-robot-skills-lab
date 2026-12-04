@@ -1,5 +1,5 @@
 <mujoco model="G1_D_Dex1">
-  <compiler angle="radian" meshdir="/home/xense/src/unitree_robotskills/artifacts/unitree-official/unitree_ros/robots/g1_d_description"/>
+  <compiler angle="radian" meshdir="unitree_ros/robots/g1_d_description"/>
 
   <asset>
     <mesh name="AGV_link" content_type="model/stl" file="meshes/AGV_link.STL"/>

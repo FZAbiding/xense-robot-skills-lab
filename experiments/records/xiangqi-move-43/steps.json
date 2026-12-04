@@ -1,0 +1,299 @@
+[
+  {
+    "index": 0,
+    "obs": "obs-00.png",
+    "proprioception": {
+      "simulation_s": 0.3,
+      "left": {
+        "joint_rad": [
+          0.618,
+          1.092,
+          0.829,
+          -0.518,
+          -1.377,
+          1.171,
+          0.03
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-00.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:00.476859+00:00",
+    "answer": "{\"op\":\"declare\",\"board\":{\"f9\":\"k\",\"i5\":\"r\",\"i4\":\"P\",\"d0\":\"K\"},\"turn\":\"black\",\"orientation\":\"red_near\",\"from\":\"i5\",\"to\":\"h5\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8631,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 13.530390149,
+    "tool_calls": 0,
+    "action": {
+      "op": "declare",
+      "board": {
+        "f9": "k",
+        "i5": "r",
+        "i4": "P",
+        "d0": "K"
+      },
+      "turn": "black",
+      "orientation": "red_near",
+      "from": "i5",
+      "to": "h5",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 1,
+    "obs": "obs-01.png",
+    "proprioception": {
+      "simulation_s": 0.3,
+      "left": {
+        "joint_rad": [
+          0.618,
+          1.092,
+          0.829,
+          -0.518,
+          -1.377,
+          1.171,
+          0.03
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-01.webm",
+    "action_seconds": 2.9,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:14.108651+00:00",
+    "answer": "{\"op\":\"pick\",\"cell\":\"i5\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8710,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 10.570006092,
+    "tool_calls": 0,
+    "action": {
+      "op": "pick",
+      "cell": "i5",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 2,
+    "obs": "obs-02.png",
+    "proprioception": {
+      "simulation_s": 3.25,
+      "left": {
+        "joint_rad": [
+          -0.515,
+          0.336,
+          -0.546,
+          -0.185,
+          -1.501,
+          0.838,
+          1.341
+        ],
+        "finger_slide_mm": [
+          8.56,
+          8.56
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-02.webm",
+    "action_seconds": 1.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:25.364508+00:00",
+    "answer": "{\"op\":\"align\",\"cell\":\"h5\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8732,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 10.1923881,
+    "tool_calls": 0,
+    "action": {
+      "op": "align",
+      "cell": "h5",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 3,
+    "obs": "obs-03.png",
+    "proprioception": {
+      "simulation_s": 4.3,
+      "left": {
+        "joint_rad": [
+          -0.48,
+          0.433,
+          -0.497,
+          -0.228,
+          -1.532,
+          0.866,
+          1.283
+        ],
+        "finger_slide_mm": [
+          8.56,
+          8.57
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-03.webm",
+    "action_seconds": 3.6,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:35.838580+00:00",
+    "answer": "{\"op\":\"release\",\"hand\":\"left\"}",
+    "usage": {
+      "input_tokens": 8763,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.01263266,
+    "tool_calls": 0,
+    "action": {
+      "op": "release",
+      "hand": "left"
+    }
+  },
+  {
+    "index": 4,
+    "obs": "obs-04.png",
+    "proprioception": {
+      "simulation_s": 7.9,
+      "left": {
+        "joint_rad": [
+          0.667,
+          1.123,
+          0.824,
+          -0.511,
+          -1.403,
+          1.112,
+          0.036
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      },
+      "right": {
+        "joint_rad": [
+          0.618,
+          -1.093,
+          -0.829,
+          -0.517,
+          1.375,
+          1.17,
+          -0.027
+        ],
+        "finger_slide_mm": [
+          23.0,
+          23.0
+        ]
+      }
+    },
+    "action_video": "action-04.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:51:45.653989+00:00",
+    "answer": "{\"op\":\"finish\",\"board\":{\"f9\":\"k\",\"h5\":\"r\",\"i4\":\"P\",\"d0\":\"K\"}}",
+    "usage": {
+      "input_tokens": 8781,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 31,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 8.845711306,
+    "tool_calls": 0,
+    "action": {
+      "op": "finish",
+      "board": {
+        "f9": "k",
+        "h5": "r",
+        "i4": "P",
+        "d0": "K"
+      }
+    }
+  }
+]

@@ -28,14 +28,19 @@ def main():
         sandbox = Path(tmp)
         if args.command == "check-skills":
             # Some upstream tests write setup state alongside the code.
-            shutil.copytree(source / "skills", sandbox / "skills")
+            shutil.copytree(source / "skills", sandbox / "unitree_gpt6")
+            (sandbox / "skills").symlink_to(sandbox / "unitree_gpt6", target_is_directory=True)
             shutil.copy2(source / "pyproject.toml", sandbox / "pyproject.toml")
             upstream = sandbox
         else:
             upstream = source
-        (sandbox / "unitree_gpt6").symlink_to(upstream / "skills", target_is_directory=True)
+            (sandbox / "unitree_gpt6").symlink_to(upstream / "skills", target_is_directory=True)
         env = dict(os.environ, UNITREE_SKILLS_ROOT=str(upstream), PYTHONDONTWRITEBYTECODE="1",
                    PYTHONPATH=os.pathsep.join(map(str, (sandbox, upstream, LAB / "closed_loop", LAB))))
+        env["PATH"] = str(Path(sys.executable).parent) + os.pathsep + env["PATH"]
+        dds = Path(sys.prefix) / "cyclonedds"
+        if dds.is_dir():
+            env.setdefault("CYCLONEDDS_HOME", str(dds))
         return subprocess.call([sys.executable, str(COMMANDS[args.command]), *args.args], cwd=ROOT, env=env)
 
 

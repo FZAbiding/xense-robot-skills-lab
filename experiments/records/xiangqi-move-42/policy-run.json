@@ -1,0 +1,11 @@
+{
+  "version": "v3.3",
+  "seed": 42,
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "low",
+  "max_decisions": 12,
+  "max_seconds": 600,
+  "adapter": "xiangqi",
+  "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+  "usage_source": "Robot policy CLI turn.completed usage only"
+}

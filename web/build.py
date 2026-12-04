@@ -36,6 +36,9 @@ def prepare_trials(bundle):
         archive.extractall(dest, filter="data")
     for trial in ARCHIVE["trials"]:
         for name, digest in trial["files"].items():
+            if name in {"result.json", "steps.json", "timing-audit.json", "policy-run.json"}:
+                if file_hash(ROOT / "experiments/records" / trial["run"] / name) != digest:
+                    raise ValueError(f"Git evidence differs from release: {trial['run']}/{name}")
             if file_hash(dest / trial["run"] / name) != digest:
                 raise ValueError(f"Invalid recording: {trial['run']}/{name}")
 

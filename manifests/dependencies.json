@@ -26,5 +26,9 @@
   "teleimager": {
     "url": "https://github.com/unitreerobotics/teleimager",
     "commit": "dc212befc907d50ff1711e8745e04b684345e6d8"
+  },
+  "r1-7a_sdk": {
+    "url": "https://github.com/unitreerobotics/r1-7a_sdk.git",
+    "commit": "11b1c5f0f286cc70990517516dbc0b3ce5e888db"
   }
 }

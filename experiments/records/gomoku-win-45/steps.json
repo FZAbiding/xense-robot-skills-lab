@@ -1,0 +1,328 @@
+[
+  {
+    "index": 0,
+    "obs": "obs-00.png",
+    "proprioception": {
+      "phase": "read",
+      "turn": 1,
+      "sim_time_s": 0.3,
+      "finger_slide_mm": [
+        41.0,
+        41.0
+      ],
+      "joint_radians": [
+        0.3848,
+        -0.8887,
+        0.0688,
+        -0.0598,
+        0.8607,
+        0.4002,
+        0.0146
+      ]
+    },
+    "action_video": "action-00.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:47:48.884578+00:00",
+    "answer": "{\"op\":\"read\",\"black\":[[12,8],[12,9],[12,10],[12,12]],\"white\":[[9,6],[10,10],[15,8],[15,12]],\"move\":[12,11]}",
+    "usage": {
+      "input_tokens": 8821,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.795264001,
+    "tool_calls": 0,
+    "action": {
+      "op": "read",
+      "black": [
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "white": [
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          12
+        ]
+      ],
+      "move": [
+        12,
+        11
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "obs": "obs-01.png",
+    "proprioception": {
+      "phase": "pick",
+      "turn": 1,
+      "sim_time_s": 0.3,
+      "finger_slide_mm": [
+        41.0,
+        41.0
+      ],
+      "joint_radians": [
+        0.3848,
+        -0.8887,
+        0.0688,
+        -0.0598,
+        0.8607,
+        0.4002,
+        0.0146
+      ]
+    },
+    "action_video": "action-01.webm",
+    "action_seconds": 3.8,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:47:58.824637+00:00",
+    "answer": "{\"op\":\"pick\",\"slot\":1,\"height_mm\":4}",
+    "usage": {
+      "input_tokens": 8892,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 8.787721166,
+    "tool_calls": 0,
+    "action": {
+      "op": "pick",
+      "slot": 1,
+      "height_mm": 4
+    }
+  },
+  {
+    "index": 2,
+    "obs": "obs-02.png",
+    "proprioception": {
+      "phase": "align",
+      "turn": 1,
+      "sim_time_s": 4.1,
+      "finger_slide_mm": [
+        2.84,
+        2.84
+      ],
+      "joint_radians": [
+        0.04,
+        -0.7398,
+        0.2198,
+        0.3707,
+        0.7212,
+        0.326,
+        0.1099
+      ]
+    },
+    "action_video": "action-02.webm",
+    "action_seconds": 2.4,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:48:08.908324+00:00",
+    "answer": "{\"op\":\"align\",\"row\":12,\"col\":11,\"height_mm\":6}",
+    "usage": {
+      "input_tokens": 8930,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.631953643,
+    "tool_calls": 0,
+    "action": {
+      "op": "align",
+      "row": 12,
+      "col": 11,
+      "height_mm": 6
+    }
+  },
+  {
+    "index": 3,
+    "obs": "obs-03.png",
+    "proprioception": {
+      "phase": "release",
+      "turn": 1,
+      "sim_time_s": 6.5,
+      "finger_slide_mm": [
+        2.84,
+        2.84
+      ],
+      "joint_radians": [
+        -0.2401,
+        -0.267,
+        0.4138,
+        0.7981,
+        0.5457,
+        0.1357,
+        -0.131
+      ]
+    },
+    "action_video": "action-03.webm",
+    "action_seconds": 3.8,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:48:19.500128+00:00",
+    "answer": "{\"op\":\"release\"}",
+    "usage": {
+      "input_tokens": 8952,
+      "cached_input_tokens": 3968,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 8.345219915,
+    "tool_calls": 0,
+    "action": {
+      "op": "release"
+    }
+  },
+  {
+    "index": 4,
+    "obs": "obs-04.png",
+    "proprioception": {
+      "phase": "confirm",
+      "turn": 1,
+      "sim_time_s": 10.3,
+      "finger_slide_mm": [
+        18.0,
+        18.0
+      ],
+      "joint_radians": [
+        0.385,
+        -0.8864,
+        0.0663,
+        -0.0602,
+        0.8581,
+        0.4024,
+        0.016
+      ]
+    },
+    "action_video": "action-04.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:48:29.174200+00:00",
+    "answer": "{\"op\":\"confirm\",\"black\":[[12,8],[12,9],[12,10],[12,11],[12,12]],\"white\":[[9,6],[10,10],[15,8],[15,12]],\"terminal\":true}",
+    "usage": {
+      "input_tokens": 8970,
+      "cached_input_tokens": 3968,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 57,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 9.743942431,
+    "tool_calls": 0,
+    "action": {
+      "op": "confirm",
+      "black": [
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "white": [
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          12
+        ]
+      ],
+      "terminal": true
+    }
+  },
+  {
+    "index": 5,
+    "obs": "obs-05.png",
+    "proprioception": {
+      "phase": "finish",
+      "turn": 1,
+      "sim_time_s": 10.3,
+      "finger_slide_mm": [
+        18.0,
+        18.0
+      ],
+      "joint_radians": [
+        0.385,
+        -0.8864,
+        0.0663,
+        -0.0602,
+        0.8581,
+        0.4024,
+        0.016
+      ]
+    },
+    "action_video": "action-05.webm",
+    "action_seconds": 0.1,
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "low",
+    "request_utc": "2026-12-03T18:48:39.067630+00:00",
+    "answer": "{\"op\":\"finish\"}",
+    "usage": {
+      "input_tokens": 9056,
+      "cached_input_tokens": 7296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9,
+      "reasoning_output_tokens": 0
+    },
+    "decision_seconds": 8.818589818,
+    "tool_calls": 0,
+    "action": {
+      "op": "finish"
+    }
+  }
+]

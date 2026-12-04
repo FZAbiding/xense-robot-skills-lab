@@ -1,0 +1,32 @@
+{
+  "version": "v1.1",
+  "model": "gpt-6.2-astra",
+  "seed": 17,
+  "stopped": "model_finish",
+  "calls": 3,
+  "decision_seconds": 32.30956813,
+  "usage": {
+    "input_tokens": 25674,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 51,
+    "reasoning_output_tokens": 0
+  },
+  "score": {
+    "passed": true,
+    "lateral_transfer_ink_samples": 0,
+    "max_measured_normal_force_N": 4.447921281923092,
+    "physics_samples": 4898,
+    "expected_strokes": 2,
+    "issued_strokes": 2,
+    "measured_contact_segments": 2,
+    "per_stroke_symmetric_hausdorff_upper_m": [
+      0.0003562388169497762,
+      0.0003558102895532348
+    ],
+    "tolerance_m": 0.001,
+    "total_simulated_time_s": 9.796,
+    "reference_file": "demo/g1d-x/strokes.json",
+    "all_parked_without_contact": true
+  }
+}

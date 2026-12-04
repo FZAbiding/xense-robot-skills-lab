@@ -1,0 +1,31 @@
+{
+  "version": "v1.0",
+  "model": "gpt-6.2-astra",
+  "seed": 17,
+  "stopped": "model_finish",
+  "calls": 2,
+  "decision_seconds": 23.177875096,
+  "usage": {
+    "input_tokens": 17073,
+    "cached_input_tokens": 12416,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "score": {
+    "passed": true,
+    "lateral_transfer_ink_samples": 0,
+    "max_measured_normal_force_N": 4.739577464458928,
+    "physics_samples": 2695,
+    "expected_strokes": 1,
+    "issued_strokes": 1,
+    "measured_contact_segments": 1,
+    "per_stroke_symmetric_hausdorff_upper_m": [
+      0.00035435319797783954
+    ],
+    "tolerance_m": 0.001,
+    "total_simulated_time_s": 5.39,
+    "reference_file": "artifacts/isaac-preflight/skill-smoke-XSi67z/ready/strokes.json",
+    "all_parked_without_contact": true
+  }
+}

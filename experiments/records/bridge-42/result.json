@@ -1,0 +1,115 @@
+{
+  "version": "v3.5",
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "low",
+  "seed": 42,
+  "stopped": "model_finish",
+  "calls": 9,
+  "decision_seconds": 97.352152798,
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 45568,
+    "input_tokens": 79354,
+    "output_tokens": 301,
+    "reasoning_output_tokens": 80
+  },
+  "missing_usage_receipts": 0,
+  "score": {
+    "passed": true,
+    "policy_finished": true,
+    "geometry_coverage": {
+      "tower": 1.0,
+      "deck": 1.0,
+      "cables": 1.0
+    },
+    "pooled_mainline_coverage": 1.0,
+    "pigment_precision": {
+      "vermilion": 1.0,
+      "blue": 1.0
+    },
+    "lateral_transfer_ink_samples": 0,
+    "physical_probe_measurements": [
+      {
+        "phase": "measure",
+        "measured_tip_xyz_m": [
+          0.29913759788541916,
+          -0.1704268258637102,
+          0.6508160981230362
+        ],
+        "force_N": 3.395167697588526
+      },
+      {
+        "phase": "measure",
+        "measured_tip_xyz_m": [
+          0.34353003147717043,
+          -0.17042605010747572,
+          0.6508168444509875
+        ],
+        "force_N": 2.9339802800375296
+      },
+      {
+        "phase": "measure",
+        "measured_tip_xyz_m": [
+          0.2991371705079606,
+          -0.20004100274544867,
+          0.650816161006182
+        ],
+        "force_N": 3.3573549999934755
+      },
+      {
+        "phase": "measure",
+        "measured_tip_xyz_m": [
+          0.3435359779509016,
+          -0.2000433887201966,
+          0.6508169000779025
+        ],
+        "force_N": 2.895541648491086
+      }
+    ],
+    "physical_palette_contacts": [
+      {
+        "phase": "dip_vermilion",
+        "measured_tip_xyz_m": [
+          0.2862166398844145,
+          -0.19600868608580943,
+          0.6504937101718549
+        ],
+        "force_N": 3.219930540007734,
+        "pad": "vermilion",
+        "peak_normal_force_N": 3.232060330289328
+      },
+      {
+        "phase": "dip_water",
+        "measured_tip_xyz_m": [
+          0.3542036432988711,
+          -0.1739898007378172,
+          0.6504947312115665
+        ],
+        "force_N": 2.5523793729512647,
+        "pad": "water",
+        "peak_normal_force_N": 2.5735459686704303
+      },
+      {
+        "phase": "dip_blue",
+        "measured_tip_xyz_m": [
+          0.3542041309942187,
+          -0.19600278143240385,
+          0.6504947629134878
+        ],
+        "force_N": 2.526561364549137,
+        "pad": "blue",
+        "peak_normal_force_N": 2.548655868363447
+      }
+    ],
+    "all_parked_without_contact": true,
+    "ink_strokes_by_color": [
+      "vermilion",
+      "vermilion",
+      "vermilion",
+      "blue",
+      "blue"
+    ],
+    "rubric_sha256": "555b0b8415c1c9acf431906364d376ed70050b3d156cf3f4f6fa657589ae3856",
+    "photo_sha256": "824a000807f7f99a029aed1d9ac05e9239a5f3272fb422a89a60c19c968606e4"
+  }
+}
