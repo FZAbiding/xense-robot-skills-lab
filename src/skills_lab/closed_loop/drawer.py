@@ -277,7 +277,7 @@ class Evaluator:
             continuous_stable_s=round(self.stable, 3),
             **self.final,
             physics_truth_trace=self.rows,
-            source_asset=str(ASSET.relative_to(scene.ROOT)),
+            source_asset=str(ASSET.relative_to(scene.OFFICIAL)),
             source_sha256=hashlib.sha256(ASSET.read_bytes()).hexdigest(),
             adaptations="Official cabinet visual mesh, USD convex part AABBs, top slide travel scaled to 136 mm. Upper drawer scale X .34, Y .22, Z .68; full cabinet rotated 180 degrees about Z and inset into bench. Lower joints fixed. Passive rail .65 kg, damping 4, friction .7 N; fitted cyan grip sleeve. 50 mm free cube reduced from stock 3 kg to .55 kg. No warehouse; official G1-D right-arm fixed bench rig and encoder-driven jaws.",
         )

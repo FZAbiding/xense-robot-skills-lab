@@ -1,0 +1,414 @@
+{
+  "dataset": "unitreerobotics/unitree_sim_isaaclab_usds",
+  "revision": "7df6282bb9524d1bf2f846636e6e9d2f684bbbed",
+  "files": [
+    {
+      "path": "assets/objects/PackingTable/PackingTable.usd",
+      "size": 16479324,
+      "sha256": "841457256b476a7dafc432d1d22517531a8b1ef1dc1bb335d2b10b50451b1787",
+      "blob": "6e6fcc3db82a26f2ec319336d89869de30565bc2"
+    },
+    {
+      "path": "assets/objects/drawers/cabinet_collider.usd",
+      "size": 266990,
+      "sha256": "af9703419973d930349c5a8a63ba2360ea57884fcd5dd78bc0fb86992d50782c",
+      "blob": "480f47f7a7181188f5900d941e34e593a6543623"
+    },
+    {
+      "path": "assets/objects/table_with_yellowbox.usd",
+      "size": 11210902,
+      "sha256": "3cb9e95c5cf40424431345f68b91d75c7844eddfc3af8d85798a8a72ed09cf86",
+      "blob": "84712209704946e834012eec764306550b6b3a75"
+    },
+    {
+      "path": "assets/scenes/make_sandwich/src/tasks/sandwich_booth/props/bread.usda",
+      "size": 18527,
+      "sha256": null,
+      "blob": "8427f97eda3f8fd83b582accf4b9b0773969f9e8"
+    },
+    {
+      "path": "assets/scenes/make_sandwich/src/tasks/sandwich_booth/props/lettuce.usda",
+      "size": 110775,
+      "sha256": null,
+      "blob": "192b0939b1e421a5ebdd9f1af5a2e5f7a0476237"
+    },
+    {
+      "path": "assets/scenes/make_sandwich/src/tasks/sandwich_booth/props/plate.usda",
+      "size": 309947,
+      "sha256": null,
+      "blob": "302fac28954bdad47b55c016ac8b5e94c36905b8"
+    },
+    {
+      "path": "assets/scenes/make_sandwich/src/tasks/sandwich_booth/props/table.usda",
+      "size": 36016,
+      "sha256": null,
+      "blob": "30c5454190cbfe2b29f3bcaed5a3c0171c442a62"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/README.md",
+      "size": 578,
+      "sha256": null,
+      "blob": "f5ed843cfab00c57270ce68d5c77049d69aa4752"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/Camera.STL",
+      "size": 338084,
+      "sha256": "9ac57a9bc1fe9f8a1aff2b679626f61bbb3a8e7c789cb330a07ae000be8a66b3",
+      "blob": "9ed4933647c3c3fa39645487b8f39cc858cd09db"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/Dex1_base_link.STL",
+      "size": 1261084,
+      "sha256": "a4e95f91e1b3a349580080bf01d34307221c6be1462c01900392e677dbf668e5",
+      "blob": "7925cc2f1ce6b2a8b6a8618d2ca303d845e4d05b"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/Dex1_finger_link_1.STL",
+      "size": 478484,
+      "sha256": "f34639c388f4a0b14670b7076307c76aae927dd076b426887d4677adf82790a8",
+      "blob": "1b7db2fd85e0cc69357b082f6856aef1f58d12cf"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/Dex1_finger_link_2.STL",
+      "size": 478484,
+      "sha256": "ee154ad8f5209d23387d85bed5622319151615e31bec0bd12fc44eccfa29603d",
+      "blob": "2a354723e2f353945a15f663e01de946a7ebcd3b"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/Left_Wheel_link.STL",
+      "size": 470084,
+      "sha256": "09c88e244da0d5087d3313d5ed7f5b06162c98126a0383cc5e8e6d34579b4386",
+      "blob": "6c45b6fb2aad1fcaacb33be6ee184f184bedac73"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/Right_Wheel_link.STL",
+      "size": 470084,
+      "sha256": "3341865c7d2bc7f494b1037631443b7ffe550e49ec0abad5348b292d29c17ccb",
+      "blob": "8daf8fbbd1677fe3b76194aae939d2c210a5d038"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/base_link.STL",
+      "size": 4181384,
+      "sha256": "a9e6b7fd0a8c2c852ca3552bfa68097d46311f32896a9c7e2d17761467d9b98e",
+      "blob": "60617d6c91a7b6ca97ec82153988ef76c3cd5478"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_0_link.STL",
+      "size": 2727684,
+      "sha256": "96e9cb7581f54cc5e2684b03a2c6fde6e843d5199431e40d0c14986cc71a4165",
+      "blob": "07edaaf9f577dcff87bdf5ef08ce4c4810e6b701"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_11_link.STL",
+      "size": 2310684,
+      "sha256": "9942dc6d87a9f28e367274ba5ed0df124435c89599b6a58107dd38b84f05e74a",
+      "blob": "d003c4864036b71c2d2d8c1096581d09b5c14514"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_12_link.STL",
+      "size": 5080484,
+      "sha256": "ca20e901470b93b0c00233cce089f1bccbcde2bf23cdba2cf8d0dec2d1e1aca8",
+      "blob": "e4b20b35a9399ab5984cf7ec0c6c268c07685942"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_21_link.STL",
+      "size": 2310684,
+      "sha256": "79a3088bc8803595ca7cb8c38c822f42deecc9fb0c064908c558105c3a9cf678",
+      "blob": "7cc608b0ebf18a238ee3a6245633441583b9850f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_22_link.STL",
+      "size": 5080484,
+      "sha256": "ccde6fce2222368672f782dfaa562c7eea640f0e71a03fbb4f66a0bbc52fe7af",
+      "blob": "b8638915928dd5cb74caebe009a53d7898cac22f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_31_link.STL",
+      "size": 2310684,
+      "sha256": "79a3088bc8803595ca7cb8c38c822f42deecc9fb0c064908c558105c3a9cf678",
+      "blob": "7cc608b0ebf18a238ee3a6245633441583b9850f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_32_link.STL",
+      "size": 5080484,
+      "sha256": "ccde6fce2222368672f782dfaa562c7eea640f0e71a03fbb4f66a0bbc52fe7af",
+      "blob": "b8638915928dd5cb74caebe009a53d7898cac22f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_41_link.STL",
+      "size": 2310684,
+      "sha256": "79a3088bc8803595ca7cb8c38c822f42deecc9fb0c064908c558105c3a9cf678",
+      "blob": "7cc608b0ebf18a238ee3a6245633441583b9850f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_42_link.STL",
+      "size": 5080484,
+      "sha256": "ccde6fce2222368672f782dfaa562c7eea640f0e71a03fbb4f66a0bbc52fe7af",
+      "blob": "b8638915928dd5cb74caebe009a53d7898cac22f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_51_link.STL",
+      "size": 2310684,
+      "sha256": "79a3088bc8803595ca7cb8c38c822f42deecc9fb0c064908c558105c3a9cf678",
+      "blob": "7cc608b0ebf18a238ee3a6245633441583b9850f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/left_52_link.STL",
+      "size": 5080484,
+      "sha256": "ccde6fce2222368672f782dfaa562c7eea640f0e71a03fbb4f66a0bbc52fe7af",
+      "blob": "b8638915928dd5cb74caebe009a53d7898cac22f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_0_link.STL",
+      "size": 2719984,
+      "sha256": "e5f190d224a0777f156859fb63a409161b78fda4d7feccc567a60a113730c850",
+      "blob": "cc4e1c2de6978dcffe75fc379252c40875ca772b"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_11_link.STL",
+      "size": 2311284,
+      "sha256": "8c7d9bfa448d82d413193ae183c92200bdc50acdbb74a58ac8b49ba5d090a665",
+      "blob": "25103f1f7499d062f305dc57fda171dfa1bdae26"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_12_link.STL",
+      "size": 5067884,
+      "sha256": "2a8afbcb7f5ffa2a43f42b081b5dc0a82b6323bdc81fec2ee927db5b8168eeaf",
+      "blob": "d2741494ea11b756cc984d6fa5f94aee5f76ed59"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_21_link.STL",
+      "size": 2311284,
+      "sha256": "a73f680da9b546378158514f0fb4126d55be01ccd7965eef0f3cc2ed29b9dadc",
+      "blob": "038d1b7345efc71d8ad543326dfdd11088d79032"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_22_link.STL",
+      "size": 5067884,
+      "sha256": "2d8875078ae5d03c598ab2413bad93e861fb0d9c90ede7b28cd7d6dfbcfa2e61",
+      "blob": "4d6d36413af07d34336b155d1037a4066e775fe4"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_31_link.STL",
+      "size": 2311284,
+      "sha256": "a73f680da9b546378158514f0fb4126d55be01ccd7965eef0f3cc2ed29b9dadc",
+      "blob": "038d1b7345efc71d8ad543326dfdd11088d79032"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_32_link.STL",
+      "size": 5067884,
+      "sha256": "2d8875078ae5d03c598ab2413bad93e861fb0d9c90ede7b28cd7d6dfbcfa2e61",
+      "blob": "4d6d36413af07d34336b155d1037a4066e775fe4"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_41_link.STL",
+      "size": 2311284,
+      "sha256": "a73f680da9b546378158514f0fb4126d55be01ccd7965eef0f3cc2ed29b9dadc",
+      "blob": "038d1b7345efc71d8ad543326dfdd11088d79032"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_42_link.STL",
+      "size": 5067884,
+      "sha256": "2d8875078ae5d03c598ab2413bad93e861fb0d9c90ede7b28cd7d6dfbcfa2e61",
+      "blob": "4d6d36413af07d34336b155d1037a4066e775fe4"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_51_link.STL",
+      "size": 2311284,
+      "sha256": "a73f680da9b546378158514f0fb4126d55be01ccd7965eef0f3cc2ed29b9dadc",
+      "blob": "038d1b7345efc71d8ad543326dfdd11088d79032"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/dex2_5/right_52_link.STL",
+      "size": 5067884,
+      "sha256": "2d8875078ae5d03c598ab2413bad93e861fb0d9c90ede7b28cd7d6dfbcfa2e61",
+      "blob": "4d6d36413af07d34336b155d1037a4066e775fe4"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/front_left_caster_Roll_link.STL",
+      "size": 294484,
+      "sha256": "8b6d7fd800039387dadbbe905f21b856a014641e304269d352531177e68e46d7",
+      "blob": "92d5e4507cbecc2afbf8ffdfd7674c9d59cb9a5f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/front_left_caster_Yaw_link.STL",
+      "size": 301384,
+      "sha256": "91c3190b59e945a40b0cddbbf721b6162d7443ae6b8b023a2c913fdc8f845661",
+      "blob": "8a0a339de19a1bdc2e5828e04b3dca5fc838a101"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/front_right_caster_Roll_link.STL",
+      "size": 294484,
+      "sha256": "241853e788c8cfb09c6e02fc06b90c26caa000d734342f1b7715f8ad15e4f43b",
+      "blob": "d991faa5b45c902494c7bc2430626f29a79ecbd4"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/front_right_caster_Yaw_link.STL",
+      "size": 301384,
+      "sha256": "e64c58331b721062fe119ef622ae975fe1b23e150d35b1f02fda114e752280c3",
+      "blob": "1919ce0fb412a8f1715deb66e0fa9bafacb879eb"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/head_pitch_Link.STL",
+      "size": 279084,
+      "sha256": "f2c64723273d93c2da9d5e204f27cd569f8fda0477dc0595760ce09d9d7f9db9",
+      "blob": "d6811293e2b41efe19c293b122ee8e50bf02beda"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/head_yaw_Link.STL",
+      "size": 1122384,
+      "sha256": "2ba30deb440e2584b7595d619ed3829c4ec52ae5c78a2e929b8be70577ceadf3",
+      "blob": "b46da0937d11d237e8d08d98b7819f2154f00bcc"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_elbow_link.STL",
+      "size": 373384,
+      "sha256": "e6b6584de6ec6c629da24fbebdc7b88cccd7ed24ad0d7547fa2d871fce4faa7c",
+      "blob": "4205f9ecb8d63caae67a8b3ce8b8832ff25e2c6b"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_shoulder_pitch_Link.STL",
+      "size": 420084,
+      "sha256": "df713bd42d5349868befd618a7e571815677c7f39d026f716a56c366a9521a00",
+      "blob": "9fdf74a4bdd9fb03ffa06b141002ab4f8a444c71"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_shoulder_roll_link.STL",
+      "size": 542884,
+      "sha256": "7fcfd330aa78b58a9f2dcbf6f87d62b6314eae3678d36abbbc1632a29cf9d7b9",
+      "blob": "7d2e6af39071c95dd1f09153d73ac23a1d7375d3"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_shoulder_yaw_link.STL",
+      "size": 649584,
+      "sha256": "6b09a1c14f9ef1a38fe4d658b4e51586f972b0bace28cd90caada7d80db50fb0",
+      "blob": "01779d836496280366bfecfcbe8129bb12d4c571"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_wrist_pitch_link.STL",
+      "size": 527484,
+      "sha256": "7b3c0568ebd0c864e2401d80436cb6ea0fdc4b83ac0892311d734e33b35a7bff",
+      "blob": "8d4bcbd485bd14a219ddf38e4649b3b6db2bc471"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_wrist_roll_link.STL",
+      "size": 165084,
+      "sha256": "1cab8b3cf32fd7423b663d600dbc2666f5bcb3c78998c701335111bc8b96848b",
+      "blob": "7e3e348a8fd934d6dfa49bdbedef8ad312ca4198"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/left_wrist_yaw_link.STL",
+      "size": 657784,
+      "sha256": "e490c5848bfab23e4780789cb65e98fa1788f104e759c5647caa0b2eee10f8e2",
+      "blob": "a2e45719a803fb515e7015ca745ddca55761042a"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/lift_mount_link.STL",
+      "size": 12284,
+      "sha256": "1bd33bf5a12005f2c7f4f0e580fc40b0ac6242898077afa8621429bce34b512c",
+      "blob": "72f7fb3da0ec1aeb5523ac8da8cb48a91aa0a9a5"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/lift_stage1_link.STL",
+      "size": 28884,
+      "sha256": "63368dd170c97a4a4c8ee6fbd331352687aee04e129ca49e5bf187ddf82729bd",
+      "blob": "42171d2879369c72c162db3c49eef968a48a4deb"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/lift_stage2_link.STL",
+      "size": 69984,
+      "sha256": "dccf3ebd7390c90548cdb07e1acb0b3198a67f6351e3b3432a7b8f6971f3cd7e",
+      "blob": "872f8097ef6421182da35a4cb0845fac87d6e56f"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/pelvis_link.STL",
+      "size": 18884,
+      "sha256": "17486b5bb0ee7b24608a87983a45bd690b87515345ebd20161a8d0287b45bfe6",
+      "blob": "ec4f019ca1c5916bedf199e5e1cb36c628ffefb4"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/rear_left_caster_Roll_link.STL",
+      "size": 294484,
+      "sha256": "75c1d1bb63ebc022a1f9f96ddf639d9773d7d731f8720880887dd0e5011dcc16",
+      "blob": "92db2a95ecda33d84f4a8132ca8cd4aebed873e0"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/rear_left_caster_Yaw_link.STL",
+      "size": 301384,
+      "sha256": "04b8d6ae703f0bd3a051b99fd498e0350f2ac17367f9b1f3dc50ae68e9438dc6",
+      "blob": "b374f7c028f5f895f0531b92988859b49282ed56"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/rear_right_caster_Roll_link.STL",
+      "size": 294484,
+      "sha256": "40cc63c5af5a8b0c28c269c2fec5da81353e846edbf48b0f17b2b072a827f427",
+      "blob": "7b91073564ee6b552634dd7865c75d07c4d9db41"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/rear_right_caster_Yaw_link.STL",
+      "size": 301384,
+      "sha256": "9450b99657a58470d2989921c79fc21f098e457e492c37fa11d4f32063fb67d1",
+      "blob": "38bcb5c299656c9cce069e8b3e0d157b41f58a06"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_elbow_link.STL",
+      "size": 365284,
+      "sha256": "1bd3a60789fe4b35ce399d6134e53fa84010f2c6c3e3d888c5cfd91b095ae37e",
+      "blob": "88e806f377df9c5b6b8a0a493205b936021a972c"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_shoulder_pitch_Link.STL",
+      "size": 425184,
+      "sha256": "beba627f582135b63c05d71e410d6bd5510f313d6fa0229aca67d06c05b92216",
+      "blob": "5177d765d99ec81d8dd74188c0f96a00c753170a"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_shoulder_roll_link.STL",
+      "size": 535034,
+      "sha256": "97e41a1b567ffda5019cdefe9bfe6b0c637b589d07ccaaece5aa4e6ed2b31d15",
+      "blob": "9df6c216a1c7d0182b656f4074441edfc8fcd735"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_shoulder_yaw_link.STL",
+      "size": 643184,
+      "sha256": "37f814647983716e1049c18815a6d6f45eb616b9db1958469b4eb21914fc7e05",
+      "blob": "41be48c2f3d56d1f4f88e5fff2ef812e07b16b78"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_wrist_pitch_link.STL",
+      "size": 527584,
+      "sha256": "74974a903dd795cf43d19dd67d0e8b455433d38eeeab016b2873da35882160a9",
+      "blob": "650fd5ea4d4cc593afbef8fbc64976472dff9ff1"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_wrist_roll_link.STL",
+      "size": 164084,
+      "sha256": "c4f86872bfa9f72a19e331b7c3b2fb5bf1282e2b6b88b60642abfe3cb8ae4a7d",
+      "blob": "4d64b234216ebc5ac78669cd85bba0ec896e1dd5"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/right_wrist_yaw_link.STL",
+      "size": 657284,
+      "sha256": "87f1fcfa6bfbffb8478b7164652f6c9067f56ea47b52859b718d48b59b214050",
+      "blob": "9b280ff7783686f42c683e1374311582a531828d"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/meshes/waist_yaw_link.STL",
+      "size": 2065984,
+      "sha256": "54b7f815c79e0b085e783286fdaa64796f0e0ce00e13410b100921390b4c1135",
+      "blob": "ea4f5b2b183002490648eaa9329c99b803dff620"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/r1_d_with_dex1_1.urdf",
+      "size": 37999,
+      "sha256": null,
+      "blob": "494208ac5ca5536a384f976f894f6a51a1494fdd"
+    },
+    {
+      "path": "assets/urdf/r1_d_description/r1_d_with_dex2_5.urdf",
+      "size": 54016,
+      "sha256": null,
+      "blob": "905eb6f8d45efec221d896b747a1f4bbc0d3284b"
+    }
+  ]
+}

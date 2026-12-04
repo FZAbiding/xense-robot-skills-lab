@@ -28,6 +28,8 @@ python scripts/lab.py smoke
 python scripts/lab.py run v1.2 runs/my-xense-01 --seed 42 --max-decisions 18 --max-seconds 600
 ```
 
+若要一次检查 14 个工位，请先运行 `python scripts/scene_assets.py`，按哈希恢复固定版本的 USD 和机器人资源，再运行 `python scripts/lab.py smoke --all`。该检查读取各任务首帧，无需访问 Astra。
+
 第一条命令从干净 Skills 检出加载棋规，在 MuJoCo 中完成观察、动作、再观察。第二条会实际调用 Astra，使用新的试次目录。已发布的报告可直接浏览，也可以用 README 中的构建命令复现。
 
 ## 为自研平台写第一项 skill

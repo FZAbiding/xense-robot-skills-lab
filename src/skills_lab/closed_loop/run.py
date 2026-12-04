@@ -125,12 +125,17 @@ def encode(frames, fps, path):
             raise RuntimeError("Action clip encode failed")
 
 
-def run(version, seed, out, limit, max_seconds=None):
-    writing = version in {"v1.0", "v1.1", "v1.2", "v2.2", "v3.5"}
+def task_adapter(version):
     adapters = {"v2.4": "stacking", "v2.5": "drawer", "v2.6": "sandwich",
                 "v3.1": "gomoku", "v3.2": "gomoku", "v3.3": "xiangqi", "v3.4": "xiangqi", "v3.5": "bridge"}
-    adapter = adapters.get(version, "writing" if writing else "manipulation")
-    module = importlib.import_module(adapter)
+    default = "writing" if version in {"v1.0", "v1.1", "v1.2", "v2.2"} else "manipulation"
+    return importlib.import_module(adapters.get(version, default))
+
+
+def run(version, seed, out, limit, max_seconds=None):
+    module = task_adapter(version)
+    adapter = module.__name__
+    writing = adapter in {"writing", "bridge"}
     out.mkdir(parents=True,exist_ok=False)
     reference = out / "reference.png" if writing else None
     if version == "v3.5":
