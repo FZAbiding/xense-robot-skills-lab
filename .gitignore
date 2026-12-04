@@ -1,0 +1,10 @@
+.deps/
+.venv/
+artifacts/
+runs/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+.env
+.cache/

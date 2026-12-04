@@ -1,0 +1,30 @@
+{
+  "unitree_robotskills": {
+    "url": "https://github.com/FZAbiding/unitree_robotskills.git",
+    "commit": "143f01f9a6866248192cc33ce57e58abe35d817d"
+  },
+  "unitree_model": {
+    "url": "https://github.com/unitreerobotics/unitree_model.git",
+    "commit": "b6a8942b0803b6c137e58cef12beb4b03e4a2fa7"
+  },
+  "unitree_mujoco": {
+    "url": "https://github.com/unitreerobotics/unitree_mujoco.git",
+    "commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d"
+  },
+  "unitree_ros": {
+    "url": "https://github.com/unitreerobotics/unitree_ros.git",
+    "commit": "de7f712acbe0b9dde77ca4e1c35183396c2a9b82"
+  },
+  "unitree_sim_isaaclab": {
+    "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab.git",
+    "commit": "bd3c1c4ec20128c6f8de85f74e8fbe05307aea12"
+  },
+  "IsaacLab": {
+    "url": "https://github.com/isaac-sim/IsaacLab.git",
+    "commit": "e3f7d9ff1f5d7f8280de3ece9000b7117f66bcf4"
+  },
+  "teleimager": {
+    "url": "https://github.com/unitreerobotics/teleimager",
+    "commit": "dc212befc907d50ff1711e8745e04b684345e6d8"
+  }
+}
