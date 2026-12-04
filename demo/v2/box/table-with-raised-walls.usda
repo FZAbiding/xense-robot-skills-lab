@@ -1,0 +1,35 @@
+#usda 1.0
+(
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Root" (
+    prepend references = @../../../artifacts/unitree-official/unitree_sim_isaaclab/assets/objects/table_with_yellowbox.usd@
+)
+{
+    over "PackingTable_2"
+    {
+        over "Cube"
+        {
+            double3 xformOp:translate = (0.10479440383638594, 0.20805898168537967, 1.0440513166733807)
+        }
+
+        over "Cube_01"
+        {
+            double3 xformOp:translate = (0.05965131401133826, 0.2542280448104486, 1.0440513166733807)
+        }
+
+        over "Cube_02"
+        {
+            double3 xformOp:translate = (0.15050157637011843, 0.25358686489279275, 1.0440513166733807)
+        }
+
+        over "Cube_03"
+        {
+            double3 xformOp:translate = (0.10409242115479853, 0.3, 1.0440513166733807)
+        }
+    }
+}
+

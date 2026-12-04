@@ -1,0 +1,24 @@
+[skills/g1d_chess] $ .venv/bin/python scripts/verify_package.py
+{
+  "status": "passed",
+  "files_verified": 199,
+  "hashes_verified": false,
+  "python_syntax_files": 51,
+  "robot_calls": false,
+  "errors": []
+}
+
+(exit 0)
+
+[skills/g1d_chess] $ .venv/bin/python -m unittest discover -s tests
+.............usage: internal_service.py [-h] [--interface INTERFACE] [--endpoint ENDPOINT]
+                           [--camera-host CAMERA_HOST] [--log-dir LOG_DIR]
+                           [--gripper-open-sign {-1,1}]
+internal_service.py: error: configure interface and camera-host via CLI or CHESS_* variables
+.........................................................
+----------------------------------------------------------------------
+Ran 70 tests in 6.877s
+
+OK
+
+(exit 0)

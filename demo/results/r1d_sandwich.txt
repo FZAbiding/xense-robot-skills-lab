@@ -1,0 +1,112 @@
+[.] $ .venv/bin/python demo/run_offline.py --example sandwich --output <临时输出目录>/sandwich.png
+{
+  "objects": {
+    "toaster": {
+      "kind": "toaster",
+      "state": "fixed",
+      "pos": [
+        0.42,
+        -0.13,
+        0.67
+      ],
+      "top_z": 0.745
+    },
+    "bread1": {
+      "kind": "bread",
+      "state": "flat",
+      "pos": [
+        0.4,
+        0.02,
+        0.6175
+      ],
+      "top_z": 0.625
+    },
+    "bread2": {
+      "kind": "bread",
+      "state": "flat",
+      "pos": [
+        0.4,
+        0.02,
+        0.6625
+      ],
+      "top_z": 0.67
+    },
+    "plate": {
+      "kind": "plate",
+      "state": "fixed",
+      "pos": [
+        0.4,
+        0.02,
+        0.6025
+      ],
+      "top_z": 0.61
+    },
+    "pink_plate": {
+      "kind": "plate",
+      "state": "fixed",
+      "pos": [
+        0.36,
+        0.22,
+        0.6025
+      ],
+      "top_z": 0.61
+    },
+    "lettuce": {
+      "kind": "lettuce",
+      "state": "free",
+      "pos": [
+        0.4,
+        0.02,
+        0.64
+      ],
+      "top_z": 0.655
+    }
+  },
+  "attached": {
+    "left": null,
+    "right": null
+  },
+  "events": [
+    "right grasped bread1",
+    "right released bread1 -> flat (fell 0.5 cm)",
+    "right grasped lettuce",
+    "right released lettuce -> free (fell 0.5 cm)",
+    "right grasped bread2",
+    "right released bread2 -> flat (fell 0.5 cm)"
+  ],
+  "success": {
+    "done": true,
+    "stack_on_plate": [
+      "bread",
+      "lettuce",
+      "bread"
+    ]
+  }
+}
+
+(exit 0)
+
+[.] $ .venv/bin/python demo/run_offline.py --example sandwich-plan
+{
+  "ok": true,
+  "reason": null,
+  "target_m": [
+    0.5094124659930893,
+    -0.1523214142039651,
+    0.7598759941091726
+  ],
+  "path_points": 5,
+  "min_table_gap_m": 0.0947,
+  "min_clearance_m": 0.0446
+}
+
+(exit 0)
+
+[.] $ .venv/bin/python -m unittest discover -s skills/r1d_sandwich/tests
+..........................................
+----------------------------------------------------------------------
+Ran 42 tests in 1.917s
+
+OK
+
+(exit 0)

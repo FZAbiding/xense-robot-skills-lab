@@ -1,0 +1,63 @@
+{
+  "renderer": "MuJoCo 4.1.0",
+  "physical_execution": false,
+  "frames": 341,
+  "fps": 15,
+  "rendered_batches": [
+    "batch-00002",
+    "batch-00003",
+    "batch-00004",
+    "batch-00006",
+    "batch-00007",
+    "batch-00008",
+    "batch-00010",
+    "batch-00011"
+  ],
+  "simulated_workcell_translation_m": [
+    0.29,
+    -0.205,
+    0.63
+  ],
+  "max_tip_error_m": 8.38441102402045e-05,
+  "measured_contact_samples": [
+    18,
+    18,
+    34,
+    8,
+    48,
+    49,
+    34,
+    8
+  ],
+  "stroke_ids": [
+    "01-X-1",
+    "01-X-2",
+    "02-E-1",
+    "02-E-2",
+    "03-N-1",
+    "04-S-1",
+    "05-E-1",
+    "05-E-2"
+  ],
+  "trace_width_m": 0.001,
+  "transfer_interior_min_vertical_clearances_m": [
+    0.13002111066447786,
+    0.12993035999629066,
+    0.12989445397286903,
+    0.12978219970206883,
+    0.12942921618908243,
+    0.12926212249547864,
+    0.12923301658615183
+  ],
+  "adjacent_letter_ink_gaps_m": [
+    0.0019997285575348864,
+    0.0020010881677932644,
+    0.0020027814612631487,
+    0.002147298068339799
+  ],
+  "sources": {
+    "artifacts/unitree-official/g1d-dex1-preview.xml": "7bca6fbb5a6ce819a42aae4e0f4c7bf45eb4b1233e49109a2c8e98c48364438e",
+    "demo/g1d-xense/plan.json": "1b3a98af86a08bbd95c97ffd34be81c99fd6696b63b229656d7a7ef9566538b6"
+  },
+  "limitations": "Position-only kinematic replay with a virtual pen. Timing is illustrative. Only PAINT batches are replayed. Contact forces, collisions, dynamics and hardware performance were not validated."
+}

@@ -1,0 +1,326 @@
+{
+  "sample_hz": 10,
+  "run_count": 8,
+  "runs": [
+    {
+      "run": "gomoku-rounds-42",
+      "seed": 42,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 18,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 131328,
+        "input_tokens": 165762,
+        "output_tokens": 572,
+        "reasoning_output_tokens": 12
+      },
+      "wait_s": 190.651947945,
+      "fast_s": 33.84,
+      "timed_s": 224.48,
+      "action_packets_identical": true,
+      "adapter_sha256": "244e497c5a6f0ee7446a102c4603226b489c3490846cbb4492b6faa3818d42fc",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 2.7755575615628914e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0007421639946055471,
+          "new_stone_error_grid": 0.053011713900396225
+        },
+        {
+          "turn": 2,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.0019799999999999957,
+          "max_old_motion_from_first_sample_m": 0.0019806312125178636,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0004957740734727644,
+          "new_stone_error_grid": 0.03541243381948317
+        },
+        {
+          "turn": 3,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.0019799999999999818,
+          "max_old_motion_from_first_sample_m": 0.0019806312125178775,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0002999454139674842,
+          "new_stone_error_grid": 0.02142467242624887
+        }
+      ]
+    },
+    {
+      "run": "gomoku-rounds-43",
+      "seed": 43,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 18,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 116736,
+        "input_tokens": 165743,
+        "output_tokens": 611,
+        "reasoning_output_tokens": 51
+      },
+      "wait_s": 178.268778046,
+      "fast_s": 33.84,
+      "timed_s": 212.12,
+      "action_packets_identical": true,
+      "adapter_sha256": "244e497c5a6f0ee7446a102c4603226b489c3490846cbb4492b6faa3818d42fc",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 2.7755575615628914e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.00030348336534450216,
+          "new_stone_error_grid": 0.02167738323889301
+        },
+        {
+          "turn": 2,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.001990100499974804,
+          "max_old_motion_from_first_sample_m": 0.0019902009948746576,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0005082151154048766,
+          "new_stone_error_grid": 0.036301079671776905
+        },
+        {
+          "turn": 3,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.0019801010075245974,
+          "max_old_motion_from_first_sample_m": 1.0000000000010001e-05,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0005087641195387292,
+          "new_stone_error_grid": 0.036340294252766366
+        }
+      ]
+    },
+    {
+      "run": "gomoku-rounds-44",
+      "seed": 44,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 18,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 116736,
+        "input_tokens": 165753,
+        "output_tokens": 631,
+        "reasoning_output_tokens": 71
+      },
+      "wait_s": 180.528669584,
+      "fast_s": 33.84,
+      "timed_s": 214.36,
+      "action_packets_identical": true,
+      "adapter_sha256": "244e497c5a6f0ee7446a102c4603226b489c3490846cbb4492b6faa3818d42fc",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 6.206335383118183e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 2.1539287920428694e-05,
+          "new_stone_error_grid": 0.0015385205657449067
+        },
+        {
+          "turn": 2,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.0020100248754679607,
+          "max_old_motion_from_first_sample_m": 0.002010422841095871,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.00020212863646284558,
+          "new_stone_error_grid": 0.014437759747346112
+        },
+        {
+          "turn": 3,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.002000024999843754,
+          "max_old_motion_from_first_sample_m": 0.002000649894409316,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0003710843903646824,
+          "new_stone_error_grid": 0.0265060278831916
+        }
+      ]
+    },
+    {
+      "run": "gomoku-rounds-45",
+      "seed": 45,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 18,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 114560,
+        "input_tokens": 165727,
+        "output_tokens": 630,
+        "reasoning_output_tokens": 70
+      },
+      "wait_s": 182.365269893,
+      "fast_s": 33.84,
+      "timed_s": 216.2,
+      "action_packets_identical": true,
+      "adapter_sha256": "244e497c5a6f0ee7446a102c4603226b489c3490846cbb4492b6faa3818d42fc",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 2.7755575615628914e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0005237016219803904,
+          "new_stone_error_grid": 0.03740725871288503
+        },
+        {
+          "turn": 2,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.0005299999999999749,
+          "max_old_motion_from_first_sample_m": 9.99999999995449e-06,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.00047279281406928327,
+          "new_stone_error_grid": 0.03377091529066309
+        },
+        {
+          "turn": 3,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 0.0005299999999999749,
+          "max_old_motion_from_first_sample_m": 1.4142135623745093e-05,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 7.437402829426422e-05,
+          "new_stone_error_grid": 0.005312430592447444
+        }
+      ]
+    },
+    {
+      "run": "gomoku-win-42",
+      "seed": 42,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 6,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 36480,
+        "input_tokens": 53634,
+        "output_tokens": 170,
+        "reasoning_output_tokens": 0
+      },
+      "wait_s": 60.597380299,
+      "fast_s": 11.76,
+      "timed_s": 72.36,
+      "action_packets_identical": true,
+      "adapter_sha256": "ab06095d4e35af94a00c40530f99abe3f71f5594ad733b8ad3b326a3f67bc2ee",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 2.7755575615628914e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0008902477346822,
+          "new_stone_error_grid": 0.06358912390587143
+        }
+      ]
+    },
+    {
+      "run": "gomoku-win-43",
+      "seed": 43,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 6,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 40448,
+        "input_tokens": 53645,
+        "output_tokens": 170,
+        "reasoning_output_tokens": 0
+      },
+      "wait_s": 58.65612267,
+      "fast_s": 11.76,
+      "timed_s": 70.4,
+      "action_packets_identical": true,
+      "adapter_sha256": "ab06095d4e35af94a00c40530f99abe3f71f5594ad733b8ad3b326a3f67bc2ee",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 5.551115123125783e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.00014706002908219603,
+          "new_stone_error_grid": 0.01050428779158543
+        }
+      ]
+    },
+    {
+      "run": "gomoku-win-44",
+      "seed": 44,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 6,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 38272,
+        "input_tokens": 53626,
+        "output_tokens": 170,
+        "reasoning_output_tokens": 0
+      },
+      "wait_s": 63.665041105,
+      "fast_s": 11.76,
+      "timed_s": 75.44,
+      "action_packets_identical": true,
+      "adapter_sha256": "ab06095d4e35af94a00c40530f99abe3f71f5594ad733b8ad3b326a3f67bc2ee",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 5.551115123125783e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.00031944453118694783,
+          "new_stone_error_grid": 0.022817466513353417
+        }
+      ]
+    },
+    {
+      "run": "gomoku-win-45",
+      "seed": 45,
+      "success": true,
+      "policy_model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "calls": 6,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 22528,
+        "input_tokens": 53621,
+        "output_tokens": 170,
+        "reasoning_output_tokens": 0
+      },
+      "wait_s": 55.122690974,
+      "fast_s": 11.76,
+      "timed_s": 66.88,
+      "action_packets_identical": true,
+      "adapter_sha256": "ab06095d4e35af94a00c40530f99abe3f71f5594ad733b8ad3b326a3f67bc2ee",
+      "turn_audits": [
+        {
+          "turn": 1,
+          "sample_count": 100,
+          "max_old_center_grid_error_m": 5.551115123125783e-17,
+          "max_old_motion_from_first_sample_m": 0.0,
+          "old_stones_outside_original_half_pitch": [],
+          "new_stone_error_m": 0.0007464588251751987,
+          "new_stone_error_grid": 0.05331848751251419
+        }
+      ]
+    }
+  ]
+}

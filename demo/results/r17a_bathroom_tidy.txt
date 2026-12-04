@@ -1,0 +1,20 @@
+[.] $ R1_PY=.venv/bin/python bash skills/r17a_bathroom_tidy/scripts/check.sh
+── compile
+── skill catalog
+技能目录：没问题
+── workflow
+config/workflow.json: valid
+── scene
+skills/r17a_bathroom_tidy/config/scene.json：合法
+  台面 z -0.022，墙 y ≥ -0.245 / x ≥ -0.58，挡块 1 个，扫描位 3 + 2
+  cup_pink: 杯口半径 0.042，杯口高 0.095
+  cup_green: 杯口半径 0.034，杯口高 0.08
+── offline tests
+.........................................
+----------------------------------------------------------------------
+Ran 41 tests in 9.457s
+
+OK
+✓ all checks passed
+
+(exit 0)

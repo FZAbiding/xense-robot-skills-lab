@@ -1,0 +1,56 @@
+{
+  "seed": 8,
+  "success": true,
+  "checks": {
+    "lift": true,
+    "target": true,
+    "stable_window": true,
+    "support_height": true,
+    "open_and_withdrawn": true,
+    "single_episode": true
+  },
+  "initial": [
+    -0.3474,
+    0.3508,
+    0.9691
+  ],
+  "final": [
+    -0.2474,
+    0.3172,
+    0.9691
+  ],
+  "target": [
+    -0.24955755822441206,
+    0.31836766139548345,
+    0.9690998192382876
+  ],
+  "target_reference": "Measured cylinder after initial settling, displaced (-25, -100) mm in pre-motion base XY.",
+  "target_radius_m": 0.05,
+  "final_target_xy_error_m": 0.00245326122258321,
+  "maximum_bottom_lift_m": 0.08031091321651773,
+  "maximum_center_lift_m": 0.08100000000000007,
+  "settle_observation_s": 1.2,
+  "measured_settle_duration_s": 1.0,
+  "final_window_position_range_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max_window_linear_speed_m_s": 0.0,
+  "max_window_angular_speed_rad_s": 0.0,
+  "final_axis_tilt_deg": 0.002562339715203832,
+  "max_window_bottom_table_error_m": 4.785632706405529e-05,
+  "final_fk_grip_center_separation_m": 0.13110122043755518,
+  "closed_finger_joint_positions_m": [
+    0.01915,
+    0.01922
+  ],
+  "final_finger_joint_positions_m": [
+    0.041,
+    0.041
+  ],
+  "episode_ids": [
+    15
+  ],
+  "contact_reporting": "Stock API exposes poses and joint states. Table support is inferred from bottom height and stability. Finger closure under load and free-object motion are indirect evidence of grip."
+}

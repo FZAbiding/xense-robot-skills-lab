@@ -1,6 +1,6 @@
 .deps/
 .venv/
-artifacts/
+/artifacts/
 runs/
 dist/
 *.egg-info/

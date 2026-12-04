@@ -1,0 +1,168 @@
+{
+  "scope": "Completed v3.5 live-policy runs, including failures. Usage counts only the provider receipts from robot decisions.",
+  "freeze": "freeze.json",
+  "held_out_seeds": [
+    43,
+    44,
+    45
+  ],
+  "held_out_passes": 3,
+  "held_out_trials": 3,
+  "trials": [
+    {
+      "directory": "bridge-42",
+      "seed": 42,
+      "stopped": "model_finish",
+      "passed": true,
+      "calls": 9,
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "per_structure": {
+        "tower": 1.0,
+        "deck": 1.0,
+        "cables": 1.0
+      },
+      "pooled_coverage": 1.0,
+      "per_color_precision": {
+        "vermilion": 1.0,
+        "blue": 1.0
+      },
+      "transfer_ink": 0,
+      "dipped": [
+        "vermilion",
+        "water",
+        "blue"
+      ],
+      "parked": true,
+      "decision_seconds": 97.352152798,
+      "fast_seconds": 31.6,
+      "timed_seconds": 128.96,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 45568,
+        "input_tokens": 79354,
+        "output_tokens": 301,
+        "reasoning_output_tokens": 80
+      },
+      "missing_receipts": 0
+    },
+    {
+      "directory": "bridge-43",
+      "seed": 43,
+      "stopped": "model_finish",
+      "passed": true,
+      "calls": 9,
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "per_structure": {
+        "tower": 0.9292333614153327,
+        "deck": 1.0,
+        "cables": 1.0
+      },
+      "pooled_coverage": 0.9740340030911901,
+      "per_color_precision": {
+        "vermilion": 1.0,
+        "blue": 1.0
+      },
+      "transfer_ink": 0,
+      "dipped": [
+        "vermilion",
+        "water",
+        "blue"
+      ],
+      "parked": true,
+      "decision_seconds": 90.874466711,
+      "fast_seconds": 32.8,
+      "timed_seconds": 123.68,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 48896,
+        "input_tokens": 79338,
+        "output_tokens": 273,
+        "reasoning_output_tokens": 56
+      },
+      "missing_receipts": 0
+    },
+    {
+      "directory": "bridge-44",
+      "seed": 44,
+      "stopped": "model_finish",
+      "passed": true,
+      "calls": 9,
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "per_structure": {
+        "tower": 1.0,
+        "deck": 1.0,
+        "cables": 1.0
+      },
+      "pooled_coverage": 1.0,
+      "per_color_precision": {
+        "vermilion": 1.0,
+        "blue": 1.0
+      },
+      "transfer_ink": 0,
+      "dipped": [
+        "vermilion",
+        "water",
+        "blue"
+      ],
+      "parked": true,
+      "decision_seconds": 98.80851624,
+      "fast_seconds": 32.56,
+      "timed_seconds": 131.36,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 51072,
+        "input_tokens": 79643,
+        "output_tokens": 357,
+        "reasoning_output_tokens": 92
+      },
+      "missing_receipts": 0
+    },
+    {
+      "directory": "bridge-45",
+      "seed": 45,
+      "stopped": "model_finish",
+      "passed": true,
+      "calls": 9,
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "low",
+      "per_structure": {
+        "tower": 1.0,
+        "deck": 1.0,
+        "cables": 1.0
+      },
+      "pooled_coverage": 1.0,
+      "per_color_precision": {
+        "vermilion": 1.0,
+        "blue": 1.0
+      },
+      "transfer_ink": 0,
+      "dipped": [
+        "vermilion",
+        "water",
+        "blue"
+      ],
+      "parked": true,
+      "decision_seconds": 100.536687217,
+      "fast_seconds": 31.76,
+      "timed_seconds": 132.28,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 43776,
+        "input_tokens": 79353,
+        "output_tokens": 342,
+        "reasoning_output_tokens": 123
+      },
+      "missing_receipts": 0
+    }
+  ],
+  "total_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189312,
+    "input_tokens": 317688,
+    "output_tokens": 1273,
+    "reasoning_output_tokens": 351
+  }
+}

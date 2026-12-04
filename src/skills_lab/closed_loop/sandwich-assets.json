@@ -1,0 +1,62 @@
+{
+  "robot": "Unitree R1-A7-D with Dex1",
+  "dataset": "unitreerobotics/unitree_sim_isaaclab_usds",
+  "revision": "7df6282bb9524d1bf2f846636e6e9d2f684bbbed",
+  "task_reference": "Isaac-Make-Sandwich-R1A7D-Dex1-Joint",
+  "physics": "MuJoCo reduced kitchen workcell",
+  "source_sha256": {
+    "urdf/r1_d_description/r1_d_with_dex1_1.urdf": "53ddb28c365637916743d1f371156cb02226f2573d344ed1612b202d50a917cf",
+    "scenes/make_sandwich/src/tasks/sandwich_booth/props/table.usda": "35cbacebd031ddda07e88b57df309fcb3392ddaa5f057d2fda996558d1e88a38",
+    "scenes/make_sandwich/src/tasks/sandwich_booth/props/bread.usda": "9c05749c02e4e4e6e9152cf70e7a727070aca74d71d9df59e2e398561a2700ab",
+    "scenes/make_sandwich/src/tasks/sandwich_booth/props/lettuce.usda": "3efb922f3a80976486f9ae64c29f773b5804c036180cd3aae6ae4ec6eaeca179",
+    "scenes/make_sandwich/src/tasks/sandwich_booth/props/plate.usda": "d0f148abeed4643b48612538c0c8e520ba8408e6214324e67bd6b5ce092b0a34"
+  },
+  "geometry_m": {
+    "bread": [
+      0.052,
+      0.048,
+      0.016
+    ],
+    "lettuce": [
+      0.056,
+      0.046,
+      0.012
+    ],
+    "plate_collision_radius": 0.064,
+    "plate_floor_height_above_table": 0.005,
+    "table_surface_height": 0.7506
+  },
+  "timing": {
+    "physics_step_s": 0.002,
+    "telemetry_interval_s": 0.1
+  },
+  "acceptance": {
+    "bilateral_grasp_for_each_layer": true,
+    "minimum_lift_above_table_m": 0.025,
+    "all_projected_corners_within_plate_radius_m": 0.063,
+    "required_contact_pairs": [
+      [
+        "plate",
+        "bottom_bread"
+      ],
+      [
+        "bottom_bread",
+        "lettuce"
+      ],
+      [
+        "lettuce",
+        "top_bread"
+      ]
+    ],
+    "withdrawn_jaw_center_minimum_distance_m": 0.055,
+    "max_linear_velocity_m_s": 0.014,
+    "max_angular_velocity_rad_s": 0.12,
+    "continuous_settled_s": 2
+  },
+  "limitations": [
+    "URDF mobile base, lift and left arm held fixed. Right arm and both right Dex1 fingers remain articulated.",
+    "Reduced countertop workcell uses the official sandwich-booth table top, bread, lettuce and plate visual triangles, rescaled and colored with flat materials.",
+    "Rigid free-body cuboids represent the layers; a stationary flat disc represents the plate; simplified distal finger pads alone collide with food. Food deformation and transfer of liquids are outside this scenario.",
+    "Cartesian pick/place primitives execute finite approach, close/release and withdrawal segments at model-supplied RGB pixel locations and heights. Controllers read encoders; only scoring reads free-body poses and solver contacts."
+  ]
+}

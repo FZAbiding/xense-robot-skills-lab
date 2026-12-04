@@ -1,0 +1,8 @@
+[skills/r1d_chess] $ PYTHONPATH=src:setup/arm-calibration/r1_d/third_party/unitree_sdk2_python .venv/bin/python -m unittest discover -s tests
+...............................................................................
+----------------------------------------------------------------------
+Ran 79 tests in 159.801s
+
+OK
+
+(exit 0)

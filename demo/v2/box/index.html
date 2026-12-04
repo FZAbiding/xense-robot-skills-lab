@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v2.3 · 红块入盒</title><link rel="stylesheet" href="../results.css"></head><body><main>
+<nav aria-label="演示导航">
+<a href="../../index.html#versions">演示目录</a>
+<a href="../index.html">v2 计划与执行记录</a></nav>
+<h1>v2.3 · 红块入盒</h1><p>右臂将红块提过盒沿，松爪后由盒底支撑。</p>
+<figure><video src="replay.webm" poster="poster.jpg" controls playsinline
+preload="metadata" aria-label="红块入盒的基准运行回放"></video>
+<figcaption>基准运行 · MuJoCo 接触仿真</figcaption></figure>
+<h2>四种摆位的 MuJoCo 验收结果</h2><div class="scroll"><table><thead><tr>
+<th>初始摆位</th><th>物体抬高</th><th>松爪后稳定</th><th>所有角点在盒内</th><th>接触与位姿</th></tr></thead>
+<tbody><tr><td>基准</td><td>128.3 mm</td><td>1.25 s</td><td>是</td><td><a href="trajectory-0.csv.gz">轨迹 CSV</a></td></tr><tr><td>偏移 1</td><td>128.3 mm</td><td>1.25 s</td><td>是</td><td><a href="trajectory-1.csv.gz">轨迹 CSV</a></td></tr><tr><td>偏移 2</td><td>128.4 mm</td><td>1.25 s</td><td>是</td><td><a href="trajectory-2.csv.gz">轨迹 CSV</a></td></tr><tr><td>偏移 3</td><td>128.2 mm</td><td>1.25 s</td><td>是</td><td><a href="trajectory-3.csv.gz">轨迹 CSV</a></td></tr></tbody></table></div><p>使用官方 G1-D 与工作台外形。两块指垫和桌面代理碰撞体参与求解，其他机器人连杆及自碰撞未纳入本次验收。 原资产的盒壁上沿与桌面齐平。本回放将盒壁升高约 100 毫米，并在桌面上设置独立盒底。</p><p><a href="usd-geometry.json">原版盒壁测量</a> · <a href="table-with-raised-walls.usda">修正高度的 USD 层</a></p>
+<h2>Isaac 官方红块场景</h2><p>已加载原始场景并推进两个 PhysX 子步。 <a href="../official/redblock/step.json">查看物理状态</a></p>
+<footer><a href="result.json">完整结果与模型设置</a> ·
+<a href="../manipulation/replay.py">复跑脚本</a></footer>
+</main></body></html>

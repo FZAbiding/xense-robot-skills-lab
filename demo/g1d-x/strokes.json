@@ -1,0 +1,11 @@
+{
+  "format": "astra-paint-strokes/v1",
+  "purpose": "simulation",
+  "paper_size_m": [0.06, 0.04],
+  "reload_every": 3,
+  "palette": {"blue": "#397eb9"},
+  "strokes": [
+    {"id": "x-diagonal-1", "color": "blue", "points_uv_m": [[0.017, 0.006], [0.043, 0.034]]},
+    {"id": "x-diagonal-2", "color": "blue", "points_uv_m": [[0.043, 0.006], [0.017, 0.034]]}
+  ]
+}

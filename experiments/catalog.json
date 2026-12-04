@@ -1,0 +1,64 @@
+[
+  {
+    "version": "v1.0",
+    "title": "画直线",
+    "baseline": "sim-progress.html"
+  },
+  {
+    "version": "v1.1",
+    "title": "写 X",
+    "baseline": "g1d-x/index.html"
+  },
+  {
+    "version": "v1.2",
+    "title": "写 XENSE",
+    "baseline": "g1d-xense/index.html"
+  },
+  {
+    "version": "v2.1",
+    "title": "抓放圆柱",
+    "baseline": "v2/cylinder/index.html"
+  },
+  {
+    "version": "v2.2",
+    "title": "接触写 XENSE",
+    "baseline": "v2/contact-writing/index.html"
+  },
+  {
+    "version": "v2.3",
+    "title": "红块入盒",
+    "baseline": "v2/box/index.html"
+  },
+  {
+    "version": "v2.4",
+    "title": "三色堆叠"
+  },
+  {
+    "version": "v2.5",
+    "title": "红块入抽屉"
+  },
+  {
+    "version": "v2.6",
+    "title": "三明治装盘"
+  },
+  {
+    "version": "v3.1",
+    "title": "五子棋一手成五"
+  },
+  {
+    "version": "v3.2",
+    "title": "五子棋连续响应"
+  },
+  {
+    "version": "v3.3",
+    "title": "中国象棋普通走子"
+  },
+  {
+    "version": "v3.4",
+    "title": "中国象棋吃子"
+  },
+  {
+    "version": "v3.5",
+    "title": "金门大桥双色绘画"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "renderer": "MuJoCo 4.1.0",
+  "physical_execution": false,
+  "frames": 103,
+  "fps": 15,
+  "rendered_batches": [
+    "batch-00002",
+    "batch-00003"
+  ],
+  "simulated_workcell_translation_m": [
+    0.29,
+    -0.205,
+    0.63
+  ],
+  "max_tip_error_m": 9.854990977296133e-05,
+  "measured_contact_samples": [
+    14,
+    14
+  ],
+  "crossing_world_xy_m": [
+    0.31999445413203303,
+    -0.18498866621555532
+  ],
+  "mid_transfer_min_vertical_clearance_m": 0.12940107935137612,
+  "mid_transfer_samples": 1,
+  "sources": {
+    "artifacts/unitree-official/g1d-dex1-preview.xml": "7bca6fbb5a6ce819a42aae4e0f4c7bf45eb4b1233e49109a2c8e98c48364438e",
+    "demo/g1d-x/plan.json": "b82a3aea37c566d56c9555336625bde7ddd8292e90ed71adbec803a8bb218608"
+  },
+  "limitations": "Position-only kinematic replay with a virtual pen. Timing is illustrative. Contact forces, collisions, dynamics and hardware performance were not validated."
+}

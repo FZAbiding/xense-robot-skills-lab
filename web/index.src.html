@@ -1,0 +1,42 @@
+<header class="intro">
+    <div><h1>机器人技能演示</h1><p>按机器人浏览原仓库录像与技能验证记录，或选取实验版本查看 Astra 的实际决策和回放。</p></div>
+    <div class="stats" aria-label="交付范围"><span><strong>10</strong>段录像</span><span><strong>9</strong>个技能目录</span></div>
+  </header>
+  <nav class="versions" aria-label="实验版本" id="versions">
+    <strong>在线 Astra</strong><a href="closed-loop/index.html">全部试次</a>
+    <div data-version-links></div>
+  </nav>
+  <details id="task-usage"><summary>查看各任务的模型、推理强度和 token 用量</summary><div data-task-usage style="overflow-x:auto"></div></details>
+  <details class="versions"><summary>查看原控制基线</summary><div data-version-links="baseline"></div></details>
+  <div class="console" id="demos">
+    <figure class="stage">
+      <video id="video" width="1920" height="1080" src="../assets/demo_draw.mp4" poster="posters/demo_draw.jpg" preload="none" playsinline controls aria-label="G1-D 绘画录像"></video>
+      <figcaption><div><span id="stage-model">G1-D · 原仓库录像</span><h2 id="stage-title">绘画</h2></div><a id="mp4" href="../assets/demo_draw.mp4">打开 MP4</a></figcaption>
+    </figure>
+    <aside class="playlist" aria-labelledby="playlist-title">
+      <h2 id="playlist-title">演示列表</h2>
+      <div id="filters" class="filters" aria-label="按机器人筛选"></div>
+      <ul id="queue" class="queue"></ul>
+      <noscript>打开中文学习文档查看全部录像链接。</noscript>
+    </aside>
+  </div>
+  <section class="evidence" aria-labelledby="evidence-heading" aria-live="polite">
+    <div>
+      <div class="result-heading"><h2 id="evidence-heading">本地验证</h2><span class="status" id="status">载入结果</span></div>
+      <p id="evidence-text"></p>
+      <p id="test-count"></p>
+      <div class="links"><a id="log">查看运行日志</a><a id="readme">技能说明</a><a id="skill">SKILL.zh.md</a></div>
+    </div>
+    <figure class="output" id="output" hidden><img id="output-image" width="340" height="220" alt=""><figcaption id="output-caption"></figcaption></figure>
+  </section>
+  <section class="workflow" aria-labelledby="workflow-heading">
+    <h2 id="workflow-heading">一次机器人任务怎么完成</h2>
+    <div class="steps">
+      <span><strong>观察</strong><small>读取相机和机器人状态</small></span><span class="arrow" aria-hidden="true">→</span>
+      <span><strong>规划</strong><small>Agent 根据 SKILL.md 选择步骤</small></span><span class="arrow" aria-hidden="true">→</span>
+      <span><strong>执行</strong><small>用 CLI 或 MCP 调用工具</small></span><span class="arrow" aria-hidden="true">→</span>
+      <span><strong>验证</strong><small>查看新画面，判断结果</small></span>
+    </div>
+    <p>复跑命令、目录位置和真机准备步骤见 <a href="../learning.html">中文学习文档</a>。</p>
+  </section>
+  <footer>页面读取仓库里的视频与离线验证产物。真机录像经过剪辑或加速。</footer>

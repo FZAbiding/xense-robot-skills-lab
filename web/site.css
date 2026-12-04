@@ -1,0 +1,30 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#172925;font:16px/1.55 "Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+main{max-width:1080px;margin:auto;padding:20px clamp(16px,4vw,48px) 64px}a{color:#105f55;text-underline-offset:3px}
+.navtop,.links,.switch{display:flex;align-items:center;flex-wrap:wrap;gap:9px 16px}.navtop{border-bottom:1px solid #ccd7d1;padding-bottom:10px}
+h1{font-size:clamp(32px,5vw,55px);letter-spacing:-.04em;line-height:1.14;margin:27px 0 10px}h2{margin:26px 0 10px;font-size:24px}h3{margin:0 0 4px;font-size:18px}
+p{margin:7px 0 14px}.muted,small{color:#52635c}.jump a,.switch button{padding:6px 12px;border:1px solid #9daea2;border-radius:5px;text-decoration:none}
+.jump{margin:15px 0 25px}.section{padding:6px 0 16px;border-top:1px solid #c9d2ca;scroll-margin:12px}.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+.card{display:flex;align-items:center;overflow:hidden;gap:14px;padding:10px;background:white;border:1px solid #cbd5cc;border-radius:8px;text-decoration:none;color:inherit}
+.card:hover,.card:focus-visible{outline:2px solid #1e7562}.card img{width:96px;height:72px;object-fit:contain;background:#15211d;border-radius:5px}
+.card small{display:block}.status{font-weight:700}.pass{color:#116340}.fail{color:#a33b26}.box{background:white;padding:14px;border:1px solid #cbd5cc;border-radius:8px}
+.metrics{display:flex;gap:12px 32px;flex-wrap:wrap;margin:10px 0}.metrics div{display:flex;flex-direction:column}.metrics strong{font-size:20px}.metrics small{font-size:13px}
+video{display:block;width:100%;max-height:65vh;background:#131d1a;border-radius:4px}.switch{margin-bottom:12px}.switch button{background:#fff;color:#145446;font:inherit;cursor:pointer}.switch button[aria-pressed=true]{background:#145446;border-color:#145446;color:white}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff}th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid #dae1db}th{background:#e1e9e3}td:nth-child(2){min-width:125px}code{font:14px/1.5 "IBM Plex Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere}.links{margin:12px 0}details{margin-top:14px}
+@media(max-width:540px){.metrics{gap:10px 18px}th,td{padding:7px}.card img{width:82px}.switch button{flex:1;font-size:14px}}
+:root{--work-accent:#105f55;--work-text:#172925;--work-dim:#52635c;--work-border:#cbd5cc;--work-bg:#f3f5f3}
+body{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
+main{width:100%;min-width:0;max-width:1240px;margin:0 auto;padding:36px clamp(20px,4vw,60px) 72px}
+main>h1:first-child,.intro h1{margin-top:0}
+.rail{position:sticky;top:0;height:100vh;height:100dvh;overflow:auto;background:#fbfcfa;border-right:1px solid #cbd5cc;padding:28px 16px;scrollbar-width:thin;z-index:4}
+.brand{display:flex;align-items:center;justify-content:space-between;font-size:20px;letter-spacing:-.04em;font-weight:750;color:#105f55;padding:0 8px 22px;border-bottom:1px solid #d7e0d9}
+.brand button{display:none;font:inherit;font-size:14px;border:1px solid #a5b9ae;background:white;border-radius:5px;padding:5px 10px;color:#105f55}
+.nav-group h2{font-size:16px;margin:17px 0 4px}
+.rail a,.rail summary{display:block;border-radius:5px;text-decoration:none;color:#344c43;padding:6px 9px;line-height:1.45;cursor:pointer}
+.rail a:hover,.rail summary:hover{background:#edf2ed}.rail a[aria-current]{background:#dcebe2;color:#124c3e;font-weight:700;box-shadow:inset 3px 0 #29765c}
+.nav-items{margin-left:10px;border-left:1px solid #cddad0;padding-left:7px;font-size:14px}.rail details{margin:0}.rail details div{margin-left:13px}
+.rail summary{display:list-item;list-style-position:inside}.rail summary::marker{color:#648775;font-size:11px}
+.card>div{min-width:0}.card h3{overflow-wrap:anywhere}.scroll{max-width:100%}
+article img{max-width:100%;height:auto}article table{display:block;overflow:auto}article pre{overflow:auto;background:#e7eee9;padding:14px;border-radius:6px}article a{overflow-wrap:anywhere}
+:focus-visible{outline:2px solid #21775e;outline-offset:2px}
+@media(max-width:830px){body{display:block}.rail{height:auto;max-height:80dvh;position:sticky;background:#fbfcfa;border:0;border-bottom:1px solid #cbd5cc;padding:10px 16px}.brand{padding:0;border:0}.enhanced .brand button{display:block}.enhanced .rail:not(.open) nav{display:none}main{padding:24px 16px 54px}html{scroll-padding-top:62px}.rail.open{overflow:auto}}

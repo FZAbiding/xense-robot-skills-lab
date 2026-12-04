@@ -1,0 +1,135 @@
+{
+  "ok": true,
+  "request_id": "get_state",
+  "data": {
+    "status": {
+      "mode": "stepped",
+      "paused": false,
+      "tick": 0,
+      "sim_time": 0.0,
+      "stepping": false,
+      "joint_targets": {},
+      "episode": {
+        "id": 0,
+        "seed": 42,
+        "start_tick": 0
+      }
+    },
+    "robot": {
+      "joint_pos": {
+        "Left_Wheel_Joint": 0.0,
+        "Right_Wheel_Joint": 0.0,
+        "Caster_FL_Joint": 0.0,
+        "Caster_FR_Joint": 0.0,
+        "Caster_RL_Joint": 0.0,
+        "Caster_RR_Joint": 0.0,
+        "Caster_FL_Wheel_Joint": 0.0,
+        "Caster_FR_Wheel_Joint": 0.0,
+        "Caster_RL_Wheel_Joint": 0.0,
+        "Caster_RR_Wheel_Joint": 0.0,
+        "LZ_mt_Joint": 0.0,
+        "LZ_it_Joint": 0.0,
+        "Yaw_Joint": 0.0,
+        "torso_Joint": 0.0,
+        "left_shoulder_pitch_joint": 0.0,
+        "right_shoulder_pitch_joint": 0.0,
+        "left_shoulder_roll_joint": 0.0,
+        "right_shoulder_roll_joint": 0.0,
+        "left_shoulder_yaw_joint": 0.0,
+        "right_shoulder_yaw_joint": 0.0,
+        "left_elbow_joint": 0.0,
+        "right_elbow_joint": 0.0,
+        "left_wrist_roll_joint": 0.0,
+        "right_wrist_roll_joint": 0.0,
+        "left_wrist_pitch_joint": 0.0,
+        "right_wrist_pitch_joint": 0.0,
+        "left_wrist_yaw_joint": 0.0,
+        "right_wrist_yaw_joint": 0.0,
+        "left_dex1_finger_joint_1": 0.041,
+        "left_dex1_finger_joint_2": 0.041,
+        "right_dex1_finger_joint_1": 0.041,
+        "right_dex1_finger_joint_2": 0.041
+      },
+      "joint_vel": {
+        "Left_Wheel_Joint": 0.0,
+        "Right_Wheel_Joint": 0.0,
+        "Caster_FL_Joint": 0.0,
+        "Caster_FR_Joint": 0.0,
+        "Caster_RL_Joint": 0.0,
+        "Caster_RR_Joint": 0.0,
+        "Caster_FL_Wheel_Joint": 0.0,
+        "Caster_FR_Wheel_Joint": 0.0,
+        "Caster_RL_Wheel_Joint": 0.0,
+        "Caster_RR_Wheel_Joint": 0.0,
+        "LZ_mt_Joint": 0.0,
+        "LZ_it_Joint": 0.0,
+        "Yaw_Joint": 0.0,
+        "torso_Joint": 0.0,
+        "left_shoulder_pitch_joint": 0.0,
+        "right_shoulder_pitch_joint": 0.0,
+        "left_shoulder_roll_joint": 0.0,
+        "right_shoulder_roll_joint": 0.0,
+        "left_shoulder_yaw_joint": 0.0,
+        "right_shoulder_yaw_joint": 0.0,
+        "left_elbow_joint": 0.0,
+        "right_elbow_joint": 0.0,
+        "left_wrist_roll_joint": 0.0,
+        "right_wrist_roll_joint": 0.0,
+        "left_wrist_pitch_joint": 0.0,
+        "right_wrist_pitch_joint": 0.0,
+        "left_wrist_yaw_joint": 0.0,
+        "right_wrist_yaw_joint": 0.0,
+        "left_dex1_finger_joint_1": 0.0,
+        "left_dex1_finger_joint_2": 0.0,
+        "right_dex1_finger_joint_1": 0.0,
+        "right_dex1_finger_joint_2": 0.0
+      },
+      "root_pose": {
+        "pos": [
+          -3.9237,
+          -4.8225,
+          7.2731
+        ],
+        "quat_xyzw": [
+          -0.40629,
+          -0.73775,
+          -0.40399,
+          0.357
+        ],
+        "frame": "env"
+      }
+    },
+    "objects": {
+      "object": {
+        "type": "rigid_object",
+        "pos": [
+          -4.2194,
+          -4.0404,
+          0.84
+        ],
+        "quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "frame": "env"
+      }
+    },
+    "rewards": {
+      "total": null,
+      "terms": {
+        "reward": 0.0
+      },
+      "episode_sums": {
+        "reward": 0.0
+      }
+    },
+    "terminations": {
+      "success": false
+    },
+    "success": false
+  },
+  "tick": 0,
+  "sim_time": 0.0
+}

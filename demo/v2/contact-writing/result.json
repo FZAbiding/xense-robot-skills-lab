@@ -1,0 +1,219 @@
+{
+  "version": "v2.2",
+  "engine": "MuJoCo 4.1.0",
+  "passed": true,
+  "physical_execution": false,
+  "timestep_s": 0.002,
+  "runs": [
+    {
+      "offset_xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "trace_segments": 8,
+      "contact_segment_stroke_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "transfer_ink_samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "symmetric_hausdorff_upper_bounds_m": [
+        0.00032257437557127607,
+        0.0003190503466802476,
+        0.00033001675711213,
+        0.0003177309014875214,
+        0.00032524715517166493,
+        0.0003267550338386258,
+        0.00032351924324528256,
+        0.0003105710310100693
+      ],
+      "normal_force_range_N": [
+        0.03343942999408958,
+        4.807794461619176
+      ],
+      "duration_s": 29.352,
+      "series": "trial-0.csv.gz",
+      "passed": true
+    },
+    {
+      "offset_xyz_m": [
+        0.008,
+        -0.004,
+        0.003
+      ],
+      "trace_segments": 8,
+      "contact_segment_stroke_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "transfer_ink_samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "symmetric_hausdorff_upper_bounds_m": [
+        0.00031509210388566987,
+        0.00031144512461071013,
+        0.00032346601155745113,
+        0.0003104302247885597,
+        0.0003178518270289654,
+        0.0003202113882103871,
+        0.00031784503815358243,
+        0.0003043513978625863
+      ],
+      "normal_force_range_N": [
+        0.02045728374072998,
+        4.733482957729406
+      ],
+      "duration_s": 29.352,
+      "series": "trial-1.csv.gz",
+      "passed": true
+    },
+    {
+      "offset_xyz_m": [
+        -0.006,
+        0.007,
+        -0.002
+      ],
+      "trace_segments": 8,
+      "contact_segment_stroke_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "transfer_ink_samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "symmetric_hausdorff_upper_bounds_m": [
+        0.00032825434635690333,
+        0.00032491597929141717,
+        0.0003361200623180779,
+        0.0003232502976664829,
+        0.00033175587553140387,
+        0.00033140453074558457,
+        0.0003301058468862216,
+        0.00031518494261152256
+      ],
+      "normal_force_range_N": [
+        0.04630234501241508,
+        4.882694223263429
+      ],
+      "duration_s": 29.352,
+      "series": "trial-2.csv.gz",
+      "passed": true
+    },
+    {
+      "offset_xyz_m": [
+        0.004,
+        0.006,
+        0.005
+      ],
+      "trace_segments": 8,
+      "contact_segment_stroke_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "transfer_ink_samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "symmetric_hausdorff_upper_bounds_m": [
+        0.0003126165197972358,
+        0.00030921392788096637,
+        0.00032179662409726774,
+        0.00030798193105809583,
+        0.00031752242343107583,
+        0.00031687712868922716,
+        0.00031703492547116764,
+        0.00030136989257675324
+      ],
+      "normal_force_range_N": [
+        0.0007365037161882687,
+        4.686021463405324
+      ],
+      "duration_s": 29.352,
+      "series": "trial-3.csv.gz",
+      "passed": true
+    }
+  ],
+  "stroke_ids": [
+    "01-X-1",
+    "01-X-2",
+    "02-E-1",
+    "02-E-2",
+    "03-N-1",
+    "04-S-1",
+    "05-E-1",
+    "05-E-2"
+  ],
+  "ink_width_m": 0.001,
+  "nib_radius_m": 0.0005,
+  "normal_overtravel_m": 0.00034,
+  "hover_height_m": 0.012,
+  "paper_origin_fixed_world_m": [
+    0.29,
+    -0.205,
+    0.65
+  ],
+  "curves": "contact-curves.png",
+  "robot_source_commit": "de7f712acbe0b9dde77ca4e1c35183396c2a9b82",
+  "table_dataset_commit": "7df6282bb9524d1bf2f846636e6e9d2f684bbbed",
+  "timeseries_contact_pair": [
+    "nib",
+    "paper"
+  ],
+  "limitations": "Seven actuated right-arm joints with gravity compensation. Other joints fixed. Only nib versus rigid flat paper collisions enabled. Known trial offsets shift paper and targets. PackingTable tabletop is visual geometry, placed below the fixed paper. No grasp, ink rheology, hardware or Isaac execution. PAINT centerlines retimed and flattened into the paper frame.",
+  "hausdorff_method": "Bidirectional nearest sampled vertex distance, plus 20 micrometres to bound continuous polylines (40 micrometre maximum arclength spacing).",
+  "sources": {
+    "artifacts/unitree-official/g1d-dex1-preview.xml": "7bca6fbb5a6ce819a42aae4e0f4c7bf45eb4b1233e49109a2c8e98c48364438e",
+    "artifacts/unitree-official/unitree_sim_isaaclab/assets/objects/PackingTable/PackingTable.usd": "841457256b476a7dafc432d1d22517531a8b1ef1dc1bb335d2b10b50451b1787",
+    "demo/g1d-xense/plan.json": "1b3a98af86a08bbd95c97ffd34be81c99fd6696b63b229656d7a7ef9566538b6",
+    "demo/g1d-xense/strokes.json": "662b039119216d56361f7c521b495c3624fa4bf241e4fb7d57816a4070463c67"
+  }
+}

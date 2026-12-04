@@ -1,0 +1,38 @@
+{
+  "asset": "table_with_yellowbox.usd",
+  "sha256": "3cb9e95c5cf40424431345f68b91d75c7844eddfc3af8d85798a8a72ed09cf86",
+  "original_meters_per_unit": 0.01,
+  "composed_isaac_stage_meters_per_unit": 1,
+  "sample_xy": [
+    0.1047599288431603,
+    0.25396847284715524
+  ],
+  "tabletop_z_m": 0.9940513166733806,
+  "walls": [
+    {
+      "prim": "/Root/PackingTable_2/Cube",
+      "before_top": 0.9941000000000001,
+      "corrected_bottom": 0.9940513166733806,
+      "corrected_top": 1.0940513166733807
+    },
+    {
+      "prim": "/Root/PackingTable_2/Cube_01",
+      "before_top": 0.9941000000000001,
+      "corrected_bottom": 0.9940513166733806,
+      "corrected_top": 1.0940513166733807
+    },
+    {
+      "prim": "/Root/PackingTable_2/Cube_02",
+      "before_top": 0.9941000000000001,
+      "corrected_bottom": 0.9940513166733806,
+      "corrected_top": 1.0940513166733807
+    },
+    {
+      "prim": "/Root/PackingTable_2/Cube_03",
+      "before_top": 0.9941000000000001,
+      "corrected_bottom": 0.9940513166733806,
+      "corrected_top": 1.0940513166733807
+    }
+  ],
+  "overlay": "table-with-raised-walls.usda"
+}

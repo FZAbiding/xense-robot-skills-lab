@@ -1,0 +1,8 @@
+unitreerobotics/unitree_sim_isaaclab_usds@7df6282bb9524d1bf2f846636e6e9d2f684bbbed -> /media/xense/KINGSTON/unitree-robotskills-sim/assets-source/assets
+paths | verified/total | remote MB | missing or changed MB
+urdf/g1_d_description | 94/94 | 69.78 | 0.00
+urdf/r1_d_description | 61/61 | 99.70 | 0.00
+urdf/h2d_description | 33/33 | 24.43 | 0.00
+urdf/r1_7a_description | 69/69 | 100.71 | 0.00
+objects/small_warehouse | 90/90 | 263.26 | 0.00
+objects/drawers | 3/3 | 0.57 | 0.00

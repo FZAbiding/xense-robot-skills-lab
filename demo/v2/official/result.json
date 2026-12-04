@@ -1,0 +1,80 @@
+{
+  "scope": "Stock task startup and one control step. Each step advances the simulator by two 5 ms physics substeps.",
+  "official_source": "bd3c1c4ec20128c6f8de85f74e8fbe05307aea12",
+  "unitree_asset_revision": "7df6282bb9524d1bf2f846636e6e9d2f684bbbed",
+  "nvidia_warehouse": {
+    "asset_release": "6.2",
+    "files": 154,
+    "bytes": 286439025,
+    "usd_layers": 53,
+    "non_layer_usd_dependencies": 86,
+    "unresolved_references_with_runtime_materials": 0,
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/Environments/Simple_Warehouse/warehouse.usd"
+  },
+  "simulation_options": "No image sensors, camera streaming or visualization. Task physics and configured scene assets use the official entry point.",
+  "friction_caveat": "Unitree's fitted static friction is below fitted dynamic friction on some G1-D arm joints. PhysX logged rejected assignments. Per-joint friction after those errors was not independently measured.",
+  "checks": {
+    "cylinder": {
+      "task": "Isaac-PickPlace-Cylinder-G1D-Dex1-Joint",
+      "simulator": "isaac_lab",
+      "physics": "PhysX CPU",
+      "initial_tick": 0,
+      "final_tick": 1,
+      "physics_substeps": 2,
+      "sim_time_s": 0.01,
+      "seed": 42,
+      "git_commit": "bd3c1c4ec20128c6f8de85f74e8fbe05307aea12",
+      "official_repo_dirty": false,
+      "initial_object_xyz_m": [
+        -0.3347,
+        0.3896,
+        0.97
+      ],
+      "final_object_xyz_m": [
+        -0.3347,
+        0.3896,
+        0.9693
+      ],
+      "joint_count": 32,
+      "dds_interface": "lo",
+      "dds_domain": 1,
+      "task_success_at_tick_1": false,
+      "physx_static_dynamic_friction_errors": 8,
+      "manifest": "cylinder/manifest.json",
+      "initial_state": "cylinder/initial.json",
+      "stepped_state": "cylinder/step.json",
+      "raw_run_directory": "artifacts/isaac-preflight/v2-official/cylinder-04"
+    },
+    "redblock": {
+      "task": "Isaac-PickPlace-RedBlock-G1D-Dex1-Joint",
+      "simulator": "isaac_lab",
+      "physics": "PhysX CPU",
+      "initial_tick": 0,
+      "final_tick": 1,
+      "physics_substeps": 2,
+      "sim_time_s": 0.01,
+      "seed": 42,
+      "git_commit": "bd3c1c4ec20128c6f8de85f74e8fbe05307aea12",
+      "official_repo_dirty": false,
+      "initial_object_xyz_m": [
+        -4.2194,
+        -4.0404,
+        0.84
+      ],
+      "final_object_xyz_m": [
+        -4.2194,
+        -4.0404,
+        0.8393
+      ],
+      "joint_count": 32,
+      "dds_interface": "lo",
+      "dds_domain": 1,
+      "task_success_at_tick_1": false,
+      "physx_static_dynamic_friction_errors": 8,
+      "manifest": "redblock/manifest.json",
+      "initial_state": "redblock/initial.json",
+      "stepped_state": "redblock/step.json",
+      "raw_run_directory": "artifacts/isaac-preflight/v2-official/redblock-02"
+    }
+  }
+}

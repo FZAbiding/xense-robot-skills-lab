@@ -1,0 +1,105 @@
+{
+  "seed": 42,
+  "scope": "Deterministic offline contact test. No inference.",
+  "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+  "trials": [
+    {
+      "version": "v3.3",
+      "policy_finished": true,
+      "success": true,
+      "initial_read_correct": true,
+      "legal_move": true,
+      "expected_final_board": {
+        "f0": "K",
+        "d9": "k",
+        "a5": "p",
+        "a0": "R"
+      },
+      "measured_final_board": {
+        "f0": "K",
+        "d9": "k",
+        "a0": "R",
+        "a5": "p"
+      },
+      "final_read_correct": true,
+      "initial_fen": "3k5/9/9/9/p8/9/R8/9/9/5K3 w - - 0 1",
+      "selected_move": [
+        "a3",
+        "a0"
+      ],
+      "captured_disk_in_discard": null,
+      "bilateral_lift_order": [
+        [
+          "R",
+          "right"
+        ]
+      ],
+      "expected_lift_order": [
+        "R"
+      ],
+      "center_errors_mm": {
+        "K": 1.0033048491088468,
+        "k": 0.33251404044250626,
+        "R": 0.0845962206328588,
+        "p": 0.5084900677230001
+      },
+      "final_target_error_squares": 0.003524842526369117,
+      "both_arms_parked": true,
+      "stable_s": 2.664,
+      "control_period_s": 0.002,
+      "cell_pitch_mm": 24.0,
+      "adaptations": "9x10 printed bench jig, 24 mm spacing; 20 mm diameter x 20 mm high free disks (.065 kg), compact 14x5x10 mm jaw pads. Fixed G1-D base, both arms actuated. Sparse four-piece legal endgames. Static two overhead RGB cameras and two wrist RGB cameras. No hardware.",
+      "rule_engine": "pyffish.legal_moves(xiangqi) post-run only"
+    },
+    {
+      "version": "v3.4",
+      "policy_finished": true,
+      "success": true,
+      "initial_read_correct": true,
+      "legal_move": true,
+      "expected_final_board": {
+        "f0": "K",
+        "d9": "k",
+        "a5": "R"
+      },
+      "measured_final_board": {
+        "f0": "K",
+        "d9": "k",
+        "a5": "R"
+      },
+      "final_read_correct": true,
+      "initial_fen": "3k5/9/9/9/p8/9/R8/9/9/5K3 w - - 0 1",
+      "selected_move": [
+        "a3",
+        "a5"
+      ],
+      "captured_disk_in_discard": true,
+      "bilateral_lift_order": [
+        [
+          "p",
+          "right"
+        ],
+        [
+          "R",
+          "right"
+        ]
+      ],
+      "expected_lift_order": [
+        "p",
+        "R"
+      ],
+      "center_errors_mm": {
+        "K": 1.0020510091555572,
+        "k": 0.33144185644255636,
+        "R": 0.2066344147662077
+      },
+      "final_target_error_squares": 0.00860976728192532,
+      "both_arms_parked": true,
+      "stable_s": 2.664,
+      "control_period_s": 0.002,
+      "cell_pitch_mm": 24.0,
+      "adaptations": "9x10 printed bench jig, 24 mm spacing; 20 mm diameter x 20 mm high free disks (.065 kg), compact 14x5x10 mm jaw pads. Fixed G1-D base, both arms actuated. Sparse four-piece legal endgames. Static two overhead RGB cameras and two wrist RGB cameras. No hardware.",
+      "rule_engine": "pyffish.legal_moves(xiangqi) post-run only"
+    }
+  ]
+}

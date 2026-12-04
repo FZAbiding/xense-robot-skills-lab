@@ -1,0 +1,27 @@
+{
+  "state": "job_completed",
+  "physical_execution": false,
+  "completed_strokes": 1,
+  "simulated_skill_run": "skill-result.json",
+  "animation": "drawing.gif",
+  "renderer": "MuJoCo 4.1.0",
+  "frames": 64,
+  "requested_frame_ms": 80,
+  "rendered_batch": "batch-00002",
+  "contact_waypoints": [
+    2,
+    17
+  ],
+  "simulated_workcell_translation_m": [
+    0.29,
+    -0.205,
+    0.63
+  ],
+  "max_tip_error_m": 4.74234907285592e-05,
+  "sources": {
+    "artifacts/unitree-official/g1d-dex1-preview.xml": "7bca6fbb5a6ce819a42aae4e0f4c7bf45eb4b1233e49109a2c8e98c48364438e",
+    "artifacts/isaac-preflight/skill-smoke-XSi67z/ready/plan.json": "7d6a37609df1ead74d3bbc8b99a11eb3af8a3acce76b5eab59923ec42d992e02",
+    "artifacts/isaac-preflight/skill-smoke-XSi67z/ready/job.json": "8b719ebf6e82f9ba3327458ebe025d96b48fbd84a110fec70220c444eadbe792"
+  },
+  "limitations": "Skill execution uses the synthetic backend. The animation re-solves only the PAINT batch on the G1-D mesh model with position-only IK and a virtual pen. Timing and paper placement are illustrative. Contact, force, collisions, tracking dynamics and hardware performance were not validated."
+}

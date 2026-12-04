@@ -1,0 +1,141 @@
+{
+  "ok": true,
+  "request_id": "step",
+  "data": {
+    "steps": 1,
+    "reward_sum": 0.0,
+    "terminated_at_tick": null,
+    "terminations": {},
+    "state": {
+      "status": {
+        "mode": "stepped",
+        "paused": false,
+        "tick": 1,
+        "sim_time": 0.01,
+        "stepping": false,
+        "joint_targets": {},
+        "episode": {
+          "id": 0,
+          "seed": 42,
+          "start_tick": 0
+        }
+      },
+      "robot": {
+        "joint_pos": {
+          "Left_Wheel_Joint": 8e-05,
+          "Right_Wheel_Joint": -8e-05,
+          "Caster_FL_Joint": 0.0004,
+          "Caster_FR_Joint": 5e-05,
+          "Caster_RL_Joint": -0.00012,
+          "Caster_RR_Joint": -0.00048,
+          "Caster_FL_Wheel_Joint": 0.0,
+          "Caster_FR_Wheel_Joint": -0.0,
+          "Caster_RL_Wheel_Joint": 0.0,
+          "Caster_RR_Wheel_Joint": -0.0,
+          "LZ_mt_Joint": 0.00347,
+          "LZ_it_Joint": 0.00071,
+          "Yaw_Joint": 1e-05,
+          "torso_Joint": 4e-05,
+          "left_shoulder_pitch_joint": -0.00299,
+          "right_shoulder_pitch_joint": -0.00101,
+          "left_shoulder_roll_joint": 0.00391,
+          "right_shoulder_roll_joint": 0.00015,
+          "left_shoulder_yaw_joint": 0.00314,
+          "right_shoulder_yaw_joint": 0.00208,
+          "left_elbow_joint": 0.00199,
+          "right_elbow_joint": 0.00138,
+          "left_wrist_roll_joint": -0.00018,
+          "right_wrist_roll_joint": -0.00028,
+          "left_wrist_pitch_joint": 0.00031,
+          "right_wrist_pitch_joint": 0.0,
+          "left_wrist_yaw_joint": 0.00072,
+          "right_wrist_yaw_joint": 0.00071,
+          "left_dex1_finger_joint_1": 0.04083,
+          "left_dex1_finger_joint_2": 0.04104,
+          "right_dex1_finger_joint_1": 0.04089,
+          "right_dex1_finger_joint_2": 0.04103
+        },
+        "joint_vel": {
+          "Left_Wheel_Joint": 0.0023,
+          "Right_Wheel_Joint": -0.0022,
+          "Caster_FL_Joint": -0.0078,
+          "Caster_FR_Joint": -0.008,
+          "Caster_RL_Joint": 0.0133,
+          "Caster_RR_Joint": 0.0132,
+          "Caster_FL_Wheel_Joint": 0.0011,
+          "Caster_FR_Wheel_Joint": -0.0011,
+          "Caster_RL_Wheel_Joint": 0.0011,
+          "Caster_RR_Wheel_Joint": -0.0011,
+          "LZ_mt_Joint": 0.3095,
+          "LZ_it_Joint": 0.1519,
+          "Yaw_Joint": 0.0,
+          "torso_Joint": 0.0073,
+          "left_shoulder_pitch_joint": -0.3757,
+          "right_shoulder_pitch_joint": -0.1155,
+          "left_shoulder_roll_joint": 0.4682,
+          "right_shoulder_roll_joint": 0.0478,
+          "left_shoulder_yaw_joint": 0.3629,
+          "right_shoulder_yaw_joint": 0.2007,
+          "left_elbow_joint": -0.0,
+          "right_elbow_joint": -0.1262,
+          "left_wrist_roll_joint": 0.0002,
+          "right_wrist_roll_joint": -0.0043,
+          "left_wrist_pitch_joint": 0.0132,
+          "right_wrist_pitch_joint": 0.0,
+          "left_wrist_yaw_joint": 0.0409,
+          "right_wrist_yaw_joint": 0.022,
+          "left_dex1_finger_joint_1": -0.0314,
+          "left_dex1_finger_joint_2": 0.014,
+          "right_dex1_finger_joint_1": -0.0236,
+          "right_dex1_finger_joint_2": 0.0132
+        },
+        "root_pose": {
+          "pos": [
+            -0.1137,
+            -0.213,
+            0.2682
+          ],
+          "quat_xyzw": [
+            -0.04757,
+            0.00581,
+            0.68198,
+            0.7298
+          ],
+          "frame": "env"
+        }
+      },
+      "objects": {
+        "object": {
+          "type": "rigid_object",
+          "pos": [
+            -0.3347,
+            0.3896,
+            0.9693
+          ],
+          "quat_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "frame": "env"
+        }
+      },
+      "rewards": {
+        "total": 0.0,
+        "terms": {
+          "reward": 0.0
+        },
+        "episode_sums": {
+          "reward": 0.0
+        }
+      },
+      "terminations": {
+        "success": false
+      },
+      "success": false
+    }
+  },
+  "tick": 1,
+  "sim_time": 0.01
+}

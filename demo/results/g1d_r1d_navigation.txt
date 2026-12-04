@@ -1,0 +1,46 @@
+[.] $ .venv/bin/python -m skills.g1d_r1d_navigation.src.main --instruction home --mode preview
+{
+  "task_status": "previewed",
+  "action_plan": [
+    {
+      "name": "navigation_goal_preview",
+      "parameters": {
+        "target": "home",
+        "pose": {
+          "x_m": 0.0,
+          "y_m": 0.0,
+          "yaw_rad": 0.0
+        },
+        "frame": "map_unregistered"
+      }
+    }
+  ],
+  "execution_feedback": {
+    "mode": "preview",
+    "hardware_commands_sent": 0,
+    "actions_previewed": 1,
+    "observation_available": false,
+    "task_verified": false
+  },
+  "error_info": null
+}
+
+(exit 0)
+
+[.] $ .venv/bin/python -m unittest discover -s skills/g1d_r1d_navigation/tests
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+
+(exit 0)
+
+[.] $ .venv/bin/python -m unittest discover -s skills/g1d_r1d_navigation/common/tests
+............
+----------------------------------------------------------------------
+Ran 12 tests in 0.147s
+
+OK
+
+(exit 0)

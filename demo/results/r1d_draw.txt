@@ -1,0 +1,144 @@
+[.] $ .venv/bin/python -m skills.r1d_draw.src.main demo-workflow --output <临时输出目录>/r1d_draw
+{
+  "physical_execution": false,
+  "output": "<临时输出目录>/r1d_draw",
+  "state": "job_completed",
+  "completed_batches": 8,
+  "completed_strokes": 4,
+  "parked": true,
+  "routes_sent": 18,
+  "error": null,
+  "export": {
+    "output": "<临时输出目录>/r1d_draw/ready",
+    "format": "r1d-draw-task/v1",
+    "job_id": "offline-demo-1",
+    "purpose": "simulation",
+    "command": "simulate",
+    "job_sha256": "012f30293f9630dd8adafb9bd0b42e52ae3edfb636ce64dcfeeae3e90d220301",
+    "source_paths": {
+      "config": "<临时输出目录>/r1d_draw/inputs/device.json",
+      "strokes": "<临时输出目录>/r1d_draw/inputs/strokes.json",
+      "measurements": "<临时输出目录>/r1d_draw/inputs/measurements.json"
+    },
+    "source_sha256": {
+      "config": "bd77bfc556427e79f3f4b8d4aa49d2698521cc74ffcc42a2f140875e58cd03db",
+      "strokes": "3d9ce2b542a868da19f6d6f94245c75092a2943708aebc9cd649d2843c82927a",
+      "measurements": "1e17089966c5c82982a07e9159c3160a93f75382b182bd3deeed2f40c44f6b45"
+    },
+    "artifacts_sha256": {
+      "source_device.json": "bd77bfc556427e79f3f4b8d4aa49d2698521cc74ffcc42a2f140875e58cd03db",
+      "device.json": "af0b91d779b9b47c1733963970fc2c6198a4a9064ff46dbc0e91a95f431c1942",
+      "strokes.json": "3d9ce2b542a868da19f6d6f94245c75092a2943708aebc9cd649d2843c82927a",
+      "measurements.json": "1e17089966c5c82982a07e9159c3160a93f75382b182bd3deeed2f40c44f6b45",
+      "calibration.json": "29e408e095fb5b1dddb9257435f93e9a8145f702c638326f8de5659c0971efea",
+      "plan.json": "92aac756c49fc2278463456dbf274a63dafa8ea0750c8cd21cfb1f043a0396b1",
+      "job.json": "eb501874d8e6b6ee34a764f1903af210d1c0d6428d6cae43cc5107c909d74fed",
+      "report.json": "1f0e73d15ad68973f6bfe11b6edd7dd9000d0f7fe14208cd467bab44390c1caf",
+      "preview.svg": "315c03c0d9a486c3e06a64b4a110c8d9e81a7f623966f0ca1823432be9164269",
+      "build_plan.py": "35bd4a5a6952e171ed3c91bc1ad78d59f61df40a817a8c17aca54e677113cccb",
+      "run.sh": "4261f011d1984fe1cc10ba409bda485aec787172a6c60a821ca851e937077d7a"
+    },
+    "physical_execution": false,
+    "preview_is_photograph": false,
+    "collision_detection": false
+  }
+}
+
+(exit 0)
+
+[.] $ R1D_DRAW_TEST_URDF=skills/r1d_chess/assets/models/r1d/r1d.urdf .venv/bin/python -m unittest discover -s skills/r1d_draw/tests -t .
+.........................................................................{
+  "output": "<临时输出目录>/tmpaw89ujjn/cli",
+  "format": "r1d-draw-task/v1",
+  "job_id": "cli-1",
+  "purpose": "simulation",
+  "command": "simulate",
+  "job_sha256": "217c85d6bb1a28d254592b333abd851c43523726f1d7365f5b851b65ebc55043",
+  "source_paths": {
+    "config": "<临时输出目录>/tmpaw89ujjn/demo/inputs/device.json",
+    "strokes": "<临时输出目录>/tmpaw89ujjn/demo/inputs/strokes.json",
+    "measurements": "<临时输出目录>/tmpaw89ujjn/demo/inputs/measurements.json"
+  },
+  "source_sha256": {
+    "config": "bd77bfc556427e79f3f4b8d4aa49d2698521cc74ffcc42a2f140875e58cd03db",
+    "strokes": "3d9ce2b542a868da19f6d6f94245c75092a2943708aebc9cd649d2843c82927a",
+    "measurements": "1e17089966c5c82982a07e9159c3160a93f75382b182bd3deeed2f40c44f6b45"
+  },
+  "artifacts_sha256": {
+    "source_device.json": "bd77bfc556427e79f3f4b8d4aa49d2698521cc74ffcc42a2f140875e58cd03db",
+    "device.json": "9b2afb305d8c64ca94cc114148cce0d7ab463d667c0d7686f7e9bcf57f0134d4",
+    "strokes.json": "3d9ce2b542a868da19f6d6f94245c75092a2943708aebc9cd649d2843c82927a",
+    "measurements.json": "1e17089966c5c82982a07e9159c3160a93f75382b182bd3deeed2f40c44f6b45",
+    "calibration.json": "29e408e095fb5b1dddb9257435f93e9a8145f702c638326f8de5659c0971efea",
+    "plan.json": "4c5b21f169bbf1c317ab1972fb90b5fe017f07b1a37a75a44538a2291ab80110",
+    "job.json": "b2eb4ad0753f0bcebeb9125d286b90d4c2df2f89052f25af2d0fae5cf2ea3885",
+    "report.json": "a28ce7541e97e7ccc83fc1e8bdd7ca9afd0481d6a731b24d47b63e4bb096f75c",
+    "preview.svg": "315c03c0d9a486c3e06a64b4a110c8d9e81a7f623966f0ca1823432be9164269",
+    "build_plan.py": "98ee8335dfba34e520be2212a060bdc84afc154e5ed9fb8f1862d4e3de80efcf",
+    "run.sh": "4261f011d1984fe1cc10ba409bda485aec787172a6c60a821ca851e937077d7a"
+  },
+  "physical_execution": false,
+  "preview_is_photograph": false,
+  "collision_detection": false
+}
+{
+  "job_id": "cli-1",
+  "sha256": "217c85d6bb1a28d254592b333abd851c43523726f1d7365f5b851b65ebc55043",
+  "completed_batches": 8,
+  "completed_strokes": 4,
+  "parked": true,
+  "state": "job_completed",
+  "error": null,
+  "preflight": {
+    "job_id": "cli-1",
+    "sha256": "217c85d6bb1a28d254592b333abd851c43523726f1d7365f5b851b65ebc55043",
+    "batches": 8,
+    "strokes": 4,
+    "checked_joint_samples": 287,
+    "physical_execution": false,
+    "collision_detection": false
+  },
+  "updated_unix": 1796292939.1453893,
+  "route": "park",
+  "batch_index": 7,
+  "batch_id": "batch-00008",
+  "phase": "WASH",
+  "color": "water",
+  "job_completed": true
+}
+{
+  "ok": false,
+  "error": "RuntimeError: this job_id was already started; resume it or use a new id"
+}
+{
+  "job_id": "cli-1",
+  "sha256": "217c85d6bb1a28d254592b333abd851c43523726f1d7365f5b851b65ebc55043",
+  "completed_batches": 8,
+  "completed_strokes": 4,
+  "parked": true,
+  "state": "job_completed",
+  "error": null,
+  "preflight": {
+    "job_id": "cli-1",
+    "sha256": "217c85d6bb1a28d254592b333abd851c43523726f1d7365f5b851b65ebc55043",
+    "batches": 8,
+    "strokes": 4,
+    "checked_joint_samples": 287,
+    "physical_execution": false,
+    "collision_detection": false
+  },
+  "updated_unix": 1796292939.1453893,
+  "route": "park",
+  "batch_index": 7,
+  "batch_id": "batch-00008",
+  "phase": "WASH",
+  "color": "water",
+  "job_completed": true
+}
+............
+----------------------------------------------------------------------
+Ran 85 tests in 2.616s
+
+OK
+
+(exit 0)

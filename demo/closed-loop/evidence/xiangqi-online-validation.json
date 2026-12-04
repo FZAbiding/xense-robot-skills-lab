@@ -1,0 +1,444 @@
+{
+  "v3.3": {
+    "prototype": {
+      "attempts": 1,
+      "passed": 1,
+      "calls": 5,
+      "inference_s": 49.136,
+      "usage": {
+        "output_tokens": 136,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 36480,
+        "cache_write_input_tokens": 0,
+        "input_tokens": 43604
+      }
+    },
+    "held_out": {
+      "attempts": 3,
+      "passed": 3,
+      "calls": 15,
+      "inference_s": 151.172,
+      "usage": {
+        "output_tokens": 408,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 94848,
+        "cache_write_input_tokens": 0,
+        "input_tokens": 130839
+      }
+    },
+    "all": {
+      "attempts": 4,
+      "passed": 4,
+      "calls": 20,
+      "inference_s": 200.308,
+      "usage": {
+        "output_tokens": 544,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 131328,
+        "cache_write_input_tokens": 0,
+        "input_tokens": 174443
+      }
+    },
+    "trials": [
+      {
+        "run": "xiangqi-move-42",
+        "seed": 42,
+        "success": true,
+        "move": [
+          "a3",
+          "c3"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "red",
+        "hand": "right",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "R",
+            "right"
+          ]
+        ],
+        "capture_in_discard": null,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.22352525662736222,
+        "other_piece_displacements_mm": {
+          "K": 0.001000000000001,
+          "k": 0.004472135955004052,
+          "p": 0.0033166247903189654
+        },
+        "stable_s": 2.664,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 5,
+        "inference_seconds": 49.135895001,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 36480,
+          "input_tokens": 43604,
+          "output_tokens": 136,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      },
+      {
+        "run": "xiangqi-move-43",
+        "seed": 43,
+        "success": true,
+        "move": [
+          "i5",
+          "h5"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "black",
+        "hand": "left",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "r",
+            "left"
+          ]
+        ],
+        "capture_in_discard": null,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.0943606615130066,
+        "other_piece_displacements_mm": {
+          "K": 0.004000000000004,
+          "k": 0.004472135955004052,
+          "P": 0.0009999999999940612
+        },
+        "stable_s": 2.664,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 5,
+        "inference_seconds": 52.151128307,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 36480,
+          "input_tokens": 43617,
+          "output_tokens": 136,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      },
+      {
+        "run": "xiangqi-move-44",
+        "seed": 44,
+        "success": true,
+        "move": [
+          "c6",
+          "e6"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "black",
+        "hand": "right",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "r",
+            "right"
+          ]
+        ],
+        "capture_in_discard": null,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.3579766100892189,
+        "other_piece_displacements_mm": {
+          "K": 0.0014142135623548832,
+          "k": 0.004123105625628516,
+          "P": 0.004358898943506827
+        },
+        "stable_s": 2.662,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 5,
+        "inference_seconds": 50.913307567,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 36480,
+          "input_tokens": 43611,
+          "output_tokens": 136,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      },
+      {
+        "run": "xiangqi-move-45",
+        "seed": 45,
+        "success": true,
+        "move": [
+          "c4",
+          "c5"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "red",
+        "hand": "left",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "R",
+            "left"
+          ]
+        ],
+        "capture_in_discard": null,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.3822875690504829,
+        "other_piece_displacements_mm": {
+          "K": 0.0009999999999732445,
+          "k": 0.001000000000001,
+          "p": 0.0010000000000287557
+        },
+        "stable_s": 2.658,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 5,
+        "inference_seconds": 48.107830499,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 21888,
+          "input_tokens": 43611,
+          "output_tokens": 136,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      }
+    ]
+  },
+  "v3.4": {
+    "prototype": {
+      "attempts": 1,
+      "passed": 1,
+      "calls": 8,
+      "inference_s": 84.358,
+      "usage": {
+        "output_tokens": 179,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 55040,
+        "cache_write_input_tokens": 0,
+        "input_tokens": 70170
+      }
+    },
+    "held_out": {
+      "attempts": 3,
+      "passed": 3,
+      "calls": 24,
+      "inference_s": 228.722,
+      "usage": {
+        "output_tokens": 537,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 153984,
+        "cache_write_input_tokens": 0,
+        "input_tokens": 210576
+      }
+    },
+    "all": {
+      "attempts": 4,
+      "passed": 4,
+      "calls": 32,
+      "inference_s": 313.081,
+      "usage": {
+        "output_tokens": 716,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 209024,
+        "cache_write_input_tokens": 0,
+        "input_tokens": 280746
+      }
+    },
+    "trials": [
+      {
+        "run": "xiangqi-capture-42",
+        "seed": 42,
+        "success": true,
+        "move": [
+          "a3",
+          "a5"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "red",
+        "hand": "right",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "p",
+            "right"
+          ],
+          [
+            "R",
+            "right"
+          ]
+        ],
+        "capture_in_discard": true,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.2066344147662077,
+        "other_piece_displacements_mm": {
+          "K": 0.0029999999999752447,
+          "k": 0.0014142135623352572
+        },
+        "stable_s": 2.664,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 8,
+        "inference_seconds": 84.358300204,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 55040,
+          "input_tokens": 70170,
+          "output_tokens": 179,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      },
+      {
+        "run": "xiangqi-capture-43",
+        "seed": 43,
+        "success": true,
+        "move": [
+          "i5",
+          "i4"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "black",
+        "hand": "left",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "P",
+            "left"
+          ],
+          [
+            "r",
+            "left"
+          ]
+        ],
+        "capture_in_discard": true,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.09237580385244011,
+        "other_piece_displacements_mm": {
+          "K": 0.0036055512754675956,
+          "k": 0.002828427124749019
+        },
+        "stable_s": 2.664,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 8,
+        "inference_seconds": 75.465095541,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 51072,
+          "input_tokens": 70191,
+          "output_tokens": 179,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      },
+      {
+        "run": "xiangqi-capture-44",
+        "seed": 44,
+        "success": true,
+        "move": [
+          "c6",
+          "c4"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "black",
+        "hand": "right",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "P",
+            "right"
+          ],
+          [
+            "r",
+            "right"
+          ]
+        ],
+        "capture_in_discard": true,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.3672832512287717,
+        "other_piece_displacements_mm": {
+          "K": 0.002236067977452375,
+          "k": 0.004000000000004
+        },
+        "stable_s": 2.664,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 8,
+        "inference_seconds": 77.45594728900001,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 54016,
+          "input_tokens": 70191,
+          "output_tokens": 179,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      },
+      {
+        "run": "xiangqi-capture-45",
+        "seed": 45,
+        "success": true,
+        "move": [
+          "c4",
+          "c6"
+        ],
+        "initial_board_read": true,
+        "final_board_read": true,
+        "side": "red",
+        "hand": "left",
+        "correct_hand_for_all_lifts": true,
+        "verified_bilateral_lifts": [
+          [
+            "p",
+            "left"
+          ],
+          [
+            "R",
+            "left"
+          ]
+        ],
+        "capture_in_discard": true,
+        "both_arms_parked": true,
+        "final_target_error_mm": 0.4378359222997604,
+        "other_piece_displacements_mm": {
+          "K": 0.002828427124749019,
+          "k": 0.0014142135623941355
+        },
+        "stable_s": 2.66,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "adapter_sha256": "12a123efd87fc1c227a84929e890ff33df58509d7d069fca4c72039803ed78bc",
+        "calls": 8,
+        "inference_seconds": 75.801310517,
+        "usage": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 48896,
+          "input_tokens": 70194,
+          "output_tokens": 179,
+          "reasoning_output_tokens": 0
+        },
+        "paired_action_packets_match": true,
+        "both_videos_decode": true
+      }
+    ]
+  }
+}

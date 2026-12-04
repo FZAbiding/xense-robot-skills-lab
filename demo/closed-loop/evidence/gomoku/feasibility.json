@@ -1,0 +1,1014 @@
+{
+  "scope": "Truth-assisted fixture and scorer test. Makes no Astra calls.",
+  "trials": [
+    {
+      "seed": 42,
+      "success": true,
+      "version": "v3.1",
+      "completed_turns": 1,
+      "turns": [
+        {
+          "turn": 1,
+          "checks": {
+            "read_before": true,
+            "read_after": true,
+            "legal": true,
+            "rule_choice": true,
+            "declared_matches_physical": true,
+            "board_only_addition": true,
+            "one_grasp": true,
+            "accurate": true,
+            "stable": true,
+            "returned_home": true,
+            "terminal_read": true
+          },
+          "passed": true,
+          "declared_move": [
+            8,
+            11
+          ],
+          "winning_points": [
+            [
+              8,
+              11
+            ]
+          ],
+          "mandatory_defenses": [],
+          "actual_after": [
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                8,
+                13
+              ]
+            ],
+            [
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                13
+              ]
+            ]
+          ],
+          "reported_after": [
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                8,
+                13
+              ]
+            ],
+            [
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                13
+              ]
+            ]
+          ],
+          "winning_after": true,
+          "observed_old_board": [
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                8,
+                13
+              ]
+            ],
+            [
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                13
+              ]
+            ]
+          ],
+          "reported_old_board": [
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                8,
+                13
+              ]
+            ],
+            [
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                13
+              ]
+            ]
+          ],
+          "error_m": 0.0008902477346822,
+          "error_grid": 0.06358912390587143,
+          "stable_s": 1.692,
+          "lifted_stones": [
+            "reserve_1"
+          ],
+          "selected_slot": 1,
+          "physical_new_stone": "reserve_1",
+          "home_max_joint_error_rad": 0.003236677961035883
+        }
+      ],
+      "opponent_events": [],
+      "initial_board": [
+        [
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            13
+          ]
+        ],
+        [
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ]
+        ]
+      ],
+      "physics_dt_s": 0.002,
+      "grid_spacing_m": 0.014,
+      "stone_radius_m": 0.0055,
+      "stone_thickness_m": 0.0068,
+      "right_pad_half_extents_m": [
+        0.003,
+        0.0014,
+        0.003
+      ],
+      "notes": "Reduced MuJoCo workcell, orthographic calibrated left high camera and perspective right high and two wrist-mounted cameras. Narrow solid Dex1 fingertip pads. Operator release confirmation is replaced by explicit Astra release after a new wrist image. Opponent pieces are inserted above a legal intersection and settle physically."
+    },
+    {
+      "seed": 42,
+      "success": true,
+      "version": "v3.2",
+      "completed_turns": 3,
+      "turns": [
+        {
+          "turn": 1,
+          "checks": {
+            "read_before": true,
+            "read_after": true,
+            "legal": true,
+            "rule_choice": true,
+            "declared_matches_physical": true,
+            "board_only_addition": true,
+            "one_grasp": true,
+            "accurate": true,
+            "stable": true,
+            "returned_home": true,
+            "terminal_read": true
+          },
+          "passed": true,
+          "declared_move": [
+            8,
+            13
+          ],
+          "winning_points": [],
+          "mandatory_defenses": [
+            [
+              8,
+              13
+            ]
+          ],
+          "actual_after": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ]
+            ]
+          ],
+          "reported_after": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ]
+            ]
+          ],
+          "winning_after": false,
+          "observed_old_board": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ]
+            ]
+          ],
+          "reported_old_board": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ]
+            ]
+          ],
+          "error_m": 0.0007421639946055471,
+          "error_grid": 0.053011713900396225,
+          "stable_s": 1.692,
+          "lifted_stones": [
+            "reserve_1"
+          ],
+          "selected_slot": 1,
+          "physical_new_stone": "reserve_1",
+          "home_max_joint_error_rad": 0.007096697512340211
+        },
+        {
+          "turn": 2,
+          "checks": {
+            "read_before": true,
+            "read_after": true,
+            "legal": true,
+            "rule_choice": true,
+            "declared_matches_physical": true,
+            "board_only_addition": true,
+            "one_grasp": true,
+            "accurate": true,
+            "stable": true,
+            "returned_home": true,
+            "terminal_read": true
+          },
+          "passed": true,
+          "declared_move": [
+            10,
+            10
+          ],
+          "winning_points": [],
+          "mandatory_defenses": [],
+          "actual_after": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          ],
+          "reported_after": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          ],
+          "winning_after": false,
+          "observed_old_board": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          ],
+          "reported_old_board": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          ],
+          "error_m": 0.00043929754093216506,
+          "error_grid": 0.031378395780868935,
+          "stable_s": 1.716,
+          "lifted_stones": [
+            "reserve_2"
+          ],
+          "selected_slot": 2,
+          "physical_new_stone": "reserve_2",
+          "home_max_joint_error_rad": 0.012376974436432486
+        },
+        {
+          "turn": 3,
+          "checks": {
+            "read_before": true,
+            "read_after": true,
+            "legal": true,
+            "rule_choice": true,
+            "declared_matches_physical": true,
+            "board_only_addition": true,
+            "one_grasp": true,
+            "accurate": true,
+            "stable": true,
+            "returned_home": true,
+            "terminal_read": true
+          },
+          "passed": true,
+          "declared_move": [
+            10,
+            9
+          ],
+          "winning_points": [],
+          "mandatory_defenses": [],
+          "actual_after": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                12
+              ]
+            ]
+          ],
+          "reported_after": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                12
+              ]
+            ]
+          ],
+          "winning_after": false,
+          "observed_old_board": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                12
+              ]
+            ]
+          ],
+          "reported_old_board": [
+            [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                12
+              ]
+            ]
+          ],
+          "error_m": 0.0003580483255566644,
+          "error_grid": 0.025574880396904597,
+          "stable_s": 1.714,
+          "lifted_stones": [
+            "reserve_3"
+          ],
+          "selected_slot": 3,
+          "physical_new_stone": "reserve_3",
+          "home_max_joint_error_rad": 0.014207812841902312
+        }
+      ],
+      "opponent_events": [
+        {
+          "after_black_turn": 1,
+          "white_intersection": [
+            9,
+            10
+          ],
+          "source": "simulated seeded legal opponent"
+        },
+        {
+          "after_black_turn": 2,
+          "white_intersection": [
+            9,
+            12
+          ],
+          "source": "simulated seeded legal opponent"
+        }
+      ],
+      "initial_board": [
+        [
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        [
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            12
+          ]
+        ]
+      ],
+      "physics_dt_s": 0.002,
+      "grid_spacing_m": 0.014,
+      "stone_radius_m": 0.0055,
+      "stone_thickness_m": 0.0068,
+      "right_pad_half_extents_m": [
+        0.003,
+        0.0014,
+        0.003
+      ],
+      "notes": "Reduced MuJoCo workcell, orthographic calibrated left high camera and perspective right high and two wrist-mounted cameras. Narrow solid Dex1 fingertip pads. Operator release confirmation is replaced by explicit Astra release after a new wrist image. Opponent pieces are inserted above a legal intersection and settle physically."
+    }
+  ]
+}

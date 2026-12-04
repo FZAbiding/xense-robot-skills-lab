@@ -1,0 +1,158 @@
+{
+  "ok": true,
+  "request_id": "step",
+  "data": {
+    "steps": 1,
+    "reward_sum": 0.0,
+    "terminated_at_tick": null,
+    "terminations": {},
+    "state": {
+      "status": {
+        "mode": "stepped",
+        "paused": false,
+        "tick": 1,
+        "sim_time": 0.01,
+        "stepping": false,
+        "joint_targets": {},
+        "episode": {
+          "id": 0,
+          "seed": 42,
+          "start_tick": 0
+        }
+      },
+      "robot": {
+        "joint_pos": {
+          "Left_Wheel_Joint": 0.00082,
+          "Right_Wheel_Joint": -0.00082,
+          "Caster_FL_Joint": 4e-05,
+          "Caster_FR_Joint": 4e-05,
+          "Caster_RL_Joint": 0.00051,
+          "Caster_RR_Joint": 0.00051,
+          "Caster_FL_Wheel_Joint": -0.00019,
+          "Caster_FR_Wheel_Joint": 0.00019,
+          "Caster_RL_Wheel_Joint": -0.06942,
+          "Caster_RR_Wheel_Joint": 0.06366,
+          "LZ_mt_Joint": 0.00085,
+          "LZ_it_Joint": 0.00049,
+          "Yaw_Joint": -0.00925,
+          "torso_Joint": 2e-05,
+          "left_shoulder_pitch_joint": 0.01074,
+          "right_shoulder_pitch_joint": 0.01007,
+          "left_shoulder_roll_joint": -0.00166,
+          "right_shoulder_roll_joint": 0.00122,
+          "left_shoulder_yaw_joint": -0.0008,
+          "right_shoulder_yaw_joint": 0.0012,
+          "left_elbow_joint": 0.00883,
+          "right_elbow_joint": 0.00949,
+          "left_wrist_roll_joint": -5e-05,
+          "right_wrist_roll_joint": -0.0003,
+          "left_wrist_pitch_joint": 0.00055,
+          "right_wrist_pitch_joint": 0.00136,
+          "left_wrist_yaw_joint": -6e-05,
+          "right_wrist_yaw_joint": 0.00043,
+          "left_dex1_finger_joint_1": 0.04096,
+          "left_dex1_finger_joint_2": 0.0409,
+          "right_dex1_finger_joint_1": 0.04086,
+          "right_dex1_finger_joint_2": 0.041
+        },
+        "joint_vel": {
+          "Left_Wheel_Joint": -0.1435,
+          "Right_Wheel_Joint": 0.1433,
+          "Caster_FL_Joint": -0.0023,
+          "Caster_FR_Joint": -0.0024,
+          "Caster_RL_Joint": 0.0039,
+          "Caster_RR_Joint": 0.0038,
+          "Caster_FL_Wheel_Joint": -0.0021,
+          "Caster_FR_Wheel_Joint": 0.0021,
+          "Caster_RL_Wheel_Joint": -0.0021,
+          "Caster_RR_Wheel_Joint": 0.0021,
+          "LZ_mt_Joint": 0.1167,
+          "LZ_it_Joint": 0.1221,
+          "Yaw_Joint": 0.5407,
+          "torso_Joint": 0.0012,
+          "left_shoulder_pitch_joint": 0.5348,
+          "right_shoulder_pitch_joint": 0.4188,
+          "left_shoulder_roll_joint": -0.1382,
+          "right_shoulder_roll_joint": 0.0155,
+          "left_shoulder_yaw_joint": 0.0262,
+          "right_shoulder_yaw_joint": 0.0457,
+          "left_elbow_joint": -0.0,
+          "right_elbow_joint": -0.0354,
+          "left_wrist_roll_joint": -0.0058,
+          "right_wrist_roll_joint": 0.0038,
+          "left_wrist_pitch_joint": 0.2628,
+          "right_wrist_pitch_joint": 0.5031,
+          "left_wrist_yaw_joint": 0.0537,
+          "right_wrist_yaw_joint": -0.0182,
+          "left_dex1_finger_joint_1": -0.01,
+          "left_dex1_finger_joint_2": 0.0028,
+          "right_dex1_finger_joint_1": -0.013,
+          "right_dex1_finger_joint_2": 0.0
+        },
+        "root_pose": {
+          "pos": [
+            -2.5,
+            -3.5188,
+            0.1159
+          ],
+          "quat_xyzw": [
+            0.00237,
+            0.00234,
+            -0.70718,
+            0.70702
+          ],
+          "frame": "env"
+        }
+      },
+      "objects": {
+        "object": {
+          "type": "rigid_object",
+          "pos": [
+            -2.5,
+            -4.15,
+            0.87
+          ],
+          "quat_xyzw": [
+            0.00179,
+            -0.00238,
+            0.0,
+            1.0
+          ],
+          "frame": "env"
+        },
+        "cabinet": {
+          "type": "articulation",
+          "pos": [
+            -2.5,
+            -4.35,
+            0.45
+          ],
+          "quat_xyzw": [
+            0.0,
+            -0.0,
+            0.70711,
+            0.70711
+          ],
+          "frame": "env",
+          "joint_pos": [
+            -0.0,
+            0.0,
+            -0.0,
+            0.15
+          ]
+        }
+      },
+      "rewards": {
+        "total": 0.0,
+        "terms": {},
+        "episode_sums": {}
+      },
+      "terminations": {
+        "success": false
+      },
+      "success": false
+    }
+  },
+  "tick": 1,
+  "sim_time": 0.01
+}

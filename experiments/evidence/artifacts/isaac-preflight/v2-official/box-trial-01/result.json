@@ -1,0 +1,55 @@
+{
+  "engine": "Isaac Lab / PhysX, corrected-wall overlay",
+  "seed": 42,
+  "side": "right",
+  "controller_grasp_depth_m": 0.165,
+  "approach_pitch_degrees": 65,
+  "initial": [
+    -4.2194,
+    -4.0404,
+    0.8241
+  ],
+  "final": [
+    -4.2194,
+    -4.0404,
+    0.8241
+  ],
+  "box_inner_world_xy_m": [
+    [
+      -4.234477017925879,
+      -3.9869408275797573
+    ],
+    [
+      -4.1553704731623915,
+      -3.904999809265137
+    ]
+  ],
+  "box_rim_world_z_m": 0.8940513136931485,
+  "box_floor_world_z_m": 0.7940513136931484,
+  "final_all_corners_inside": false,
+  "final_bottom_above_floor_m": 4.8686306851619676e-05,
+  "max_lift_m": 0.0,
+  "final_jaw_distance_m": 0.5151802549223947,
+  "settle_duration_s": 1.1999999999999993,
+  "settle_axis_range_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "episode_ids": [
+    1
+  ],
+  "terminal_contact_pairs": [],
+  "contact_reporting": "PhysX contact found/persist/lost events filtered on Object collider paths.",
+  "settled_table_support": false,
+  "passed": false,
+  "evaluation_role": "baseline_only_privileged_object_pose_in_control",
+  "runtime_astra_inference": false,
+  "launch_evidence": "box-overlay-01",
+  "stock_evidence": "redblock-02",
+  "fixed_root_diagnostic": {
+    "evidence": "box-fixed-root-01",
+    "started": false,
+    "error": "Pinned Isaac Lab writer could not remove inherited AGV_link.newton:selfCollisionEnabled while creating root joint."
+  }
+}

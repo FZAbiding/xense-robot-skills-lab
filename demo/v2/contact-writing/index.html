@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v2.2 · 接触写 XENSE</title><link rel="stylesheet" href="../results.css"></head><body><main>
+<nav aria-label="演示导航">
+<a href="../../index.html#versions">演示目录</a>
+<a href="../index.html">v2 计划与执行记录</a></nav>
+<h1>v2.2 · 接触写 XENSE</h1><p>右臂沿八笔轨迹书写。笔尖实际接触纸面时才记录墨点。</p>
+<figure><video src="replay.webm" poster="poster.jpg" controls playsinline
+preload="metadata" aria-label="接触写 XENSE的基准运行回放"></video>
+<figcaption>基准运行 · MuJoCo 接触仿真</figcaption></figure>
+<h2>四种摆位的 MuJoCo 验收结果</h2><div class="scroll"><table><thead><tr>
+<th>初始摆位</th><th>落笔段数</th><th>空中墨点</th><th>轨迹误差上界</th><th>法向力峰值</th></tr></thead>
+<tbody><tr><td><a href="trial-0.csv.gz">基准</a></td><td>8</td><td>0</td><td>0.330 mm</td><td>4.81 N</td></tr><tr><td><a href="trial-1.csv.gz">偏移 1</a></td><td>8</td><td>0</td><td>0.323 mm</td><td>4.73 N</td></tr><tr><td><a href="trial-2.csv.gz">偏移 2</a></td><td>8</td><td>0</td><td>0.336 mm</td><td>4.88 N</td></tr><tr><td><a href="trial-3.csv.gz">偏移 3</a></td><td>8</td><td>0</td><td>0.322 mm</td><td>4.69 N</td></tr></tbody></table></div><p>纸面位姿已知，基座固定，启用笔尖与纸面的碰撞。四次运行均覆盖七次换笔。</p><figure class="curves"><img src="contact-curves.png" alt="各次试验笔尖高度、接触和法向力随时间变化"><figcaption>笔尖高度、接触状态和法向力</figcaption></figure>
+
+<footer><a href="result.json">完整结果与模型设置</a> ·
+<a href="run.py">复跑脚本</a></footer>
+</main></body></html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN" data-register="instrument">
+<head>
+<title>G1-D 一笔绘画 · Unitree RobotSkills</title>
+<link rel="stylesheet" href="kit.css" data-ve-kit>
+<style>
+:root {
+  --board-bg: #eef2f6;
+  --board-surface: #ffffff;
+  --board-line: #d7e0e9;
+  --board-ink: #12233a;
+  --board-muted: #475970;
+  --board-accent: #154bb6;
+}
+body { margin: 0; background: var(--board-bg); color: var(--board-ink); font-family: "Source Sans 3", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+a { color: var(--board-accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--board-accent); outline-offset: 3px; }
+.nav { background: var(--board-surface); border-bottom: 1px solid var(--board-line); }
+.nav-inner, main.board { width: min(calc(100% - 56px), 1180px); margin-inline: auto; }
+.nav-inner { min-height: 58px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.nav-inner strong, .nav-inner a { font-size: .95rem; }
+main.board { max-width: none; padding: 30px 0 56px; }
+.board .intro { padding: 0; margin: 0 0 22px; }
+.board h1, .board h2, .board p, .board figure { margin: 0; }
+.board h1 { color: var(--board-ink); font-size: clamp(2rem, 4.1vw, 3.25rem); letter-spacing: -.038em; line-height: 1.1; }
+.board .intro p { color: var(--board-muted); font-size: 1.05rem; margin-top: 9px; }
+.board > .proof { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 18px; align-items: start; margin: 0; }
+.proof figure { border: 1px solid var(--board-line); border-radius: 12px; overflow: hidden; background: var(--board-surface); min-width: 0; }
+.proof .model-shot { display: block; width: 100%; height: auto; object-fit: contain; background: #33455f; }
+.proof figcaption { padding: 15px 17px; display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 9px 20px; color: var(--board-muted); font-size: .9rem; }
+.proof h2, .checks h2 { color: var(--board-ink); font-size: 1.18rem; line-height: 1.35; }
+.proof figcaption p { margin-top: 8px; }
+.proof figcaption a { font-weight: 650; align-self: center; }
+.stroke { padding: 17px; background: #e8edf3; }
+.stroke img { display: block; margin: auto; width: 100%; max-height: 232px; height: auto; aspect-ratio: 60 / 52; object-fit: contain; }
+.run-facts { display: flex; gap: 10px 18px; flex-wrap: wrap; flex-basis: 100%; margin: 0; padding: 0; }
+.run-facts div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+.run-facts dt, .run-facts dd { margin: 0; font-size: .91rem; }
+.run-facts dt { color: var(--board-muted); }
+.run-facts dd { color: var(--board-ink); font-weight: 700; }
+.board > .checks { margin-top: 19px; padding: 17px 19px; background: var(--board-surface); border: 1px solid var(--board-line); border-radius: 12px; }
+.checks h2 { margin-bottom: 8px; }
+.checks ul { list-style: none; padding: 0; margin: 0; }
+.checks li { display: grid; grid-template-columns: minmax(147px, .8fr) 90px minmax(220px, 2fr); gap: 9px 15px; align-items: start; padding: 10px 0; border-bottom: 1px solid var(--board-line); }
+.checks li:last-child { border-bottom: 0; }
+.checks .name { color: var(--board-ink); font-size: .98rem; }
+.checks .detail { color: var(--board-muted); font-size: .93rem; }
+.checks .detail a { white-space: nowrap; }
+.tag { justify-self: start; display: inline-block; padding: 1px 7px; border: 1px solid currentColor; border-radius: 5px; font-size: .85rem; background: #eaf6f0; color: #18563d; }
+.tag.blocked { background: #fff3df; color: #714708; }
+.tag.queued { background: #f0f3f9; color: #495b78; }
+.board footer { margin-top: 15px; color: var(--board-muted); font-size: .88rem; }
+@media (max-width: 750px) {
+  .nav-inner, main.board { width: calc(100% - 28px); }
+  main.board { padding-top: 22px; }
+  .board > .proof { grid-template-columns: 1fr; }
+  .checks li { grid-template-columns: minmax(0, 1fr) auto; gap: 5px 12px; }
+  .checks .detail { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+<div class="nav"><div class="nav-inner">
+  <strong>Unitree RobotSkills</strong><a href="./index.html">原仓库演示</a>
+</div></div>
+<main class="board">
+  <div class="intro">
+    <h1>G1-D 一笔绘画</h1>
+    <p>播放回放，观察右臂如何沿目标线划出一笔。</p>
+  </div>
+  <div class="proof">
+    <figure>
+      <video class="model-shot" width="480" height="360" poster="./g1d-first/poster.jpg" controls autoplay muted loop playsinline preload="auto" aria-label="G1-D 右臂绘画的 MuJoCo 运动学回放"><source src="./g1d-first/drawing.webm" type="video/webm"><source src="./g1d-first/drawing.mp4" type="video/mp4"></video>
+      <figcaption>
+        <div><h2>右臂运动回放</h2><p>官方 G1-D + Dex1 模型，按绘画 Skill 的笔尖路径在 MuJoCo 中求解右臂姿态。</p></div>
+        <a href="./g1d-first/drawing.gif">打开动图</a>
+      </figcaption>
+    </figure>
+    <figure>
+      <div class="stroke"><img src="../artifacts/isaac-preflight/skill-smoke-XSi67z/ready/preview.svg" width="600" height="520" alt="一笔绘画计划在 60 毫米乘 40 毫米纸面上的蓝色线段"></div>
+      <figcaption>
+        <div><h2>目标笔迹</h2><p>绘画 Skill 在合成纸面上规划的一条线段。</p></div>
+        <a href="./g1d-first/skill-result.json">查看运行结果</a>
+        <dl class="run-facts">
+          <div><dt>笔画</dt><dd>1 / 1</dd></div>
+          <div><dt>归位</dt><dd>完成</dd></div>
+        </dl>
+      </figcaption>
+    </figure>
+  </div>
+  <section class="checks" aria-labelledby="checks-title">
+    <h2 id="checks-title">验收状态</h2>
+    <ul>
+      <li><strong class="name">Isaac 环境</strong><span class="tag">通过</span><span class="detail">Isaac Sim 6.2 无界面启动，命令行、DDS 回环与 JPEG 编解码均已验证。 <a href="../artifacts/isaac-preflight/isaacsim-interactive.txt">启动日志</a></span></li>
+      <li><strong class="name">G1-D 模型导入</strong><span class="tag">通过</span><span class="detail">官方 URDF 已在 Isaac 中转成 USD 并重新打开。 <a href="../artifacts/isaac-preflight/g1d-model-import.txt">导入日志</a></span></li>
+      <li><strong class="name">绘画 Skill</strong><span class="tag">通过</span><span class="detail">合成模拟完成一笔后归位，执行状态为 <code>job_completed</code>。</span></li>
+      <li><strong class="name">官方抓放场景</strong><span class="tag">资产已补齐</span><span class="detail">初次启动缺少的 R1-A7-D 模型已补齐。 <a href="v2/index.html">v2 执行记录</a> · <a href="../artifacts/isaac-preflight/g1d-startup.txt">失败日志</a></span></li>
+      <li><strong class="name">Astra 初版</strong><span class="tag">已生成回放</span><span class="detail">本次演示验证笔尖轨迹和右臂运动学。纸面接触力与实机控制仍待验证。 <a href="./g1d-first/result.json">本次运行记录</a></span></li>
+    </ul>
+  </section>
+  <footer><a href="http://127.0.0.1:8767/">交互查看 G1-D 模型</a> · <a href="../SIM_PLAN.zh.md">仿真复现方案</a></footer>
+</main>
+</body>
+</html>

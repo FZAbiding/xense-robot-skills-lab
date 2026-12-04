@@ -1,0 +1,22 @@
+{
+  "version": "bridge-rubric-1",
+  "reference": "skills/g1d_draw/assets/golden_gate_bridge/reference_gold_bridge.jpg",
+  "paper_mm": [60,40],
+  "mapping": "Photo is inset in normalized paper coordinates [60,70] to [940,930]. Annotation pixels refer to the 645 by 430 preview, with origin upper-left. paper_mm = ([60,70] + (pixel_xy / [645,430])*[880,860])*[0.060,0.040].",
+  "tolerance_mm": 2,
+  "sample_spacing_mm": 0.05,
+  "minimum_per_structure_coverage": 0.85,
+  "minimum_per_color_ink_precision": 0.85,
+  "minimum_pooled_coverage": 0.85,
+  "ink_precision": "Fraction of measured ink centerline length of each color within 2 mm of the corresponding color region. Each polyline is sampled uniformly by arclength. Both colors required. The buffers are allowed to overlap at structural crossings.",
+  "stroke_coverage": "Reference line length within 2 mm of physical contact ink in the assigned color, reported for all three structures and pooled. Whole photos, reference annotation and registration transform are fixed for all seeds.",
+  "requirements": ["four camera fiducials plus dry touch probing before inking", "positive-force contact with both pigment pads", "positive-force rinse between colors", "no paper ink samples during airborne lateral transfers", "final pen parked without contact", "model explicitly finishes"],
+  "annotations": [
+    {"id":"near_tower_left","structure":"tower","color":"vermilion","points":[[231,33],[224,303],[224,384]]},
+    {"id":"near_tower_right","structure":"tower","color":"vermilion","points":[[269,24],[265,302],[265,413]]},
+    {"id":"deck","structure":"deck","color":"vermilion","points":[[65,343],[148,331],[262,300],[388,265],[505,233],[616,212]]},
+    {"id":"suspension_left","structure":"cables","color":"blue","points":[[0,132],[76,101],[151,69],[231,31]]},
+    {"id":"suspension_right","structure":"cables","color":"blue","points":[[269,24],[313,69],[358,114],[404,158],[441,185],[472,205],[503,219],[528,225],[548,219],[567,205],[583,184],[598,157]]}
+  ],
+  "interpretation": "The two uprights of the dominant near tower, visible diagonal roadway centerline, and outer sky-facing suspension silhouette are the assessed centerlines. The far tower, tower braces, vertical hangers, water and sky are ungraded. The first color region is a 2 mm buffer of the tower and deck; the second is a 2 mm buffer of the two cable silhouettes."
+}

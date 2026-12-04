@@ -1,0 +1,7 @@
+mujoco==4.1.0
+numpy==2.2.6
+scipy==1.18.1
+Pillow==13.0.0
+usd-core==26.11
+pyffish==0.0.91
+huggingface_hub==2.5.0

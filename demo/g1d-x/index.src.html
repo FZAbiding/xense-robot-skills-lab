@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" data-register="instrument">
+<head>
+<meta charset="utf-8">
+<title>v1.1 · G1-D 写大写 X</title>
+<link rel="stylesheet" href="kit.css" data-ve-kit>
+<style>
+body { margin: 0; background: #eff3f6; color: #192c42; font-family: "Source Sans 3","Noto Sans CJK SC",sans-serif; }
+main.experiment { width: min(1040px, calc(100% - 32px)); max-width: none; padding: 16px 0 36px; margin: auto; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; border-bottom: 1px solid #c6d2dc; padding: 0 0 12px; }
+a { color: #17509a; text-underline-offset: 3px; }
+h1 { font-size: clamp(1.9rem, 4vw, 3rem); margin: .6em 0 .15em; }
+main.experiment > p { margin: 0 0 18px; }
+.view { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(240px, 1fr); gap: 16px; align-items: start; }
+.view figure { margin: 0; background: white; border-radius: 10px; overflow: hidden; border: 1px solid #c6d2dc; }
+.view video { width: 100%; height: auto; display: block; aspect-ratio: 4/3; background: #17232b; }
+.view img { display: block; padding: 12px; box-sizing: border-box; width: 100%; height: 230px; object-fit: contain; background: #f7f9fb; }
+.view figcaption { padding: 12px 15px; color: #293e50; }
+footer { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; }
+@media(max-width: 740px) { .view { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="experiment">
+<nav aria-label="实验导航"><a href="../index.html">演示目录</a><a href="../sim-progress.html">v1.0 · 直线</a></nav>
+<h1>v1.1 · G1-D 写大写 X</h1>
+<p>右臂画完第一条对角线，抬笔移到另一侧，再落笔画出交叉的第二笔。</p>
+<div class="view">
+<figure>
+<video src="drawing.webm" width="480" height="360" poster="poster.jpg" controls muted autoplay loop playsinline aria-label="G1-D 右臂写出大写 X 的回放"></video>
+<figcaption>MuJoCo 运动学回放。左下角显示模型笔尖经过的位置，空中移笔时保留已有笔迹。</figcaption>
+</figure>
+<figure>
+<img src="preview.svg" alt="规划的两条蓝色对角线在纸面中央交叉，形成大写 X">
+<figcaption>目标笔迹 · 纸面 60 × 40 毫米，字母中心位于 (30, 20) 毫米。</figcaption>
+</figure>
+</div>
+<footer><a href="skill-result.json">Skill 执行记录</a><a href="metrics.json">交点与抬笔测量</a><a href="../../LEARNING.zh.md">中文复跑指南</a></footer>
+</main>
+</body>
+</html>

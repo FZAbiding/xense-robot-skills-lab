@@ -1,0 +1,134 @@
+{
+  "camera_layout": "Four MuJoCo RGB renders per observation, left high and right high above, left wrist and right wrist below. Both wrist cameras move with their respective wrist link. Torso and left arm are fixed in this reduced fixture.",
+  "native_render_pixels": [
+    480,
+    384
+  ],
+  "mosaic_pixels": [
+    960,
+    608
+  ],
+  "wrist_display_resize_pixels": [
+    480,
+    224
+  ],
+  "board_origin_row1_col1_world_xy_m": [
+    0.228,
+    -0.015
+  ],
+  "grid_pitch_m": 0.014,
+  "row_axis_world_xyz": [
+    0,
+    -1,
+    0
+  ],
+  "column_axis_world_xyz": [
+    1,
+    0,
+    0
+  ],
+  "radius_m": 0.0055,
+  "stone_thickness_m": 0.0068,
+  "supply_xy_m": {
+    "v3.1": [
+      [
+        0.33,
+        -0.294
+      ],
+      [
+        0.357,
+        -0.294
+      ],
+      [
+        0.384,
+        -0.294
+      ]
+    ],
+    "v3.2": [
+      [
+        0.294,
+        -0.286
+      ],
+      [
+        0.312,
+        -0.286
+      ],
+      [
+        0.33,
+        -0.286
+      ]
+    ]
+  },
+  "cameras": {
+    "left_high": {
+      "parent": "world",
+      "projection": "orthographic",
+      "meters_per_pixel": 0.00086,
+      "center_xy_m": [
+        0.35,
+        -0.153
+      ],
+      "native_panel_origin": "upper left",
+      "pixel_u_axis_world": [
+        1,
+        0,
+        0
+      ],
+      "pixel_v_axis_world": [
+        0,
+        -1,
+        0
+      ],
+      "world_xyz_m": [
+        0.35,
+        -0.153,
+        1.65
+      ]
+    },
+    "right_high": {
+      "parent": "world",
+      "local_xyz_m": [
+        0.68,
+        -0.47,
+        1.45
+      ],
+      "local_quat_wxyz": [
+        0.8733186577530097,
+        0.29221129351439645,
+        0.12367957879755426,
+        0.3696355553130468
+      ],
+      "vertical_fov_degrees": 31.0
+    },
+    "left_wrist": {
+      "parent": "left_wrist_yaw_link",
+      "local_xyz_m": [
+        0.04,
+        -0.015,
+        0.07
+      ],
+      "local_quat_wxyz": [
+        -0.13301693893033337,
+        -0.07506917664549281,
+        0.4857231592778972,
+        0.860664932024345
+      ],
+      "vertical_fov_degrees": 77.0
+    },
+    "right_wrist": {
+      "parent": "right_wrist_yaw_link",
+      "local_xyz_m": [
+        0.078,
+        0.0,
+        0.078
+      ],
+      "local_quat_wxyz": [
+        0.65155585641784,
+        0.2747270754177954,
+        -0.2747270754177954,
+        -0.6515558564178401
+      ],
+      "vertical_fov_degrees": 77.0
+    }
+  }
+}

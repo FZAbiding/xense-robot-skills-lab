@@ -1,0 +1,18 @@
+{
+  "source": "历史试次的推理强度取自当时统一运行器显式传入的 model_reasoning_effort 参数。原始 steps.json 保留客户端返回的用量。",
+  "reasoning_effort": "low",
+  "runs": [
+    "box-01",
+    "contact-01",
+    "cross-01",
+    "cylinder-01",
+    "drawer-01",
+    "drawer-02",
+    "line-01",
+    "sandwich-01",
+    "stack-01",
+    "stack-02",
+    "stack-03",
+    "word-01"
+  ]
+}

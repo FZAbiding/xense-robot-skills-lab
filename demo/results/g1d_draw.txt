@@ -1,0 +1,48 @@
+[.] $ .venv/bin/python -m skills.g1d_draw.src.main demo-workflow --output <临时输出目录>/g1d_draw
+{
+  "physical_execution": false,
+  "purpose": "simulation",
+  "output": "<临时输出目录>/g1d_draw",
+  "measurement_state": "job_completed",
+  "painting_state": "job_completed",
+  "completed_batches": 10,
+  "completed_strokes": 5,
+  "parked": true,
+  "export": {
+    "output": "<临时输出目录>/g1d_draw/ready",
+    "format": "astra-paint-task/v1",
+    "job_id": "synthetic-painting-attempt-1",
+    "purpose": "simulation",
+    "command": "simulate",
+    "job_sha256": "3681adf518983d19d8cd23b7c6eb7c8a8077bdfe76dff46d045de34e4220c234",
+    "source_paths": {
+      "config": "<临时输出目录>/g1d_draw/inputs/device.json",
+      "strokes": "<临时输出目录>/g1d_draw/inputs/strokes.json",
+      "measurements": "<临时输出目录>/g1d_draw/inputs/measurements.json"
+    },
+    "source_sha256": {
+      "config": "b344ddaf7901b249221c6aaaab933436d2d8ee6f4abe6ded182dfe0e68e41752",
+      "strokes": "3ce2877268fad6b5ebd3b121c7a0945ca0ef929348172de980dfee42ec7f4edb",
+      "measurements": "ea7f4a414b5150c4787a6daf003af3b5cae1e5253457f8f64fde5b5d817b8e20"
+    },
+    "artifacts_sha256": {
+      "source_device.json": "b344ddaf7901b249221c6aaaab933436d2d8ee6f4abe6ded182dfe0e68e41752",
+      "device.json": "cb6bc1523723717bcbb923bf286832ab2ccfde27c185868e1416205b4ae434e3",
+      "strokes.json": "3ce2877268fad6b5ebd3b121c7a0945ca0ef929348172de980dfee42ec7f4edb",
+      "measurements.json": "ea7f4a414b5150c4787a6daf003af3b5cae1e5253457f8f64fde5b5d817b8e20",
+      "calibration.json": "e9aa5eb2ff908cb98d302b1f798e731dff028082a745e171a88654fde48aad44",
+      "plan.json": "4dc2ce13349ce8ecb8745dafaa35df94b9be2cece8b3e29e8a0a27ea67ee86ec",
+      "job.json": "895ad3ae90bd5478141f2cae325216ffe657e65e05872a4e182d428d9764fe2c",
+      "report.json": "12c211e8bb459ab0ccaea45f50e67e34316286df08c20d5e1ff0ccd0e27b6c76",
+      "preview.svg": "e9b2a94d87158865aae993a92075869f76952df84762846d4b626fb4797cc56d",
+      "build_plan.py": "feaccbb34b0fe34d0206b578d585c00c08ccbcb2e0d4c8c8a0ac415431ba06f9",
+      "run.sh": "f7e5bf699f2726198e178389a1ea1871b7479666f46dcdef4cd8ce9e04f6c2a1"
+    },
+    "physical_execution": false,
+    "preview_is_photograph": false,
+    "collision_detection": false
+  },
+  "note": "Synthetic workflow test; not hardware or paint-quality validation."
+}
+
+(exit 0)

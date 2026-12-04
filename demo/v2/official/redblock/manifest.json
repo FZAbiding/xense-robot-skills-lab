@@ -1,0 +1,445 @@
+{
+  "ok": true,
+  "request_id": "manifest",
+  "data": {
+    "schema_version": "1.0",
+    "backend": "isaac_lab",
+    "task": "Isaac-PickPlace-RedBlock-G1D-Dex1-Joint",
+    "robot_type": "g1d",
+    "end_effector_dds": [
+      "dex1"
+    ],
+    "dds_domain": 1,
+    "units": {
+      "position": "m",
+      "angle": "rad",
+      "time": "s",
+      "quaternion": "xyzw",
+      "frames": "env (task origin)"
+    },
+    "timing": {
+      "step_dt": 0.01,
+      "physics_dt": 0.005,
+      "decimation": 2,
+      "step_hz": 100
+    },
+    "joints": {
+      "Left_Wheel_Joint": {
+        "index": 0,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Right_Wheel_Joint": {
+        "index": 1,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_FL_Joint": {
+        "index": 2,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_FR_Joint": {
+        "index": 3,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_RL_Joint": {
+        "index": 4,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_RR_Joint": {
+        "index": 5,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_FL_Wheel_Joint": {
+        "index": 6,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_FR_Wheel_Joint": {
+        "index": 7,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_RL_Wheel_Joint": {
+        "index": 8,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Caster_RR_Wheel_Joint": {
+        "index": 9,
+        "limits": [
+          null,
+          null
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "LZ_mt_Joint": {
+        "index": 10,
+        "limits": [
+          0.0,
+          0.21
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "LZ_it_Joint": {
+        "index": 11,
+        "limits": [
+          0.0,
+          0.21
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "Yaw_Joint": {
+        "index": 12,
+        "limits": [
+          -0.0436,
+          2.3562
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "torso_Joint": {
+        "index": 13,
+        "limits": [
+          -2.7053,
+          2.7053
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_shoulder_pitch_joint": {
+        "index": 14,
+        "limits": [
+          -3.0892,
+          2.6704
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_shoulder_pitch_joint": {
+        "index": 15,
+        "limits": [
+          -3.0892,
+          2.6704
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_shoulder_roll_joint": {
+        "index": 16,
+        "limits": [
+          -1.5882,
+          2.2515
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_shoulder_roll_joint": {
+        "index": 17,
+        "limits": [
+          -2.2515,
+          1.5882
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_shoulder_yaw_joint": {
+        "index": 18,
+        "limits": [
+          -2.618,
+          2.618
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_shoulder_yaw_joint": {
+        "index": 19,
+        "limits": [
+          -2.618,
+          2.618
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_elbow_joint": {
+        "index": 20,
+        "limits": [
+          -1.0472,
+          2.0944
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_elbow_joint": {
+        "index": 21,
+        "limits": [
+          -1.0472,
+          2.0944
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_wrist_roll_joint": {
+        "index": 22,
+        "limits": [
+          -1.9722,
+          1.9722
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_wrist_roll_joint": {
+        "index": 23,
+        "limits": [
+          -1.9722,
+          1.9722
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_wrist_pitch_joint": {
+        "index": 24,
+        "limits": [
+          -1.6144,
+          1.6144
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_wrist_pitch_joint": {
+        "index": 25,
+        "limits": [
+          -1.6144,
+          1.6144
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_wrist_yaw_joint": {
+        "index": 26,
+        "limits": [
+          -1.6144,
+          1.6144
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "right_wrist_yaw_joint": {
+        "index": 27,
+        "limits": [
+          -1.6144,
+          1.6144
+        ],
+        "default": 0.0,
+        "unit": "rad_or_m"
+      },
+      "left_dex1_finger_joint_1": {
+        "index": 28,
+        "limits": [
+          0.0,
+          0.041
+        ],
+        "default": 0.041,
+        "unit": "rad_or_m"
+      },
+      "left_dex1_finger_joint_2": {
+        "index": 29,
+        "limits": [
+          0.0,
+          0.041
+        ],
+        "default": 0.041,
+        "unit": "rad_or_m"
+      },
+      "right_dex1_finger_joint_1": {
+        "index": 30,
+        "limits": [
+          0.0,
+          0.041
+        ],
+        "default": 0.041,
+        "unit": "rad_or_m"
+      },
+      "right_dex1_finger_joint_2": {
+        "index": 31,
+        "limits": [
+          0.0,
+          0.041
+        ],
+        "default": 0.041,
+        "unit": "rad_or_m"
+      }
+    },
+    "actions": [
+      {
+        "name": "joint_pos",
+        "type": "JointPositionAction",
+        "dim": 32,
+        "joints": [
+          "Left_Wheel_Joint",
+          "Right_Wheel_Joint",
+          "Caster_FL_Joint",
+          "Caster_FR_Joint",
+          "Caster_RL_Joint",
+          "Caster_RR_Joint",
+          "Caster_FL_Wheel_Joint",
+          "Caster_FR_Wheel_Joint",
+          "Caster_RL_Wheel_Joint",
+          "Caster_RR_Wheel_Joint",
+          "LZ_mt_Joint",
+          "LZ_it_Joint",
+          "Yaw_Joint",
+          "torso_Joint",
+          "left_shoulder_pitch_joint",
+          "right_shoulder_pitch_joint",
+          "left_shoulder_roll_joint",
+          "right_shoulder_roll_joint",
+          "left_shoulder_yaw_joint",
+          "right_shoulder_yaw_joint",
+          "left_elbow_joint",
+          "right_elbow_joint",
+          "left_wrist_roll_joint",
+          "right_wrist_roll_joint",
+          "left_wrist_pitch_joint",
+          "right_wrist_pitch_joint",
+          "left_wrist_yaw_joint",
+          "right_wrist_yaw_joint",
+          "left_dex1_finger_joint_1",
+          "left_dex1_finger_joint_2",
+          "right_dex1_finger_joint_1",
+          "right_dex1_finger_joint_2"
+        ]
+      }
+    ],
+    "joint_targets": {
+      "supported": true,
+      "joints": [
+        "Left_Wheel_Joint",
+        "Right_Wheel_Joint",
+        "Caster_FL_Joint",
+        "Caster_FR_Joint",
+        "Caster_RL_Joint",
+        "Caster_RR_Joint",
+        "Caster_FL_Wheel_Joint",
+        "Caster_FR_Wheel_Joint",
+        "Caster_RL_Wheel_Joint",
+        "Caster_RR_Wheel_Joint",
+        "LZ_mt_Joint",
+        "LZ_it_Joint",
+        "Yaw_Joint",
+        "torso_Joint",
+        "left_shoulder_pitch_joint",
+        "right_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "right_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "right_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "right_elbow_joint",
+        "left_wrist_roll_joint",
+        "right_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "right_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_wrist_yaw_joint",
+        "left_dex1_finger_joint_1",
+        "left_dex1_finger_joint_2",
+        "right_dex1_finger_joint_1",
+        "right_dex1_finger_joint_2"
+      ]
+    },
+    "cameras": {},
+    "rewards": [
+      "reward"
+    ],
+    "terminations": [
+      "success"
+    ],
+    "objects": [
+      "object"
+    ],
+    "modes": [
+      "realtime",
+      "stepped"
+    ],
+    "commands": [
+      "ping",
+      "manifest",
+      "get_status",
+      "get_state",
+      "pause",
+      "resume",
+      "set_mode",
+      "step",
+      "set_joint_targets",
+      "clear_joint_targets",
+      "reset",
+      "get_episode"
+    ],
+    "errors": [
+      "INVALID_ARGUMENT",
+      "NOT_FOUND",
+      "UNSUPPORTED_CAPABILITY",
+      "INVALID_SIM_STATE",
+      "CONTROL_CONFLICT",
+      "TIMEOUT",
+      "BACKEND_ERROR",
+      "PERMISSION_DENIED",
+      "RESOURCE_EXHAUSTED"
+    ],
+    "reproducibility": {
+      "git_commit": "bd3c1c4ec20128c6f8de85f74e8fbe05307aea12",
+      "git_dirty": false,
+      "isaaclab": "3.0.0",
+      "torch": "2.11.0+cu128",
+      "device": "cpu",
+      "seed_at_start": 42,
+      "note": "the same seed does not guarantee bit-identical physics (PhysX / GPU); compare within a tolerance on the same machine and settings"
+    }
+  },
+  "tick": 0,
+  "sim_time": 0.0
+}

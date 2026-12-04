@@ -1,0 +1,284 @@
+{
+  "task": "cylinder",
+  "engine": "MuJoCo 4.1.0",
+  "physical_execution": false,
+  "scene": "reduced",
+  "source_commit": "bd3c1c4ec20128c6f8de85f74e8fbe05307aea12",
+  "asset_revision": "7df6282bb9524d1bf2f846636e6e9d2f684bbbed",
+  "surface": {
+    "asset": "unitree_sim_isaaclab/assets/objects/PackingTable/PackingTable.usd",
+    "sha256": "841457256b476a7dafc432d1d22517531a8b1ef1dc1bb335d2b10b50451b1787",
+    "asset_frame_bounds": {
+      "/Root/PackingTable_2/SM_CratePacking_Table_A1/SM_HeavyDutyPackingTable_C02_01": [
+        [
+          -1.236823245059924,
+          -0.38099997622519777,
+          0.0
+        ],
+        [
+          1.236823245059924,
+          0.38099997622519777,
+          0.9940513388652052
+        ]
+      ],
+      "/Root/PackingTable_2/SM_CratePacking_Table_A1/SM_HeavyDutyPackingTable_C02_01/Geometry/M_HeavyDutyPackingTable_C01_TableTop": [
+        [
+          -1.2191552461872561,
+          -0.38099997622519766,
+          0.9483311250433815
+        ],
+        [
+          1.2191552461872561,
+          0.38099997622519766,
+          0.994051338865205
+        ]
+      ],
+      "/Root/PackingTable_2/container_h20/container_h20_inst/colliders/Cube": [
+        [
+          0.26462347967953836,
+          -0.3343710242589327,
+          0.9930656570552239
+        ],
+        [
+          0.9846235082897679,
+          0.1456289948145536,
+          1.0010656570552239
+        ]
+      ],
+      "/Root/PackingTable_2/container_h20/container_h20_inst/colliders/Cube_01": [
+        [
+          0.26462347967953836,
+          0.13662899445692572,
+          1.002565657055224
+        ],
+        [
+          0.9846235082897679,
+          0.15462899517218148,
+          1.082565657055224
+        ]
+      ],
+      "/Root/PackingTable_2/container_h20/container_h20_inst/colliders/Cube_02": [
+        [
+          0.26462347967953836,
+          -0.3433710246165606,
+          1.002565657055224
+        ],
+        [
+          0.9846235082897679,
+          -0.32537102390130485,
+          1.082565657055224
+        ]
+      ],
+      "/Root/PackingTable_2/container_h20/container_h20_inst/colliders/Cube_03": [
+        [
+          0.2556234793219105,
+          -0.32237102378209553,
+          1.002565657055224
+        ],
+        [
+          0.27362348003716624,
+          0.13362899433771647,
+          1.082565657055224
+        ]
+      ],
+      "/Root/PackingTable_2/container_h20/container_h20_inst/colliders/Cube_04": [
+        [
+          0.97562350793214,
+          -0.32237102378209553,
+          1.002565657055224
+        ],
+        [
+          0.9936235086473957,
+          0.13362899433771647,
+          1.082565657055224
+        ]
+      ]
+    }
+  },
+  "physics_dt_s": 0.002,
+  "trajectory_sample_hz": 50,
+  "robot_model_sha256": "7bca6fbb5a6ce819a42aae4e0f4c7bf45eb4b1233e49109a2c8e98c48364438e",
+  "setup": {
+    "prismatic_torso_elevation_m": 0.15,
+    "object_mass_kg": 0.4,
+    "object_dimensions_m": {
+      "radius": 0.018,
+      "height": 0.35
+    },
+    "fingertip_proxy_half_extents_m": [
+      0.014,
+      0.003,
+      0.009
+    ],
+    "arm_servo_kp": 1100,
+    "arm_servo_kv": 16,
+    "arm_joint_armature": 0.08,
+    "finger_servo_kp": 2800,
+    "finger_servo_kv": 12,
+    "finger_joint_armature": 0.025
+  },
+  "acceptance": {
+    "min_settle_s": 1,
+    "max_linear_speed_m_s": 0.005,
+    "max_angular_speed_rad_s": 0.05,
+    "min_pad_gap_m": 0.025,
+    "contact_normal_force_threshold_N": 1e-05,
+    "initial_object_xy_known_to_controller": true
+  },
+  "passes": 4,
+  "trials": [
+    {
+      "shift_xy_m": [
+        0,
+        0
+      ],
+      "initial_xy_m": [
+        0.37,
+        -0.22
+      ],
+      "target_xy_m": [
+        0.37,
+        -0.09
+      ],
+      "final_center_xy_error_m": 0.0011521666490332042,
+      "final_xyz_m": [
+        0.37105048388035183,
+        -0.09047325638322726,
+        0.9689426209191956
+      ],
+      "max_lift_m": 0.07716129526330984,
+      "bilateral_contact_during_lift": true,
+      "final_on_target": true,
+      "final_support": true,
+      "final_min_pad_object_gap_m": 0.09649335616251993,
+      "clear_after_withdraw": true,
+      "stable_window_s": 1.25,
+      "max_stable_window_s": 1.25,
+      "peak_summed_pad_normal_force_N": 40.05545541072998,
+      "contact_partners": [
+        "finger_pad_1",
+        "finger_pad_2",
+        "table"
+      ],
+      "max_ik_target_error_m": 4.0792788392114966e-06,
+      "trajectory": "trajectory-0.csv.gz",
+      "success": true
+    },
+    {
+      "shift_xy_m": [
+        0.008,
+        -0.006
+      ],
+      "initial_xy_m": [
+        0.378,
+        -0.226
+      ],
+      "target_xy_m": [
+        0.37,
+        -0.09
+      ],
+      "final_center_xy_error_m": 0.0027288882716136093,
+      "final_xyz_m": [
+        0.37108227477416705,
+        -0.09250509730592485,
+        0.9689429254337985
+      ],
+      "max_lift_m": 0.07712999365446538,
+      "bilateral_contact_during_lift": true,
+      "final_on_target": true,
+      "final_support": true,
+      "final_min_pad_object_gap_m": 0.0958185992596816,
+      "clear_after_withdraw": true,
+      "stable_window_s": 1.25,
+      "max_stable_window_s": 1.25,
+      "peak_summed_pad_normal_force_N": 40.05539941870841,
+      "contact_partners": [
+        "finger_pad_1",
+        "finger_pad_2",
+        "table"
+      ],
+      "max_ik_target_error_m": 8.797943913186961e-06,
+      "trajectory": "trajectory-1.csv.gz",
+      "success": true
+    },
+    {
+      "shift_xy_m": [
+        -0.009,
+        0.004
+      ],
+      "initial_xy_m": [
+        0.361,
+        -0.216
+      ],
+      "target_xy_m": [
+        0.37,
+        -0.09
+      ],
+      "final_center_xy_error_m": 0.0011119313796247247,
+      "final_xyz_m": [
+        0.3711048481041219,
+        -0.09012530786013787,
+        0.9689427134755019
+      ],
+      "max_lift_m": 0.07718859416352364,
+      "bilateral_contact_during_lift": true,
+      "final_on_target": true,
+      "final_support": true,
+      "final_min_pad_object_gap_m": 0.09666777665819293,
+      "clear_after_withdraw": true,
+      "stable_window_s": 1.25,
+      "max_stable_window_s": 1.25,
+      "peak_summed_pad_normal_force_N": 40.05544124058147,
+      "contact_partners": [
+        "finger_pad_1",
+        "finger_pad_2",
+        "table"
+      ],
+      "max_ik_target_error_m": 3.896302437488753e-06,
+      "trajectory": "trajectory-2.csv.gz",
+      "success": true
+    },
+    {
+      "shift_xy_m": [
+        0.005,
+        0.009
+      ],
+      "initial_xy_m": [
+        0.375,
+        -0.211
+      ],
+      "target_xy_m": [
+        0.37,
+        -0.09
+      ],
+      "final_center_xy_error_m": 0.00113578790919841,
+      "final_xyz_m": [
+        0.3710887755866411,
+        -0.0896766087561241,
+        0.9689429841717977
+      ],
+      "max_lift_m": 0.07713617336640455,
+      "bilateral_contact_during_lift": true,
+      "final_on_target": true,
+      "final_support": true,
+      "final_min_pad_object_gap_m": 0.09657722278913308,
+      "clear_after_withdraw": true,
+      "stable_window_s": 1.25,
+      "max_stable_window_s": 1.25,
+      "peak_summed_pad_normal_force_N": 40.05541032866403,
+      "contact_partners": [
+        "finger_pad_1",
+        "finger_pad_2",
+        "table"
+      ],
+      "max_ik_target_error_m": 2.7220168096775835e-05,
+      "trajectory": "trajectory-3.csv.gz",
+      "success": true
+    }
+  ],
+  "limitations": [
+    "Official G1-D/Dex1 visual meshes and seven arm joints. Fixed base and torso; no arm, palm or self-collision. Two rectangular fingertip proxies on original slides contact a free rigid object.",
+    "Joint-space position servos use Cartesian IK targets, original force limits and gravity compensation. Rolled-out objects receive gravity and solver contact only. One Coulomb sliding coefficient of 1.5 approximates task materials.",
+    "Tabletop reduced to the official mesh bounding box, translated and rotated into a right-arm fixture. Official bench visuals include legs and tabletop. Warehouse and unrelated props omitted. This replay uses MuJoCo."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "steps": 4920,
+  "max_force_difference_N": 0.0,
+  "contact_state_mismatches": 0,
+  "max_clearance_difference_m": 0.0,
+  "observation_images_equal": true,
+  "frames_equal": true,
+  "frames": 148,
+  "scores_equal": true,
+  "max_ink_point_difference_m": 0.0,
+  "score": {
+    "passed": true,
+    "lateral_transfer_ink_samples": 0,
+    "max_measured_normal_force_N": 5.312635181083181,
+    "physics_samples": 4920,
+    "expected_strokes": 2,
+    "issued_strokes": 2,
+    "measured_contact_segments": 2,
+    "per_stroke_symmetric_hausdorff_upper_m": [
+      0.000604553092624221,
+      0.0005685615566436591
+    ],
+    "tolerance_m": 0.001,
+    "total_simulated_time_s": 9.84,
+    "reference_file": "demo/g1d-x/strokes.json",
+    "all_parked_without_contact": true
+  },
+  "test": "Fixed seed 42 two-stroke parity check; earlier nib-contact classroom sensor adapter vs native MuJoCo touch sensor",
+  "old_sha256": "4696ad61c4a253d1239f818e3b164473c0a7f64e1c634c31cc26346bce60235e",
+  "new_sha256": "f145528a7609445192acf5c7f4ac3cf9acad7c64d2ca416d0bb62e0746cab105",
+  "old_signal": "Single scalar from positive solver contact normal force of nib and paper, the only collision pair in this scene.",
+  "new_signal": "Native MuJoCo touch sensor at the wrist-mounted nib site. Robot control reads only its scalar sensordata.",
+  "old_sha256_scope": "Exact copy executed by the parity comparison, with ROOT expanded to the repository path for import from its temporary directory.",
+  "old_repository_source_sha256": "e8fff370e887b4c5feced0a9ac31a78cace3a54a643a2ad1c92bf775efef9c92",
+  "new_sha256_scope": "Repository adapter as imported by the parity comparison."
+}
