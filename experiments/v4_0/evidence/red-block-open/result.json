@@ -1,0 +1,41 @@
+{
+  "version": "v4.0",
+  "task": "pick_red_block_from_table",
+  "mode": "mujoco_fixed_action_baseline",
+  "variant": "open_gripper_control",
+  "robot_source": {
+    "urdf": "xense-description/assets/assemblies/forward-04-flexiv-rizon4r/urdf/forward-04-flexiv-rizon4r-taccap.urdf",
+    "sha256": "d91165861b422e248c1d80c69370b7a90b81fa1c1375aad0341ea13d7cbe008f",
+    "repository_commit": "3efdf366771543169134ee777d5e0a26852df0bd"
+  },
+  "client_source": {
+    "path": "lerobot-xense/src/lerobot/robots/bi_flexiv_rizon4_rt/bi_flexiv_rizon4_rt.py",
+    "sha256": "ac2fcee8768fda84888318827d4254c8f4900e6c7f1e1368010bb3c073362dc7",
+    "methods": [
+      "get_observation",
+      "send_action",
+      "_send_arm_action",
+      "_send_gripper_action"
+    ]
+  },
+  "simulator": "mujoco",
+  "executor": "simulated_rt_and_grippers",
+  "score": {
+    "passed": false,
+    "peak_lift_m": -0.002226313055370688,
+    "minimum_final_1s_lift_m": -0.0022859260633655287,
+    "final_hold_span_s": 1.0,
+    "final_1s_bilateral_contact": false,
+    "final_1s_no_table_contact": false,
+    "left_arm_max_joint_drift_rad": 5.773159728050814e-15,
+    "final_block_xyz_m": [
+      1.0247541592823097,
+      -0.28488159841699445,
+      0.7747140739366345
+    ]
+  },
+  "simulated_seconds": 10.29999999999973,
+  "frames": 200,
+  "client_action_count": 200,
+  "video_note": "Both videos are identical: this fixed-action baseline has no model wait."
+}

@@ -1,0 +1,14 @@
+{
+  "version": "v4.2",
+  "seed": 17,
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "low",
+  "max_decisions": 12,
+  "max_seconds": 420,
+  "adapter": "forward04-skill",
+  "adapter_sha256": "bd6d55b909720369cd8bfce5452b39bd576cfbcf746fc934eb8e1c949b1e2f28",
+  "usage_source": "Robot policy CLI turn.completed usage only",
+  "skill-repository": "xense-robot-skills",
+  "skill-commit": "157bfc21dffe27e2e45b1f39b676c7028977000b",
+  "skill-entry": "forward04-pick/decide + dispatch"
+}

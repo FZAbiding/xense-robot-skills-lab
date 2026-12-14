@@ -1,0 +1,153 @@
+{
+  "version": "v4.1",
+  "evidence_commit": "04c1628a3f32d9bd7b4736e05aa7a2b11d2890e6",
+  "config": "taccap_30mm.json",
+  "groups": [
+    {
+      "label": "中心摆位",
+      "trials": [
+        {
+          "id": "forward04-v4-1-center",
+          "evidence": "center"
+        }
+      ]
+    },
+    {
+      "label": "冻结摆位",
+      "trials": [
+        {
+          "id": "forward04-v4-1-holdout-01",
+          "evidence": "holdout-01"
+        },
+        {
+          "id": "forward04-v4-1-holdout-02",
+          "evidence": "holdout-02"
+        },
+        {
+          "id": "forward04-v4-1-holdout-03",
+          "evidence": "holdout-03"
+        },
+        {
+          "id": "forward04-v4-1-holdout-04",
+          "evidence": "holdout-04"
+        },
+        {
+          "id": "forward04-v4-1-holdout-05",
+          "evidence": "holdout-05"
+        },
+        {
+          "id": "forward04-v4-1-holdout-06",
+          "evidence": "holdout-06"
+        },
+        {
+          "id": "forward04-v4-1-holdout-07",
+          "evidence": "holdout-07"
+        },
+        {
+          "id": "forward04-v4-1-holdout-08",
+          "evidence": "holdout-08"
+        },
+        {
+          "id": "forward04-v4-1-holdout-09",
+          "evidence": "holdout-09"
+        },
+        {
+          "id": "forward04-v4-1-holdout-10",
+          "evidence": "holdout-10"
+        },
+        {
+          "id": "forward04-v4-1-holdout-11",
+          "evidence": "holdout-11"
+        },
+        {
+          "id": "forward04-v4-1-holdout-12",
+          "evidence": "holdout-12"
+        }
+      ]
+    },
+    {
+      "label": "同摆位 · TCP 抬高 18 mm",
+      "trials": [
+        {
+          "id": "forward04-v4-1-height-plus18-case-01",
+          "evidence": "height-plus18/case-01"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-02",
+          "evidence": "height-plus18/case-02"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-03",
+          "evidence": "height-plus18/case-03"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-04",
+          "evidence": "height-plus18/case-04"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-05",
+          "evidence": "height-plus18/case-05"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-06",
+          "evidence": "height-plus18/case-06"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-07",
+          "evidence": "height-plus18/case-07"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-08",
+          "evidence": "height-plus18/case-08"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-09",
+          "evidence": "height-plus18/case-09"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-10",
+          "evidence": "height-plus18/case-10"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-11",
+          "evidence": "height-plus18/case-11"
+        },
+        {
+          "id": "forward04-v4-1-height-plus18-case-12",
+          "evidence": "height-plus18/case-12"
+        }
+      ]
+    },
+    {
+      "label": "张开夹爪对照",
+      "trials": [
+        {
+          "id": "forward04-v4-1-open-control",
+          "evidence": "open-control"
+        }
+      ]
+    },
+    {
+      "label": "中心点摩擦试验",
+      "trials": [
+        {
+          "id": "forward04-v4-1-friction-1",
+          "evidence": "friction-1"
+        },
+        {
+          "id": "forward04-v4-1-friction-0p5",
+          "evidence": "friction-0p5"
+        },
+        {
+          "id": "forward04-v4-1-friction-0p2",
+          "evidence": "friction-0p2"
+        }
+      ]
+    }
+  ],
+  "model_trials": [
+    "forward04-astra-center-01",
+    "forward04-astra-17-01",
+    "forward04-astra-42-01"
+  ]
+}

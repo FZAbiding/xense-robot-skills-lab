@@ -4,11 +4,12 @@ import json
 from pathlib import Path
 from urllib.parse import quote
 
-from layout import ROOT as LAB, CATALOG, page
+from layout import ROOT as LAB, CATALOG, experiment_title, page
+from inference_metrics import USAGE_NOTE, inference_metrics, number, token_total
+from simulation_reports import FIXED_MODES, build_reports
 
 ROOT = LAB / "dist/demo/closed-loop"
 LEGACY_POLICY = json.loads((ROOT / "evidence/legacy-inference.json").read_text())
-USAGE_NOTE = "总 token 为输入加输出。缓存命中已计入输入，推理 token 已计入输出。统计仅取 demo 推理请求返回的 usage；聊天、开发和仿真计算不计入。"
 
 VERSIONS = {row["version"]: (row["title"], row.get("baseline")) for row in CATALOG}
 WRITING = {"v1.0", "v1.1", "v1.2", "v2.2"}
@@ -40,15 +41,6 @@ def effort(folder, result):
     if folder.name in LEGACY_POLICY["runs"]:
         return LEGACY_POLICY["reasoning_effort"]
     return "未记录"
-
-
-def token_total(usage):
-    if "input_tokens" in usage and "output_tokens" in usage:
-        return usage["input_tokens"] + usage["output_tokens"]
-
-
-def number(value):
-    return f"{value:,}" if value is not None else "未记录"
 
 
 def task_usage_table(groups):
@@ -84,6 +76,7 @@ def local_link(path, label):
 
 def evidence_links(folder):
     files = [("steps.json", "逐步记录"), ("result.json", "评分 JSON"), ("timing-audit.json", "视频计时核对"),
+             ("client-actions.json", "20 维观测和客户端动作"), ("trajectory.json", "独立评分的物理轨迹"),
              ("terminal.png", "终态观测"), ("reference.png", "书写参考图"), ("setup.json", "本试次场景及控制参数"),
              ("contact-ink.json", "接触墨迹坐标与颜色"), ("annotation-ink-overlay.png", "标注与实测墨迹"),
              ("policy-run.json", "策略配置与场景代码摘要"), ("withdrawal-check.json", "夹爪撤离复核"), ("plate-inspection.json", "终态各层支撑力复核"), ("environment.py", "归档的场景实现")]
@@ -102,6 +95,14 @@ def verdict_details(score):
         ("continuous_stable_s","连续稳定"," s","1")]:
         if isinstance(score.get(key), (float, int)):
             parts.append(f"{name} {score[key] * float(factor):g}{unit}")
+    if "minimum_last_1s_lift_m" in score:
+        parts.extend([f"最大抬升 {score['peak_lift_m'] * 1000:.1f} mm",
+                      f"最后 1 秒最低抬升 {score['minimum_last_1s_lift_m'] * 1000:.1f} mm"])
+        for key, label in [("last_1s_both_gel_contacts", "两侧指尖持续接触"), ("last_1s_no_table_contact", "持续离桌")]:
+            parts.append(label + ("通过" if score[key] else "未通过"))
+    if score.get("holding-arms"):
+        arms = {"left": "左臂", "right": "右臂"}
+        parts.append("末秒持物：" + "、".join(arms[a] for a in score["holding-arms"]))
     offsets = score.get("adjacent_xy_offsets_m")
     if offsets:
         parts.append("相邻两层水平偏差 " + "、".join(f"{1000 * x:.1f}" for x in offsets) + " mm")
@@ -143,21 +144,41 @@ def verdict_details(score):
     return " · ".join(parts)
 
 
+def replay_player(fast, timed, poster, note):
+    return f"""
+<section class="box"><div class="switch" aria-label="切换回放">
+<button type="button" data-file="fast.webm" aria-pressed="true">不含推理等待 · {fast:.1f} 秒</button>
+<button type="button" data-file="timed.webm" aria-pressed="false">保留真实等待 · {timed:.1f} 秒</button>
+</div><video id="player" controls playsinline preload="metadata" poster="{esc(poster)}" src="fast.webm"></video>
+<p class="muted">{esc(note)}</p>
+<div class="links"><a href="fast.webm">直接打开快速版</a><a href="timed.webm">直接打开真实等待版</a></div></section>
+<script>const player=document.querySelector('#player'); for(const b of document.querySelectorAll('[data-file]')) b.onclick=()=>{{if(b.getAttribute('aria-pressed')==='true')return;player.pause();player.src=b.dataset.file;for(const x of document.querySelectorAll('[data-file]')) x.setAttribute('aria-pressed',String(x===b));player.load();}};</script>"""
+
+
 def run_page(folder, result, audit):
     version = result["version"]
     task, baseline = VERSIONS[version]
-    media = f"""
-<section class="box"><div class="switch" aria-label="切换回放">
-<button type="button" data-file="fast.webm" aria-pressed="true">不含推理等待 · {audit['fast_seconds']:.1f} 秒</button>
-<button type="button" data-file="timed.webm" aria-pressed="false">保留真实等待 · {audit['timed_seconds']:.1f} 秒</button>
-</div><video id="player" controls playsinline preload="metadata" poster="obs-00.png" src="fast.webm"></video>
-<p class="muted">两段视频采用相同的动作画面和播放速度。真实等待版在每次决策时保留当时的观测，并显示从提交观测到收到动作的实测时间。</p>
-<div class="links"><a href="fast.webm">直接打开快速版</a><a href="timed.webm">直接打开真实等待版</a></div></section>
-<script>const player=document.querySelector('#player'); for(const b of document.querySelectorAll('[data-file]')) b.onclick=()=>{{if(b.getAttribute('aria-pressed')==='true')return;player.pause();player.src=b.dataset.file;for(const x of document.querySelectorAll('[data-file]')) x.setAttribute('aria-pressed',String(x===b));player.load();}};</script>"""
+    title = experiment_title(version, task)
+    media = replay_player(audit["fast_seconds"], audit["timed_seconds"], "obs-00.png",
+                          "两段视频采用相同的动作画面和播放速度。真实等待版在每次决策时保留当时的观测，并显示从提交观测到收到动作的实测时间。")
     modality = ("模型读取纸面俯视图、目标参考图、关节角和笔尖接触反馈，每轮提交一笔归一化坐标或完成动作。"
                 if version in WRITING else "模型读取俯视图、透视图及夹爪编码器反馈，每轮提交一个像素位置和高度目标，或开合夹爪、等待、完成。")
     if version in {"v2.4", "v2.5", "v2.6"}:
         modality = "Astra 读取相机图像与机器人自身反馈，选择下一项动作及其参数。逐轮输入文本包含相机标定和可调用的控制器指令。"
+    if version == "v4.2":
+        provenance = read(folder / "policy-run.json")
+        modality = (f'Astra 读取固定相机 RGB 和两臂自身反馈，通过 '
+                    f'xense-robot-skills@{provenance["skill-commit"][:12]} 的技能入口选择机械臂、指尖三维位置、工具姿态和开度。'
+                    '下方记录保留每轮动作原文和输入图文。控制器只跟踪当轮目标。'
+                    '独立评分要求末秒同一机械臂两指腹持续接触、方块持续离桌且抬升至少 50 mm。'
+                    '<a href="../../../implementation.html#inputs">查看实现结果声明与真值核验</a>。')
+    if version == "v4.1":
+        modality = ("Astra 观察俯视与侧视 RGB、右 TCP 和夹爪开度，在俯视图上选取落点，再逐轮决定闭爪、抬升及结束。"
+                    "OpenPI 和 BiFlexivRizon4RT 的动作方法向双臂提交 20 维目标。"
+                    "使用真机客户端锁定的 C++ CartesianMotionForceControl，以 1 kHz 仿真时钟执行。"
+                    "RDK 接口、关节伺服、夹爪和接触由仿真提供，左臂保持初始姿态。"
+                    "通过须抬升至少 50 mm，最后一秒持续达标、两侧指腹接触且离桌，并由模型提交完成。"
+                    "真机 TCP、相机标定、夹持力和控制时延待测。")
     if version.startswith("v3."):
         modality = ("Astra 根据相机和腕部反馈读盘、选着、抓放并复核。逐轮提示和原始动作见下表。"
                     if version != "v3.5" else "Astra 对照参考图，依据相机与接触反馈决定用色、笔画和撤笔。")
@@ -182,17 +203,15 @@ def run_page(folder, result, audit):
                       '<a href="../../bridge-assets/rubric.json">查阅评分规则</a></figcaption></figure>')
     missing = result.get("missing_usage_receipts", 0)
     receipt_note = f"另有 {missing} 次请求没有返回用量回执，此处仅合计已知用量。" if missing else ""
+    metrics = inference_metrics(result["model"], effort(folder, result), usage, result["calls"],
+                                audit["measured_wait_seconds"], receipt_note)
     body = f"""<nav class="navtop"><a href="../../index.html#{anchor(version)}">← 全部闭环试次</a>
-{baseline_link}</nav><h1>{version} · {task}</h1>
+{baseline_link}</nav><h1>{esc(title)}</h1>
 <p>{status(result)} · {esc(stop)} · {esc(folder.name)} · 种子 {esc(result.get("seed","—"))}</p>
-<div class="metrics"><div><small>决策模型</small><strong>{esc(result['model'])}</strong></div>
-<div><small>推理强度（请求设置）</small><strong>{esc(effort(folder, result))}</strong></div>
-<div><small>本次总 token</small><strong>{number(token_total(usage))}</strong></div>
-<div><small>实际决策</small><strong>{result['calls']} 次</strong></div><div><small>实测决策等待</small><strong>{audit['measured_wait_seconds']:.2f} 秒</strong></div></div>
-<p>输入 {number(usage.get("input_tokens"))}（其中缓存命中 {number(usage.get("cached_input_tokens"))}） · 输出 {number(usage.get("output_tokens"))}（其中推理 {number(usage.get("reasoning_output_tokens"))}）。{USAGE_NOTE}{receipt_note}</p>
+{metrics}
 {media}<h2>任务评分</h2><p>{esc(verdict_details(result["score"]))}</p><p>{modality} 动作在本地 MuJoCo 仿真中执行。</p>
 {plate_view}{evidence_links(folder)}<h2>逐步观测与动作</h2><div class="scroll"><table><thead><tr><th>轮次</th><th>模型输入</th><th>模型输出动作</th><th>实测等待</th><th>本轮 token</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>"""
-    write(folder / "index.html", page(version+" "+task+" · "+folder.name, body, f"demo/closed-loop/runs/{folder.name}/index.html"))
+    write(folder / "index.html", page(title+" · "+folder.name, body, f"demo/closed-loop/runs/{folder.name}/index.html"))
 
 
 def build():
@@ -203,41 +222,56 @@ def build():
         if not timing.exists():
             continue
         r, a = read(p), read(timing)
+        if r.get("mode") in FIXED_MODES:
+            continue
         run_page(folder, r, a)
         groups[r["version"]].append((folder,r,a))
+    simulation_cards, simulation_count = build_reports(CATALOG, ROOT, replay_player)
     sections = []
     for v, (title, baseline) in VERSIONS.items():
         cards = []
         for folder, r, a in groups[v]:
             run_url = "runs/" + quote(folder.name) + "/"
             cards.append(f'<a class="card" href="{run_url}index.html"><img src="{run_url}terminal.png" alt="" loading="lazy">'
-                         f'<div><h3>{esc(folder.name)} · {status(r)}</h3><small>{esc(r["model"])} · 强度 {esc(effort(folder, r))} · {r["calls"]} 次决策</small>'
-                         f'<small>{number(token_total(r.get("usage") or {}))} token</small>'
+                         f'<div><h3>{esc(folder.name)} · {status(r)}</h3><small>决策模型 <strong>{esc(r["model"])}</strong></small>'
+                         f'<small>推理强度 {esc(effort(folder, r))} · {r["calls"]} 次决策</small>'
+                         f'<small>本次总 token {number(token_total(r.get("usage") or {}))}</small>'
                          f'<small>实测等待 {a["measured_wait_seconds"]:.2f} 秒 · 两种回放 →</small></div></a>')
         entries = '<div class="cards">'+''.join(cards)+'</div>' if cards else '<p class="muted">尚无已归档的双回放试次。</p>'
+        diagnostics = simulation_cards.get(v, [])
+        if diagnostics:
+            entries += (f'<details><summary>历史固定策略对照（{len(diagnostics)} 个）</summary>'
+                        '<div class="cards">' + ''.join(diagnostics) + '</div></details>')
         baseline_link = local_link("../" + baseline, "同版本基线实验") if baseline else ""
-        sections.append(f'<section class="section" id="{anchor(v)}"><div class="head"><h2>{v} · {title}</h2>'
+        sections.append(f'<section class="section" id="{anchor(v)}"><div class="head"><h2>{esc(experiment_title(v, title))}</h2>'
                         f'{baseline_link}</div>{entries}</section>')
     nav_entries = []
     for row in CATALOG:
         trials = groups[row["version"]]
         # The most recently started completed trial is also shown when it failed.
-        latest = max(trials, key=lambda item: (item[0] / "obs-00.png").stat().st_mtime) if trials else None
+        def startTime(item):
+            folder = item[0]
+            if "model_archive" in row:
+                # Git export rewrites mtimes. Prefer the recorded decision timestamp.
+                first = next(iter(read(folder / "steps.json")), {})
+                return first.get("request_utc", ""), folder.name
+            return (folder / "obs-00.png").stat().st_mtime, folder.name
+        latest = max(trials, key=startTime) if trials else None
         live = ("closed-loop/runs/" + quote(latest[0].name) + "/index.html" if latest
                 else "closed-loop/index.html#" + anchor(row["version"]))
-        nav_entries.append(dict(**row, live=live))
+        nav_entries.append(dict(**row, live=live, display_title=experiment_title(row["version"], row["title"])))
     nav_template = (LAB / "web/version-links.src.js").read_text()
     usage_table = task_usage_table(groups)
     (ROOT.parent / "versions.js").write_text(nav_template.replace(
         "__VERSION_CATALOG__", json.dumps(nav_entries, ensure_ascii=False, indent=2)).replace(
         "__TASK_USAGE_TABLE__", json.dumps(usage_table, ensure_ascii=False)))
     count = sum(len(entries) for entries in groups.values())
-    body = f"""<h1>Astra 视觉闭环实验</h1>
-<p>已归档 {count} 个试次。每轮由 Astra 读取当前仿真观测并提交一个动作，执行后再观测。打开试次即可切换<strong>不含推理等待</strong>和<strong>保留真实等待</strong>两种回放。</p>
-<p class="muted">基线入口保留各版本原有的规划或控制实验。闭环试次单独记录模型输入、输出、实测决策等待和任务评分；只有评分达标且模型提交完成才计为通过。</p>
+    body = f"""<h1>机器人技能试次</h1>
+<p>已归档 {count} 个 Astra 闭环试次和 {simulation_count} 个固定策略仿真试次。Astra 闭环每轮由 Astra 读取当前仿真观测并提交一个动作，执行后再观测。打开试次即可切换<strong>不含推理等待</strong>和<strong>保留真实等待</strong>两种回放。</p>
+<p class="muted">基线入口保留各版本原有的规划或控制实验。固定策略按物理评分判定。Astra 闭环试次单独记录模型输入、输出、实测决策等待和任务评分；只有评分达标且模型提交完成才计为通过。</p>
 <details id="usage"><summary>各任务模型、推理强度和 token 用量</summary>{usage_table}</details>{''.join(sections)}"""
     write(ROOT / "index.html", page("Astra 视觉闭环实验", body, "demo/closed-loop/index.html"))
-    print(f"Published {count} completed recordings across {len(groups)} versions")
+    print(f"Rendered {count} model trials and {simulation_count} fixed-policy trials across {len(groups)} versions")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,50 @@
+{
+  "dataset": "pack_6_cosmetic_bottles_into_carton",
+  "robot_type": "bi_flexiv_rizon4_rt",
+  "rows_checked": 20790,
+  "episode_count_in_local_files": 8,
+  "fields": [
+    "left_tcp.x",
+    "left_tcp.y",
+    "left_tcp.z",
+    "left_tcp.r1",
+    "left_tcp.r2",
+    "left_tcp.r3",
+    "left_tcp.r4",
+    "left_tcp.r5",
+    "left_tcp.r6",
+    "right_tcp.x",
+    "right_tcp.y",
+    "right_tcp.z",
+    "right_tcp.r1",
+    "right_tcp.r2",
+    "right_tcp.r3",
+    "right_tcp.r4",
+    "right_tcp.r5",
+    "right_tcp.r6",
+    "left_gripper.pos",
+    "right_gripper.pos"
+  ],
+  "validated_shape": [
+    20
+  ],
+  "dtype": "float32",
+  "columns": {
+    "observation.state": {
+      "max_rotation_norm_error": 1.4706515261142528e-07,
+      "max_abs_rotation_dot": 1.78095259428801e-07,
+      "gripper_min": 0.0,
+      "gripper_max": 1.0
+    },
+    "action": {
+      "max_rotation_norm_error": 1.10437274614128e-06,
+      "max_abs_rotation_dot": 1.2133520002066689e-06,
+      "gripper_min": 0.0,
+      "gripper_max": 1.0
+    }
+  },
+  "metadata_sha256": "a27fa0b48ba0f106e32ce344e47a4183c6fdc1a2a9ab26cb73f9b6ae5244e693",
+  "parquet_sha256": {
+    "data/chunk-000/file-000.parquet": "0be41a0b5cb03681bc8456bbcbafecf28c4bf04bd12db220e1668a17c8797a0a"
+  }
+}

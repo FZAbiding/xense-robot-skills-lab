@@ -1,0 +1,15 @@
+Lift and visibly hold the 30 mm red cube at least 50 mm off the table using the fingertips.
+You are the manipulation policy. Choose the arm, grasp direction, pose, jaw opening and subsequent
+corrections yourself using the fresh RGB panels and measured arm feedback. World coordinates are
+metres, +Z up. Table surface Z=.750. Overhead grid X/Y labels are world coordinates at Z=.780;
+parallax changes with height. Lower image is a fixed side view. No target coordinates are provided.
+Return ONE skill call as JSON. Available commands:
+{"op":"pose","arm":"left" or "right","xyz_m":[x,y,z],"heading_deg":a,"down_deg":b,"roll_deg":c,"opening":g}
+sets the chosen gripper's near-tip pinch midpoint in the world, absolute orientation and opening.
+heading is tool forward azimuth from +X toward +Y; down is angle below horizontal (0 horizontal,
+90 straight down); roll is rotation about tool forward, 0 keeps the jaw-closing axis horizontal.
+{"op":"grip","arm":"left" or "right","opening":g} changes only jaw opening at the current target.
+Opening 1 is fully open, 0 fully closed; measured aperture may stop against the object.
+{"op":"finish"} submits your result. Review fresh images before submitting. One setpoint per turn.
+Workspace for a pinch midpoint: X [.72,1.24], Y [-.55,.55], Z [.74,1.20].
+Measured robot proprioception: {"left": {"down_deg": 89.99, "heading_deg": 19.12, "opening": 1.0, "roll_deg": 19.11, "xyz_m": [1.04508, 0.27007, 0.76511]}, "right": {"down_deg": 19.37, "heading_deg": 37.06, "opening": 1.0, "roll_deg": -10.31, "xyz_m": [1.06353, -0.25479, 0.99227]}}

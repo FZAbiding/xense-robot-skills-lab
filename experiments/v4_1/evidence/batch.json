@@ -1,0 +1,329 @@
+{
+  "version": "v4.1",
+  "mode": "mujoco_vision_fixed_policy",
+  "trials": [
+    {
+      "id": "holdout-01",
+      "source_run": "v4-1-taccap-30mm-20261205T070612140282Z",
+      "scenario_xy_m": [
+        1.0594,
+        -0.2633
+      ],
+      "detected_xy_m": [
+        1.0503082834062065,
+        -0.25439997175218637
+      ],
+      "red_area_px": 55,
+      "passed": true,
+      "peak_lift_m": 0.13914305244921044,
+      "minimum_last_1s_lift_m": 0.1303009564881792,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-02",
+      "source_run": "v4-1-taccap-30mm-20261205T070615454364Z",
+      "scenario_xy_m": [
+        1.0215,
+        -0.2467
+      ],
+      "detected_xy_m": [
+        1.0215720739724048,
+        -0.24679332807853296
+      ],
+      "red_area_px": 306,
+      "passed": true,
+      "peak_lift_m": 0.13810729803663235,
+      "minimum_last_1s_lift_m": 0.12923902490816175,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-03",
+      "source_run": "v4-1-taccap-30mm-20261205T070618696441Z",
+      "scenario_xy_m": [
+        1.013,
+        -0.2885
+      ],
+      "detected_xy_m": [
+        1.011489542357915,
+        -0.28739855319658436
+      ],
+      "red_area_px": 255,
+      "passed": true,
+      "peak_lift_m": 0.1382381980351194,
+      "minimum_last_1s_lift_m": 0.12961013973321234,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-04",
+      "source_run": "v4-1-taccap-30mm-20261205T070621987835Z",
+      "scenario_xy_m": [
+        1.0202,
+        -0.2498
+      ],
+      "detected_xy_m": [
+        1.0198817087115928,
+        -0.24932887596975079
+      ],
+      "red_area_px": 289,
+      "passed": true,
+      "peak_lift_m": 0.13814681339251278,
+      "minimum_last_1s_lift_m": 0.12930183103696846,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-05",
+      "source_run": "v4-1-taccap-30mm-20261205T070625265904Z",
+      "scenario_xy_m": [
+        1.0408,
+        -0.2641
+      ],
+      "detected_xy_m": [
+        1.0373319968518149,
+        -0.26130439901152247
+      ],
+      "red_area_px": 201,
+      "passed": true,
+      "peak_lift_m": 0.13857297875793162,
+      "minimum_last_1s_lift_m": 0.12979261854910773,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-06",
+      "source_run": "v4-1-taccap-30mm-20261205T070628559171Z",
+      "scenario_xy_m": [
+        1.0348,
+        -0.2504
+      ],
+      "detected_xy_m": [
+        1.0347637758388757,
+        -0.2503739328708608
+      ],
+      "red_area_px": 296,
+      "passed": true,
+      "peak_lift_m": 0.13813639725458438,
+      "minimum_last_1s_lift_m": 0.12920530712277023,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-07",
+      "source_run": "v4-1-taccap-30mm-20261205T070631806243Z",
+      "scenario_xy_m": [
+        1.0646,
+        -0.257
+      ],
+      "detected_xy_m": [
+        1.0672529145661025,
+        -0.25323208302653455
+      ],
+      "red_area_px": 165,
+      "passed": true,
+      "peak_lift_m": 0.1423249083277257,
+      "minimum_last_1s_lift_m": 0.13332777162731957,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-08",
+      "source_run": "v4-1-taccap-30mm-20261205T070635099785Z",
+      "scenario_xy_m": [
+        1.0608,
+        -0.2752
+      ],
+      "detected_xy_m": [
+        1.071834983173413,
+        -0.27818728048264735
+      ],
+      "red_area_px": 83,
+      "passed": true,
+      "peak_lift_m": 0.13865265255150272,
+      "minimum_last_1s_lift_m": 0.12950872856926998,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-09",
+      "source_run": "v4-1-taccap-30mm-20261205T070638396952Z",
+      "scenario_xy_m": [
+        1.0645,
+        -0.256
+      ],
+      "detected_xy_m": [
+        1.0669674177690505,
+        -0.2525501380705432
+      ],
+      "red_area_px": 159,
+      "passed": true,
+      "peak_lift_m": 0.1426821612784619,
+      "minimum_last_1s_lift_m": 0.13385507192713297,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-10",
+      "source_run": "v4-1-taccap-30mm-20261205T070641691255Z",
+      "scenario_xy_m": [
+        1.0157,
+        -0.2526
+      ],
+      "detected_xy_m": [
+        1.0156557955595633,
+        -0.25270960649137447
+      ],
+      "red_area_px": 306,
+      "passed": true,
+      "peak_lift_m": 0.13807718478278241,
+      "minimum_last_1s_lift_m": 0.12930270036469738,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-11",
+      "source_run": "v4-1-taccap-30mm-20261205T070644922653Z",
+      "scenario_xy_m": [
+        1.0102,
+        -0.2482
+      ],
+      "detected_xy_m": [
+        1.0097395171467216,
+        -0.24848369333934484
+      ],
+      "red_area_px": 306,
+      "passed": true,
+      "peak_lift_m": 0.13807783408050867,
+      "minimum_last_1s_lift_m": 0.12933668989714242,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "holdout-12",
+      "source_run": "v4-1-taccap-30mm-20261205T070648179280Z",
+      "scenario_xy_m": [
+        1.0313,
+        -0.2931
+      ],
+      "detected_xy_m": [
+        1.0214685822217429,
+        -0.28662040345827383
+      ],
+      "red_area_px": 49,
+      "passed": true,
+      "peak_lift_m": 0.13989493580183443,
+      "minimum_last_1s_lift_m": 0.1312024540269654,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "center",
+      "source_run": "v4-1-taccap-30mm-20261205T070745845258Z",
+      "scenario_xy_m": [
+        1.04,
+        -0.27
+      ],
+      "detected_xy_m": [
+        1.0356584511458369,
+        -0.2651056184039948
+      ],
+      "red_area_px": 153,
+      "passed": true,
+      "peak_lift_m": 0.13870624418372013,
+      "minimum_last_1s_lift_m": 0.12998539812369536,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "grasp"
+    },
+    {
+      "id": "open-control",
+      "source_run": "v4-1-taccap-30mm-20261205T070658739255Z",
+      "scenario_xy_m": [
+        1.04,
+        -0.27
+      ],
+      "detected_xy_m": [
+        1.0356584511458369,
+        -0.2651056184039948
+      ],
+      "red_area_px": 153,
+      "passed": false,
+      "peak_lift_m": -3.409192261827343e-09,
+      "minimum_last_1s_lift_m": -3.4093765588494307e-09,
+      "gel_sliding_friction": 2.0,
+      "cube_sliding_friction": 1.4,
+      "variant": "open_gripper_control"
+    },
+    {
+      "id": "friction-1",
+      "source_run": "v4-1-taccap-30mm-20261205T070829371765Z",
+      "scenario_xy_m": [
+        1.04,
+        -0.27
+      ],
+      "detected_xy_m": [
+        1.0356584511458369,
+        -0.2651056184039948
+      ],
+      "red_area_px": 153,
+      "passed": true,
+      "peak_lift_m": 0.1385235051843089,
+      "minimum_last_1s_lift_m": 0.13075104769877233,
+      "gel_sliding_friction": 1.0,
+      "cube_sliding_friction": 1.0,
+      "variant": "grasp"
+    },
+    {
+      "id": "friction-0p5",
+      "source_run": "v4-1-taccap-30mm-20261205T070832671197Z",
+      "scenario_xy_m": [
+        1.04,
+        -0.27
+      ],
+      "detected_xy_m": [
+        1.0356584511458369,
+        -0.2651056184039948
+      ],
+      "red_area_px": 153,
+      "passed": true,
+      "peak_lift_m": 0.13370065898619377,
+      "minimum_last_1s_lift_m": 0.12509816385127848,
+      "gel_sliding_friction": 0.5,
+      "cube_sliding_friction": 0.5,
+      "variant": "grasp"
+    },
+    {
+      "id": "friction-0p2",
+      "source_run": "v4-1-taccap-30mm-20261205T070835934402Z",
+      "scenario_xy_m": [
+        1.04,
+        -0.27
+      ],
+      "detected_xy_m": [
+        1.0356584511458369,
+        -0.2651056184039948
+      ],
+      "red_area_px": 153,
+      "passed": false,
+      "peak_lift_m": 0.12620615281675018,
+      "minimum_last_1s_lift_m": -0.004636849494521589,
+      "gel_sliding_friction": 0.2,
+      "cube_sliding_friction": 0.2,
+      "variant": "grasp"
+    }
+  ]
+}

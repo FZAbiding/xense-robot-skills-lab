@@ -1,0 +1,56 @@
+{
+  "version": "v4.1",
+  "task": "pick_30mm_red_cube",
+  "mode": "mujoco_vision_fixed_policy",
+  "variant": "grasp",
+  "grasp_tcp_z_m": 0.768,
+  "gel_sliding_friction": 2.0,
+  "cube_sliding_friction": 1.4,
+  "initial_block_xy_for_scenario_only_m": [
+    1.0645,
+    -0.256
+  ],
+  "policy_input": {
+    "observation": "observation.png",
+    "detection": {
+      "pixel_uv": [
+        447.8553459119497,
+        388.9056603773585
+      ],
+      "red_area_px": 159,
+      "xy_m": [
+        1.0669674177690505,
+        -0.2525501380705432
+      ]
+    },
+    "camera_calibration": {
+      "status": "explicit_simulation_only",
+      "camera_x_m": 0.85,
+      "camera_y_m": 0.0,
+      "camera_z_m": 1.65,
+      "fovy_deg": 50.0,
+      "table_top_z_m": 0.75,
+      "cube_edge_m": 0.03,
+      "minimum_red_area_px": 30
+    }
+  },
+  "score": {
+    "passed": false,
+    "peak_lift_m": 0.0067651436661446684,
+    "minimum_last_1s_lift_m": -3.4093765588494307e-09,
+    "last_1s_bilateral_contact": false,
+    "last_1s_both_gel_contacts": false,
+    "last_1s_no_table_contact": false,
+    "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+    "final_block_xyz_m": [
+      1.0585742167864485,
+      -0.260151161104227,
+      0.7647140739366347
+    ]
+  },
+  "client_action_count": 320,
+  "model": null,
+  "inference_tokens": 0,
+  "hardware_calibration": "untested",
+  "real_robot_behavior": "untested"
+}

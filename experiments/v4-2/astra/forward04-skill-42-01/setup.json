@@ -1,0 +1,20 @@
+{
+  "skill-repository": "xense-robot-skills",
+  "skill-commit": "157bfc21dffe27e2e45b1f39b676c7028977000b",
+  "skill-entry": "forward04-pick/decide + dispatch",
+  "controller-commit": "baa532b5ffdc639fc66cbb4efae8919b328ca2e8",
+  "cube-initial-xy": [
+    1.0459582419422384,
+    0.2724448624099179
+  ],
+  "pinch-point-tcp-m": [
+    0.0,
+    0.0,
+    -0.02
+  ],
+  "mode": "mujoco-astra-cartesian",
+  "rt-streams-per-arm": [
+    10600,
+    10600
+  ]
+}

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from urllib.parse import quote
 
-from layout import ROOT, page
+from layout import ROOT, experiment_title, page
 
 HERE = ROOT / "dist/demo/v3"
 LOOP = HERE.parent / "closed-loop"
@@ -101,7 +101,8 @@ def publish():
         "source": "Only turn.completed usage receipts from demo robot-policy inference",
         "total": combined, "tasks": task_totals, "trials": rows,
     }, ensure_ascii=False, indent=2) + "\n")
-    document = """<h1>G1-D v3 执行记录</h1><p>策略模型 <strong>gpt-6.2-astra</strong>，推理强度 <strong>low</strong>。每个数值都来自 demo 中提交观测、请求动作的模型调用。
+    title = experiment_title("v3", "G1-D 技能执行记录")
+    document = f"<h1>{title}</h1>" + """<p>策略模型 <strong>gpt-6.2-astra</strong>，推理强度 <strong>low</strong>。每个数值都来自 demo 中提交观测、请求动作的模型调用。
 输入已含缓存命中，输出已含推理 token。无回执的请求单独标记。失败尝试计入用量，聊天、开发、自检和视频编码均排除。</p><p><a href="policy-usage.json">下载用量明细</a></p>
 <div class="scroll"><table><thead><tr><th>任务</th><th>已结束试次</th><th>通过试次</th><th>决策请求</th><th>已知总 token</th></tr></thead><tbody>""" + ''.join(summaries) + '</tbody>' + footer + '</table></div>' + ''.join(sections)
     if any(r["passed"] is None or not r["has_replays"] for r in rows):
@@ -120,7 +121,7 @@ if (location.protocol.startsWith("http")) {
   }, 10000);
 }
 </script>"""
-    write(HERE / "status.html", page("G1-D v3 执行记录", document, "demo/v3/status.html"))
+    write(HERE / "status.html", page(title, document, "demo/v3/status.html"))
 
 
 if __name__ == "__main__":

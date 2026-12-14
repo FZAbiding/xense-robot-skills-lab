@@ -1,0 +1,41 @@
+{
+  "result": "passed",
+  "schema_order": [
+    "left_tcp.x",
+    "left_tcp.y",
+    "left_tcp.z",
+    "left_tcp.r1",
+    "left_tcp.r2",
+    "left_tcp.r3",
+    "left_tcp.r4",
+    "left_tcp.r5",
+    "left_tcp.r6",
+    "right_tcp.x",
+    "right_tcp.y",
+    "right_tcp.z",
+    "right_tcp.r1",
+    "right_tcp.r2",
+    "right_tcp.r3",
+    "right_tcp.r4",
+    "right_tcp.r5",
+    "right_tcp.r6",
+    "left_gripper.pos",
+    "right_gripper.pos"
+  ],
+  "state_dimension": 20,
+  "action_dimension": 20,
+  "recorder_matches": true,
+  "main_labels_match": true,
+  "forward04_openpi_gripper_type": "serial",
+  "forward04_lerobot_gripper_type": "taccap_follower",
+  "taccap_recipe_has_both_grippers": true,
+  "missing_left_gripper": {
+    "advertised_dimension": 20,
+    "observed_dimension": 19,
+    "get_qpos_result": "KeyError: left_gripper.pos",
+    "nineteen_dim_action_result": "IndexError",
+    "conclusion": "existing 20D OpenPI example requires both grippers; use an explicit schema/version adapter for a one-gripper bench"
+  },
+  "dataset_episode_check": "see dataset_audit.json for recorded BiFlexiv carton episodes; forward-04 cube episodes pending",
+  "hardware_client_connection": "not attempted"
+}

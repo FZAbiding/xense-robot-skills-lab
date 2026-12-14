@@ -9,12 +9,12 @@
   const versions = __VERSION_CATALOG__;
   const demoRoot = new URL(".", document.currentScript.src);
   for (const list of document.querySelectorAll("[data-version-links]")) {
-    for (const { version, title, live, baseline } of versions) {
+    for (const { display_title, live, baseline } of versions) {
       const link = document.createElement("a");
       const path = list.dataset.versionLinks === "baseline" ? baseline : live;
       if (!path) continue;
       link.href = new URL(path, demoRoot).href;
-      link.textContent = version + " · " + title;
+      link.textContent = display_title;
       if (new URL(link.href).pathname === location.pathname) {
         link.setAttribute("aria-current", "page");
       }

@@ -65,3 +65,16 @@ footer { color: var(--work-dim); font-size: .9rem; margin-top: 20px; }
   .steps { grid-template-columns: 1fr; gap: 6px; }
   .steps .arrow { margin-left: 12px; transform: rotate(90deg); width: 1em; }
 }
+
+.statement {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center;background:#fff;border:1px solid var(--work-border);border-radius:10px;padding:18px;margin-bottom:22px}
+.statement h2 {font-size:1.3rem}
+.statement h2 a {color:var(--work-text);text-decoration:none}
+.statement h2 a:hover {text-decoration:underline}
+.statement p {line-height:1.7;margin:9px 0}
+.statement .captures {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.statement .grasp {display:block;font-size:14px;line-height:1.6;text-decoration:none;color:var(--work-dim)}
+.statement .grasp:hover {text-decoration:underline}
+.statement .grasp img {display:block;width:100%;height:auto;aspect-ratio:527/320;object-fit:cover;object-position:50% 96%;border-radius:5px;margin-bottom:6px}
+.statement .grasp strong {display:block;color:var(--work-accent)}
+@media(max-width:1100px){.statement{grid-template-columns:1fr;gap:14px}.statement .grasp img{max-height:210px}}
+@media(max-width:540px){.statement{padding:12px}.statement .grasp{font-size:13px}}

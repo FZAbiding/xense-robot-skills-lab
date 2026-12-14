@@ -12,7 +12,7 @@ import tarfile
 from urllib.parse import urlsplit
 
 from markdown_it import MarkdownIt
-from layout import ROOT, page
+from layout import ROOT, experiment_title, page
 
 DIST = ROOT / "dist"
 PIN = json.loads((ROOT / "manifests/dependencies.json").read_text())["unitree_robotskills"]
@@ -43,8 +43,13 @@ def prepare_trials(bundle):
                 raise ValueError(f"Invalid recording: {trial['run']}/{name}")
 
 
-def document(source, target):
+def document(source, target, *, output=None):
     text = source.read_text()
+    plan_titles = {"demo/v2/index.html": ("v2", "环境交互实验计划"),
+                   "demo/v3/index.html": ("v3", "G1-D 技能实验计划")}
+    if target in plan_titles:
+        _, newline, rest = text.partition("\n")
+        text = "# " + experiment_title(*plan_titles[target]) + newline + rest
     body = MarkdownIt().enable("table").render(text)
 
     def resolve(match):
@@ -61,12 +66,12 @@ def document(source, target):
         return f'href="{path}"'
 
     body = re.sub(r'href="([^"]+)"', resolve, body)
-    out = DIST / target
+    out = output or DIST / target
     out.parent.mkdir(exist_ok=True, parents=True)
     out.write_text(page(text.splitlines()[0].lstrip("# "), "<article>" + body + "</article>", target))
 
 
-def build(bundle, upstream):
+def build(bundle, upstream, *, publicOnly=False):
     if subprocess.check_output(["git", "-C", upstream, "rev-parse", "HEAD"], text=True).strip() != PIN["commit"]:
         raise ValueError("Incorrect Unitree dependency revision")
     if DIST.exists():
@@ -87,12 +92,26 @@ def build(bundle, upstream):
         shutil.copy2(ROOT / "web" / name, DIST / "web")
     shutil.copy2(ROOT / "LICENSE", DIST)
     prepare_trials(bundle)
+    from layout import CATALOG
+    from simulation_reports import checksum_archive
+    for entry in CATALOG:
+        if "model_archive" in entry:
+            evidence = ROOT / entry["model_archive"]
+            verified = checksum_archive(evidence)
+            files = {p.relative_to(evidence).as_posix() for p in evidence.glob("*/*") if p.is_file()}
+            if files != verified:
+                raise ValueError(f"Model evidence differs from manifest: {evidence}")
+            for folder in sorted({(evidence / name).parent for name in files}):
+                shutil.copytree(folder, DIST / "demo/closed-loop/runs" / folder.name)
     import gallery
     import status
     gallery.build()
     (DIST / "demo/v3").mkdir(exist_ok=True)
     status.publish()
+    from statement import render
+    summary = render(DIST / "demo")
     home = (ROOT / "web/index.src.html").read_text()
+    home = home.replace("<!-- statement -->", summary)
     scripts = ''.join(f'<script src="{s}"></script>' for s in ("results/summary.js", "versions.js", "gallery.js"))
     (DIST / "demo/index.html").write_text(page("机器人技能演示", home, "demo/index.html", main_class="workbench",
         styles='<link rel="stylesheet" href="../web/home.css">', scripts=scripts))
@@ -112,11 +131,15 @@ def build(bundle, upstream):
         p.write_text(html)
     (DIST / "index.html").write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Xense Robot Skills Lab</title><meta http-equiv="refresh" content="0;url=demo/index.html"><a href="demo/index.html">机器人技能演示</a></html>')
     (DIST / ".nojekyll").touch()
+    if not publicOnly and (ROOT / "web/private.py").is_file():
+        from private import buildInternal
+        buildInternal(DIST, document)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", type=Path, default=ROOT / ".cache/recordings.tar.gz")
     parser.add_argument("--upstream", type=Path, default=ROOT / ".deps/unitree_robotskills")
+    parser.add_argument("--public-only", dest="publicOnly", action="store_true")
     args = parser.parse_args()
-    build(args.archive, args.upstream)
+    build(args.archive, args.upstream, publicOnly=args.publicOnly)

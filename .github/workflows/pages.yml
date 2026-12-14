@@ -21,11 +21,11 @@ jobs:
           python-version: '3.12'
       - uses: actions/configure-pages@v5
       - run: python -m pip install -r web/requirements.txt
-      - run: python scripts/deps.py
+      - run: python scripts/deps.py --site-only
       - run: gh release download "$(jq -r .tag manifests/recordings.json)" --pattern "$(jq -r .asset manifests/recordings.json)" --dir .cache
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: python web/build.py && python web/check.py
+      - run: python web/build.py --public-only && python web/check.py --public-only
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

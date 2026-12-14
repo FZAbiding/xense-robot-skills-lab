@@ -1,0 +1,54 @@
+{
+  "version": "v4.1",
+  "task": "pick_30mm_red_cube",
+  "mode": "mujoco_vision_fixed_policy",
+  "table_urdf_sha256": "86123b7c822a4c6388713908ce5c20f46b785c3d25032751a39fe2238897d318",
+  "gel_mesh_sha256": {
+    "left": "6edbb1d9b490203b4f7a939c9f3fa23f88f070944c98aac5244617d802ef3fe0",
+    "right": "f9a03eb1cf672efa85e36445b19b0fd4aa74a6897feb79735e29c29a025d2405"
+  },
+  "tool_side": "right",
+  "cube_edge_m": 0.03,
+  "cube_mass_kg": 0.027,
+  "grasp_tcp_z_m": 0.75,
+  "camera_calibration": {
+    "status": "explicit_simulation_only",
+    "camera_x_m": 0.85,
+    "camera_y_m": 0.0,
+    "camera_z_m": 1.65,
+    "fovy_deg": 50.0,
+    "table_top_z_m": 0.75,
+    "cube_edge_m": 0.03,
+    "minimum_red_area_px": 30
+  },
+  "phases": [
+    "orient",
+    "approach",
+    "settle",
+    "close",
+    "lift",
+    "hold"
+  ],
+  "pass_criteria": {
+    "minimum_lift_m": 0.05,
+    "hold_duration_s": 1.0,
+    "both_fingers_contact": true,
+    "table_contact_during_hold": false
+  },
+  "xense_description_commit": "3efdf366771543169134ee777d5e0a26852df0bd",
+  "start_pose_sha256": "40b9478de3a6909c421e33601d072653499c01b0ee824136f4d1cacfbdb742d7",
+  "visual_mesh_sha256": {
+    "left": {
+      "silver": "47bf4ebd161ba00343ae8695cf3f7822edde77afdd961f9e941cd1b316337c5e",
+      "black": "bdb5df40c639f6bdcc23ec4b74146db6c20f21848e281853f974748de1a99394",
+      "yellow": "c812d133e7da601fe99d8edc40acf09702f83763f69937e05db84b0a7b916476",
+      "gel": "6edbb1d9b490203b4f7a939c9f3fa23f88f070944c98aac5244617d802ef3fe0"
+    },
+    "right": {
+      "silver": "fd1bcf789fa8f6120a3b5cc97978aa6e451c0a4bc25a2b23b2c412c4e787efcc",
+      "black": "9e2e28314e9cc9af34f94bdebe24e48a04dc87fd578f2947b1276953c4131a23",
+      "yellow": "6531bb7290071419308881bf397dc93f1e6febb5dcd5c158760ee591f669e3d8",
+      "gel": "f9a03eb1cf672efa85e36445b19b0fd4aa74a6897feb79735e29c29a025d2405"
+    }
+  }
+}

@@ -1,9 +1,10 @@
 <header class="intro">
-    <div><h1>机器人技能演示</h1><p>按机器人浏览原仓库录像与技能验证记录，或选取实验版本查看 Astra 的实际决策和回放。</p></div>
-    <div class="stats" aria-label="交付范围"><span><strong>10</strong>段录像</span><span><strong>9</strong>个技能目录</span></div>
+    <div><h1>机器人技能演示</h1><p>v1–v3 复现 Unitree 的书写、操作与棋类任务。v4 在 Xense forward-04 双臂工位上验证抓取，采用 MuJoCo 仿真。</p></div>
+    <div class="stats" aria-label="Unitree 演示素材"><span><strong>10</strong>段原始录像</span><span><strong>9</strong>个技能目录</span></div>
   </header>
+  <!-- statement -->
   <nav class="versions" aria-label="实验版本" id="versions">
-    <strong>在线 Astra</strong><a href="closed-loop/index.html">全部试次</a>
+    <strong>实验版本</strong><a href="closed-loop/index.html">全部试次与回放</a>
     <div data-version-links></div>
   </nav>
   <details id="task-usage"><summary>查看各任务的模型、推理强度和 token 用量</summary><div data-task-usage style="overflow-x:auto"></div></details>
@@ -30,7 +31,7 @@
     <figure class="output" id="output" hidden><img id="output-image" width="340" height="220" alt=""><figcaption id="output-caption"></figcaption></figure>
   </section>
   <section class="workflow" aria-labelledby="workflow-heading">
-    <h2 id="workflow-heading">一次机器人任务怎么完成</h2>
+    <h2 id="workflow-heading">Unitree 参考技能的调用流程</h2>
     <div class="steps">
       <span><strong>观察</strong><small>读取相机和机器人状态</small></span><span class="arrow" aria-hidden="true">→</span>
       <span><strong>规划</strong><small>Agent 根据 SKILL.md 选择步骤</small></span><span class="arrow" aria-hidden="true">→</span>

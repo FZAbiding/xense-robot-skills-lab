@@ -1,0 +1,25 @@
+{
+  "version": "v4.0",
+  "evidence_commit": "0fb4d4d85be2c231c953e444200575096f4951b3",
+  "config": "red_block_sim.json",
+  "groups": [
+    {
+      "label": "50 mm 抓取基线",
+      "trials": [
+        {
+          "id": "forward04-v4-0-red-block-grasp",
+          "evidence": "red-block-grasp"
+        }
+      ]
+    },
+    {
+      "label": "张开夹爪对照",
+      "trials": [
+        {
+          "id": "forward04-v4-0-red-block-open",
+          "evidence": "red-block-open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "height_offset_mm": 18.0,
+  "trials": [
+    {
+      "case": 1,
+      "scenario_xy_m": [
+        1.0594,
+        -0.2633
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080431780896Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.08292541151499833,
+        "minimum_last_1s_lift_m": -3.409377558050153e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0473885741101698,
+          -0.26335998585551407,
+          0.7647140739366337
+        ]
+      }
+    },
+    {
+      "case": 2,
+      "scenario_xy_m": [
+        1.0215,
+        -0.2467
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080435147299Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.0753724554225117,
+        "minimum_last_1s_lift_m": -3.4093780021393627e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0163580175928693,
+          -0.252322689580111,
+          0.7647140739366333
+        ]
+      }
+    },
+    {
+      "case": 3,
+      "scenario_xy_m": [
+        1.013,
+        -0.2885
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080438465197Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.07250806487957828,
+        "minimum_last_1s_lift_m": -3.4093760037379184e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0016540693689389,
+          -0.2977824774864699,
+          0.7647140739366353
+        ]
+      }
+    },
+    {
+      "case": 4,
+      "scenario_xy_m": [
+        1.0202,
+        -0.2498
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080441847517Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.07183356591772916,
+        "minimum_last_1s_lift_m": -3.4093780021393627e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0168127415483834,
+          -0.2516626164273605,
+          0.7647140739366333
+        ]
+      }
+    },
+    {
+      "case": 5,
+      "scenario_xy_m": [
+        1.0408,
+        -0.2641
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080445175871Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.07201641005113923,
+        "minimum_last_1s_lift_m": -3.409376114760221e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0260108249644988,
+          -0.2716962002215232,
+          0.7647140739366352
+        ]
+      }
+    },
+    {
+      "case": 6,
+      "scenario_xy_m": [
+        1.0348,
+        -0.2504
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080448537312Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.07528350850255461,
+        "minimum_last_1s_lift_m": -3.409378113161665e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0291282324521367,
+          -0.2555871862085309,
+          0.7647140739366332
+        ]
+      }
+    },
+    {
+      "case": 7,
+      "scenario_xy_m": [
+        1.0646,
+        -0.257
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080451896323Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.0064354703094381405,
+        "minimum_last_1s_lift_m": -3.4093774470278504e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0578564476172663,
+          -0.26086516682331906,
+          0.7647140739366338
+        ]
+      }
+    },
+    {
+      "case": 8,
+      "scenario_xy_m": [
+        1.0608,
+        -0.2752
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080455232685Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.007096237096256508,
+        "minimum_last_1s_lift_m": -3.4093767808940356e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0622417195391824,
+          -0.2851980979298093,
+          0.7647140739366345
+        ]
+      }
+    },
+    {
+      "case": 9,
+      "scenario_xy_m": [
+        1.0645,
+        -0.256
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080458620978Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.0067651436661446684,
+        "minimum_last_1s_lift_m": -3.4093765588494307e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0585742167864485,
+          -0.260151161104227,
+          0.7647140739366347
+        ]
+      }
+    },
+    {
+      "case": 10,
+      "scenario_xy_m": [
+        1.0157,
+        -0.2526
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080502039164Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.0753202374441918,
+        "minimum_last_1s_lift_m": -3.409378113161665e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0099906594908945,
+          -0.2586217438730244,
+          0.7647140739366332
+        ]
+      }
+    },
+    {
+      "case": 11,
+      "scenario_xy_m": [
+        1.0102,
+        -0.2482
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080505359714Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.07498912287661652,
+        "minimum_last_1s_lift_m": -3.4093757816933135e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          0.9996330512672623,
+          -0.2589392051911305,
+          0.7647140739366355
+        ]
+      }
+    },
+    {
+      "case": 12,
+      "scenario_xy_m": [
+        1.0313,
+        -0.2931
+      ],
+      "exit": 1,
+      "source_run": "v4-1-taccap-30mm-20261205T080508738246Z",
+      "score": {
+        "passed": false,
+        "peak_lift_m": 0.007991556107827091,
+        "minimum_last_1s_lift_m": -3.4093765588494307e-09,
+        "last_1s_bilateral_contact": false,
+        "last_1s_both_gel_contacts": false,
+        "last_1s_no_table_contact": false,
+        "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+        "final_block_xyz_m": [
+          1.0277050495288682,
+          -0.2800718711304571,
+          0.7647140739366347
+        ]
+      }
+    }
+  ]
+}

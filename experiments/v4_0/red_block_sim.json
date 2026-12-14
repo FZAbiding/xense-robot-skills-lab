@@ -1,0 +1,23 @@
+{
+  "task": "pick_red_block_from_table",
+  "mode": "mujoco_fixed_action_baseline",
+  "urdf": "xense-description/assets/assemblies/forward-04-flexiv-rizon4r/urdf/forward-04-flexiv-rizon4r-taccap.urdf",
+  "urdf_sha256": "d91165861b422e248c1d80c69370b7a90b81fa1c1375aad0341ea13d7cbe008f",
+  "table_reference_sha256": "86123b7c822a4c6388713908ce5c20f46b785c3d25032751a39fe2238897d318",
+  "start_pose_sha256": "40b9478de3a6909c421e33601d072653499c01b0ee824136f4d1cacfbdb742d7",
+  "client_sha256": "ac2fcee8768fda84888318827d4254c8f4900e6c7f1e1368010bb3c073362dc7",
+  "taccap_recipe_sha256": "a81de46d96dd0f63dadb20049e1b47e0f5aeee3a4603b6cd0d32491352e07f4b",
+  "tool_side": "right",
+  "table_top_z_m": 0.75,
+  "table_center_x_m": 0.8535200998479,
+  "block_initial_center_m": [1.004, -0.298, 0.777],
+  "block_half_extent_m": 0.025,
+  "block_mass_kg": 0.08,
+  "phases": ["approach", "settle", "close", "lift", "hold"],
+  "pass_criteria": {
+    "minimum_lift_m": 0.05,
+    "hold_duration_s": 1.0,
+    "both_fingers_contact": true,
+    "table_contact_during_hold": false
+  }
+}

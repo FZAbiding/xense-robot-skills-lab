@@ -1,0 +1,17 @@
+{
+  "simulated_seconds": 16.29999999999694,
+  "recorded_video_seconds": 16.0,
+  "wall_seconds": 2.727584749000016,
+  "model_wait_seconds": 0,
+  "videos": {
+    "fast.webm": {
+      "frames": 320,
+      "fps": 20.0
+    },
+    "timed.webm": {
+      "frames": 320,
+      "fps": 20.0
+    }
+  },
+  "note": "Initial 0.3 s settling is not in video; no model wait."
+}

@@ -60,5 +60,24 @@
   {
     "version": "v3.5",
     "title": "金门大桥双色绘画"
+  },
+  {
+    "version": "v4.0",
+    "title": "forward-04 红块抓起仿真",
+    "baseline": "v4_0/index.html",
+    "simulation_archive": "experiments/v4_0/report-index.json"
+  },
+  {
+    "version": "v4.1",
+    "title": "forward-04 双 TacCap 30 mm 红方块抓取",
+    "baseline": "v4_1/index.html",
+    "simulation_archive": "experiments/v4_1/report-index.json",
+    "model_archive": "experiments/v4_1/astra"
+  },
+  {
+    "version": "v4.2",
+    "title": "forward-04 双臂自主抓取 30 mm 红方块",
+    "model_archive": "experiments/v4-2/astra",
+    "experiment": "experiments/v4-2/experiment.json"
   }
 ]

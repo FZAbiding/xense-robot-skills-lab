@@ -1,0 +1,72 @@
+{
+  "fps": 25,
+  "size": [
+    958,
+    382
+  ],
+  "decision_clock": "Recorded monotonic end-to-end decision latency, from submitting the observation until the action was available, including any service or transport waits.",
+  "wait_display": "Freeze the associated observation; elapsed label updates each second. Cumulative waits are rounded to the nearest 40 ms frame.",
+  "action_clock": "Original clip playback speed, sampled at 25 Hz. Logged action_seconds is retained separately.",
+  "initial_hold_seconds": 0.4,
+  "terminal_hold_seconds": 1.0,
+  "steps": [
+    {
+      "index": 0,
+      "obs": "obs-00.png",
+      "decision_seconds": 7.381167836,
+      "encoded_wait_seconds": 7.4,
+      "timed_wait_start": 0.4,
+      "action_video": "action-00.webm",
+      "action_seconds": 9.0,
+      "fast_action_start": 0.4,
+      "timed_action_start": 7.8,
+      "encoded_action_seconds": 9.0,
+      "action_frames": 225
+    },
+    {
+      "index": 1,
+      "obs": "obs-01.png",
+      "decision_seconds": 8.295222343,
+      "encoded_wait_seconds": 8.28,
+      "timed_wait_start": 16.8,
+      "action_video": "action-01.webm",
+      "action_seconds": 2.0,
+      "fast_action_start": 9.4,
+      "timed_action_start": 25.08,
+      "encoded_action_seconds": 2.0,
+      "action_frames": 50
+    },
+    {
+      "index": 2,
+      "obs": "obs-02.png",
+      "decision_seconds": 7.407146008,
+      "encoded_wait_seconds": 7.4,
+      "timed_wait_start": 27.08,
+      "action_video": "action-02.webm",
+      "action_seconds": 5.0,
+      "fast_action_start": 11.4,
+      "timed_action_start": 34.48,
+      "encoded_action_seconds": 5.0,
+      "action_frames": 125
+    },
+    {
+      "index": 3,
+      "obs": "obs-03.png",
+      "decision_seconds": 8.750846501,
+      "encoded_wait_seconds": 8.76,
+      "timed_wait_start": 39.48,
+      "action_video": null,
+      "action_seconds": 0.0,
+      "fast_action_start": 16.4,
+      "timed_action_start": 48.24,
+      "encoded_action_seconds": 0,
+      "action_frames": 0
+    }
+  ],
+  "fast_seconds": 17.4,
+  "timed_seconds": 49.24,
+  "measured_wait_seconds": 31.834382687999998,
+  "encoded_wait_seconds": 31.84,
+  "action_packet_hashes_match": true,
+  "duration_error_seconds": 0.00561731200000537
+}

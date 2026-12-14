@@ -1,0 +1,153 @@
+{
+  "version": "v4.0",
+  "mode": "offline_synthetic_observation",
+  "result": "passed",
+  "checks": [
+    "pinned source revisions and file hashes",
+    "forward-04 serial dual-gripper recipe",
+    "LeRobot 20D field order",
+    "OpenPI observation and action conversion",
+    "6D rotation is first two matrix columns, not Euler angles",
+    "paper endpoints and TCP tip offset",
+    "other arm and two grippers retain targets",
+    "duplicate and stale actions send zero extra commands",
+    "OpenPI gripper range clipping"
+  ],
+  "source_commits": {
+    "xense-openpi": "a38273c1019c68ba2cf994b7e65e0f76aaa557bf",
+    "lerobot-xense": "9f4f8a17bf6e3bd6391a4ea76cf586ee68bd931a"
+  },
+  "fixture_sha256": "bf59e8949337c5e19d7f2d9a24574311f387bd14cd656842426c80b8bb503a36",
+  "calibration_status": "synthetic_test_only",
+  "executor": "recording_only",
+  "sent_count": 2,
+  "receipts": [
+    {
+      "action_id": "stroke-0",
+      "status": "recorded",
+      "observation_id": "synthetic-forward04-001",
+      "now_s": 100.4,
+      "tcp_target_m": [
+        0.38,
+        -0.13999999999999999,
+        0.32
+      ],
+      "vector20": [
+        0.38,
+        -0.13999999999999999,
+        0.32,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.55,
+        -0.22,
+        0.41,
+        0.0,
+        -1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.37,
+        0.62
+      ],
+      "action_dict": {
+        "left_tcp.x": 0.3799999952316284,
+        "left_tcp.y": -0.14000000059604645,
+        "left_tcp.z": 0.3199999928474426,
+        "left_tcp.r1": 0.0,
+        "left_tcp.r2": 1.0,
+        "left_tcp.r3": 0.0,
+        "left_tcp.r4": 1.0,
+        "left_tcp.r5": 0.0,
+        "left_tcp.r6": 0.0,
+        "right_tcp.x": 0.550000011920929,
+        "right_tcp.y": -0.2199999988079071,
+        "right_tcp.z": 0.4099999964237213,
+        "right_tcp.r1": 0.0,
+        "right_tcp.r2": -1.0,
+        "right_tcp.r3": 0.0,
+        "right_tcp.r4": 1.0,
+        "right_tcp.r5": 0.0,
+        "right_tcp.r6": 0.0,
+        "left_gripper.pos": 0.3700000047683716,
+        "right_gripper.pos": 0.6200000047683716
+      },
+      "sent_count": 1
+    },
+    {
+      "action_id": "stroke-1",
+      "status": "recorded",
+      "observation_id": "synthetic-forward04-001",
+      "now_s": 100.41000000000001,
+      "tcp_target_m": [
+        0.38,
+        -0.09999999999999999,
+        0.32
+      ],
+      "vector20": [
+        0.38,
+        -0.09999999999999999,
+        0.32,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.55,
+        -0.22,
+        0.41,
+        0.0,
+        -1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.37,
+        0.62
+      ],
+      "action_dict": {
+        "left_tcp.x": 0.3799999952316284,
+        "left_tcp.y": -0.10000000149011612,
+        "left_tcp.z": 0.3199999928474426,
+        "left_tcp.r1": 0.0,
+        "left_tcp.r2": 1.0,
+        "left_tcp.r3": 0.0,
+        "left_tcp.r4": 1.0,
+        "left_tcp.r5": 0.0,
+        "left_tcp.r6": 0.0,
+        "right_tcp.x": 0.550000011920929,
+        "right_tcp.y": -0.2199999988079071,
+        "right_tcp.z": 0.4099999964237213,
+        "right_tcp.r1": 0.0,
+        "right_tcp.r2": -1.0,
+        "right_tcp.r3": 0.0,
+        "right_tcp.r4": 1.0,
+        "right_tcp.r5": 0.0,
+        "right_tcp.r6": 0.0,
+        "left_gripper.pos": 0.3700000047683716,
+        "right_gripper.pos": 0.6200000047683716
+      },
+      "sent_count": 2
+    },
+    {
+      "action_id": "stroke-0",
+      "status": "rejected",
+      "reason": "duplicate_action",
+      "sent_count": 2
+    },
+    {
+      "action_id": "late-stroke",
+      "status": "rejected",
+      "reason": "stale_observation",
+      "sent_count": 2
+    }
+  ],
+  "hardware_calibration": "untested",
+  "physical_hold": "untested",
+  "ink_result": "untested"
+}

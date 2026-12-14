@@ -1,0 +1,19 @@
+{
+  "version": "v4.2",
+  "trials": [
+    "forward04-skill-17-01",
+    "forward04-skill-42-01"
+  ],
+  "platform": "forward-04-flexiv-rizon4r-taccap-table.urdf",
+  "inputs": [
+    "fixed RGB camera panels with a calibration grid",
+    "measured poses and openings of both grippers"
+  ],
+  "controls": [
+    "pose: model-selected arm, fingertip midpoint, heading, inclination, roll and opening",
+    "grip: arm and opening",
+    "finish"
+  ],
+  "backend": "OpenPI send_action, BiFlexivRizon4RT, libpyflexiv host CartesianMotionForceControl, MuJoCo plant",
+  "criterion": "Astra submits finish; at least 50 mm lift, one same arm in two-gel contact and no tabletop contact at every 20 Hz sample of the final second"
+}

@@ -28,3 +28,26 @@ main>h1:first-child,.intro h1{margin-top:0}
 article img{max-width:100%;height:auto}article table{display:block;overflow:auto}article pre{overflow:auto;background:#e7eee9;padding:14px;border-radius:6px}article a{overflow-wrap:anywhere}
 :focus-visible{outline:2px solid #21775e;outline-offset:2px}
 @media(max-width:830px){body{display:block}.rail{height:auto;max-height:80dvh;position:sticky;background:#fbfcfa;border:0;border-bottom:1px solid #cbd5cc;padding:10px 16px}.brand{padding:0;border:0}.enhanced .brand button{display:block}.enhanced .rail:not(.open) nav{display:none}main{padding:24px 16px 54px}html{scroll-padding-top:62px}.rail.open{overflow:auto}}
+
+/* Evidence views share the gallery's type, colors and responsive sidebar. */
+.implementation .decision {display:grid;grid-template-columns:clamp(200px,24%,270px) minmax(0,1fr);gap:22px;align-items:start;padding:18px;background:white;border:1px solid var(--work-border);border-radius:8px}
+.implementation [hidden]{display:none}
+.implementation .decision img {display:block;width:100%;height:auto;border-radius:4px}
+.implementation .decision h4 {margin:18px 0 6px}
+.implementation .decision table,.implementation .results {white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px}
+.implementation .decision :is(th,td) {padding:7px 9px}
+.implementation .decision pre {border-radius:5px;background:#eef3ef;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px}
+.implementation .muted {font-size:14px}
+.implementation .decisions {gap:7px}
+.implementation .decisions button {flex:1;white-space:nowrap;padding:7px}
+.implementation .boundary {display:grid;grid-template-columns:max-content minmax(0,1fr);gap:1px 0}
+.implementation .boundary :is(dt,dd) {padding:12px 16px;margin:0;background:white}
+.implementation .boundary dt {color:var(--work-accent);font-weight:bold;background:#e2ebe4}
+.implementation h3 {margin-top:20px}
+.implementation .decision h3 {margin:0}
+@media(max-width:1000px){
+.implementation .decision {grid-template-columns:minmax(0,1fr);gap:14px;padding:12px}
+.implementation .decision>a {width:200px;justify-self:center}
+.implementation .decisions button {font-size:14px;padding:7px 3px}
+.implementation .boundary :is(dt,dd) {padding:10px}
+}

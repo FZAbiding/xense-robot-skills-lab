@@ -1,0 +1,27 @@
+{
+  "version": "v4.2",
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "low",
+  "seed": 42,
+  "stopped": "model_finish",
+  "calls": 5,
+  "decision_seconds": 44.094708380001066,
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 22144,
+    "input_tokens": 45542,
+    "output_tokens": 191,
+    "reasoning_output_tokens": 13
+  },
+  "missing_usage_receipts": 0,
+  "score": {
+    "passed": true,
+    "minimum_last_1s_lift_m": 0.07881047429193255,
+    "peak_lift_m": 0.08718742820864978,
+    "last_1s_both_gel_contacts": true,
+    "last_1s_no_table_contact": true,
+    "holding-arms": [
+      "left"
+    ]
+  }
+}

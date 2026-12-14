@@ -1,0 +1,53 @@
+{
+  "version": "v4.1",
+  "task": "pick_30mm_red_cube",
+  "mode": "mujoco_vision_fixed_policy",
+  "variant": "grasp",
+  "initial_block_xy_for_scenario_only_m": [
+    1.0594,
+    -0.2633
+  ],
+  "policy_input": {
+    "observation": "observation.png",
+    "detection": {
+      "pixel_uv": [
+        438.0,
+        390.0
+      ],
+      "red_area_px": 55,
+      "xy_m": [
+        1.0503082834062065,
+        -0.25439997175218637
+      ]
+    },
+    "camera_calibration": {
+      "status": "explicit_simulation_only",
+      "camera_x_m": 0.85,
+      "camera_y_m": 0.0,
+      "camera_z_m": 1.65,
+      "fovy_deg": 50.0,
+      "table_top_z_m": 0.75,
+      "cube_edge_m": 0.03,
+      "minimum_red_area_px": 30
+    }
+  },
+  "score": {
+    "passed": true,
+    "peak_lift_m": 0.13914305244921044,
+    "minimum_last_1s_lift_m": 0.1303009564881792,
+    "last_1s_bilateral_contact": true,
+    "last_1s_both_gel_contacts": true,
+    "last_1s_no_table_contact": true,
+    "left_arm_max_joint_drift_rad": 5.329070518200751e-15,
+    "final_block_xyz_m": [
+      1.0496053759849788,
+      -0.2543303638961285,
+      0.8950150338341905
+    ]
+  },
+  "client_action_count": 320,
+  "model": null,
+  "inference_tokens": 0,
+  "hardware_calibration": "untested",
+  "real_robot_behavior": "untested"
+}

@@ -1,0 +1,6 @@
+Act now from the current attached sensor image. Return just one action JSON.
+Goal: Pick up the 30 mm red cube from the table with the right fingertips and hold it above the table.
+The left panel is a magnified overhead camera. Read the numbered grid in original camera pixels, u increases right and v down. The right panel is a side RGB view. Find the SMALL RED CUBE in the left panel yourself. API: {"op":"aim","u":number,"v":number} aligns open right fingertips and descends at those camera coordinates. You may refine aim while open. {"op":"close"} pinches at the current pose. {"op":"lift"} raises and holds for 2 seconds. Inspect the new view after each action, then {"op":"finish"} when the red cube is visibly lifted and held. Do not use image canvas coordinates: read the left grid labels. The execution stage reports only commands performed.
+Current proprioception and calibrated observations: {"stage": "open at home", "right_tcp_base_m": [-0.21436165273189545, 0.043416302651166916, 1.1100037097930908], "right_gripper": 1.0}
+Actions actually attempted so far: []
+Use the calibrated camera coordinates described above. Locate objects and destinations from the image. Recheck the new image after every action.
