@@ -43,9 +43,10 @@ def navigation(path, extra=()):
     def group(name, target, items):
         return f'<section class="nav-group"><h2>{link(name,target)}</h2><div class="nav-items">{items}</div></section>'
 
-    nav = group("机器人技能演示", "demo/index.html", link("实现结果声明", "demo/implementation.html") +
+    nav = group("机器人技能演示", "demo/index.html",
                 link("演示列表", "demo/index.html#demos") + link("版本索引", "demo/index.html#versions") +
-                link("中文学习文档", "learning.html") + "".join(link(*item) for item in extra))
+                link("中文学习文档", "learning.html") + link("实现结果声明", "demo/implementation.html") +
+                "".join(link(*item) for item in extra))
     gallery = "demo/closed-loop/index.html"
     nav += group("Astra 视觉闭环实验", gallery, link("全部试次", gallery) +
                  link("模型与推理用量", gallery + "#usage"))
